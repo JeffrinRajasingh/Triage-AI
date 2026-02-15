@@ -1,0 +1,28 @@
+# Core
+flask
+python-dotenv
+
+# Data handling
+pandas
+numpy
+scikit-learn
+tqdm
+
+# NLP (ClinicalBERT)
+torch
+transformers
+datasets
+accelerate
+evaluate
+huggingface-hub
+
+# Computer Vision (Accident CNN)
+torchvision
+timm
+albumentations
+pillow
+opencv-python
+
+# PDF/Docs (for OCR if combined with Agent 1)
+pymupdf
+pytesseract

@@ -1,0 +1,164 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>🏥 Triage Doctor Assignment — Frontend</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --bg:#0b1220; --card:#111a2b; --muted:#98a2b3; --text:#e5e7eb;
+      --accent:#60a5fa; --ok:#22c55e; --warn:#f59e0b; --err:#ef4444; --border:#1f2a44;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu; }
+    body { margin:0; background:var(--bg); color:var(--text); }
+    .wrap { max-width:720px; margin:40px auto; padding:0 16px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:20px; }
+    h1 { margin:0 0 6px; font-weight:650; }
+    p.muted { color:var(--muted); margin-top:6px; }
+    label { display:block; margin:14px 0 6px; color:#d1d5db; font-size:14px; }
+    select, input[type="text"], input[type="number"], input[type="range"] {
+      width:100%; border:1px solid var(--border); background:#0e1729; color:var(--text);
+      border-radius:10px; padding:10px 12px; outline:none;
+    }
+    .row { display:flex; gap:12px; align-items:center; }
+    .row > div { flex:1; }
+    button {
+      margin-top:16px; background:var(--accent); color:#0b1220; border:none;
+      border-radius:10px; padding:12px 16px; font-weight:600; cursor:pointer;
+    }
+    button:disabled { opacity:0.6; cursor:not-allowed; }
+    .result { margin-top:16px; padding:12px; border-radius:12px; border:1px dashed var(--border); }
+    .ok { border-color:#14532d; background:#08210f; }
+    .err { border-color:#4c1d1d; background:#230b0b; }
+    .info { border-color:#1e3a5f; background:#0b1a2a; }
+    ul { margin:8px 0 0 18px; }
+    small { color:var(--muted); }
+    .footer { margin-top:16px; color:var(--muted); font-size:12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>🏥 Triage Doctor Assignment</h1>
+      <p class="muted">Zero-shot specialist suggestion from your backend API.</p>
+
+      <label for="tag">Triage Tag</label>
+      <select id="tag">
+        <option>Red</option>
+        <option>Orange</option>
+        <option>Yellow</option>
+        <option>Green</option>
+        <option>Black</option>
+      </select>
+
+      <label for="disease">Condition / Diagnosis</label>
+      <input id="disease" type="text" placeholder="e.g., heart attack, tension pneumothorax" />
+
+      <div class="row">
+        <div>
+          <label for="threshold">Confidence threshold (<span id="thVal">0.35</span>)</label>
+          <input id="threshold" type="range" min="0" max="0.9" step="0.01" value="0.35" />
+        </div>
+        <div>
+          <label>&nbsp;</label>
+          <input id="thresholdNum" type="number" min="0" max="0.9" step="0.01" value="0.35" />
+        </div>
+      </div>
+
+      <button id="go">Assign Doctor</button>
+
+      <div id="out"></div>
+
+      <div class="footer">
+        <small>⚠️ Decision support only; not a substitute for clinical judgment.</small>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const API_BASE = "http://localhost:8000";
+
+    const tagEl = document.getElementById("tag");
+    const diseaseEl = document.getElementById("disease");
+    const thresholdEl = document.getElementById("threshold");
+    const thresholdNumEl = document.getElementById("thresholdNum");
+    const thVal = document.getElementById("thVal");
+    const goBtn = document.getElementById("go");
+    const out = document.getElementById("out");
+
+    function syncThreshold(fromSlider) {
+      if (fromSlider) {
+        thresholdNumEl.value = thresholdEl.value;
+      } else {
+        let v = parseFloat(thresholdNumEl.value || "0.35");
+        if (Number.isNaN(v)) v = 0.35;
+        v = Math.max(0, Math.min(0.9, v));
+        thresholdNumEl.value = v.toFixed(2);
+        thresholdEl.value = v.toFixed(2);
+      }
+      thVal.textContent = thresholdEl.value;
+    }
+    thresholdEl.addEventListener("input", () => syncThreshold(true));
+    thresholdNumEl.addEventListener("input", () => syncThreshold(false));
+
+    function showMessage(kind, html) {
+      out.innerHTML = `<div class="result ${kind}">${html}</div>`;
+    }
+
+    async function assign() {
+      const tag = tagEl.value;
+      const disease = (diseaseEl.value || "").trim();
+      const threshold = parseFloat(thresholdEl.value);
+
+      if (!disease) {
+        showMessage("err", "❌ Please enter a condition or diagnosis.");
+        return;
+      }
+
+      goBtn.disabled = true;
+      showMessage("info", "⏳ Classifying…");
+
+      try {
+        const res = await fetch(`${API_BASE}/assign`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ tag, disease, threshold })
+        });
+
+        if (!res.ok) {
+          const txt = await res.text();
+          showMessage("err", `❌ API error (${res.status}): ${txt}`);
+          return;
+        }
+
+        const data = await res.json();
+        const { assigned, scored } = data;
+
+        let kind = "ok";
+        if (assigned.includes("Doctor not found")) kind = "err";
+        if (tag.toLowerCase() === "black") kind = "info";
+
+        const topList = (scored || [])
+          .slice(0, 5)
+          .map(([label, score]) => `<li>${label}: ${Number(score).toFixed(2)}</li>`)
+          .join("");
+
+        showMessage(kind, `
+          <div style="font-weight:600;margin-bottom:6px;">
+            ${kind === "ok" ? "✅ Assigned:" : kind === "err" ? "❌" : "ℹ️"} 
+            ${assigned.replace("Assigned: ", "")}
+          </div>
+          ${topList ? `<div><small>Top model scores:</small><ul>${topList}</ul></div>` : ""}
+        `);
+      } catch (e) {
+        showMessage("err", "❌ Network error. Is the API running on http://localhost:8000 ?");
+      } finally {
+        goBtn.disabled = false;
+      }
+    }
+
+    goBtn.addEventListener("click", assign);
+  </script>
+</body>
+</html>

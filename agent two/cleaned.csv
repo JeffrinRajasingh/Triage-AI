@@ -1,0 +1,1268 @@
+text,label
+right ocular pain | Corneal abrasion | SBP:160 | DBP:100 | HR:84 | RR:18 | Temp:36.6 | SpO2:100,Orange
+"right forearm burn | Burn of hand, firts degree dorsum | SBP:137 | DBP:75 | HR:60 | RR:20 | Temp:36.5 | SpO2:nan",Red
+"arm pain, Lt | Fracture of surgical neck of humerus, closed | SBP:130 | DBP:80 | HR:102 | RR:20 | Temp:36.6 | SpO2:98",Orange
+ascites tapping | Alcoholic liver cirrhosis with ascites | SBP:139 | DBP:94 | HR:88 | RR:20 | Temp:36.5 | SpO2:nan,Red
+"distension, abd | Ascites | SBP:91 | DBP:67 | HR:93 | RR:18 | Temp:36.5 | SpO2:nan",Red
+"fever | Fever, unspecified | SBP:140 | DBP:90 | HR:94 | RR:20 | Temp:38.1 | SpO2:98",Orange
+"With chest discomfort | Angina pectoris, unspecified | SBP:110 | DBP:70 | HR:70 | RR:20 | Temp:36.2 | SpO2:98",Orange
+"pain, chest | Acute coronary syndrome | SBP:169 | DBP:86 | HR:80 | RR:20 | Temp:36 | SpO2:nan",Red
+LBP - Low back pain | Herniated disc disease of lumbar spine with radiculopathy | SBP:140 | DBP:75 | HR:91 | RR:20 | Temp:36.6 | SpO2:nan,Red
+"Eczema, Eyelid | Ocular pain | SBP:130 | DBP:80 | HR:80 | RR:20 | Temp:36.3 | SpO2:97",Orange
+acute epigastric pain | Acute gastritis | SBP:148 | DBP:104 | HR:72 | RR:16 | Temp:36.5 | SpO2:nan,Red
+"pain, leg | Gout site unspecified | SBP:141 | DBP:81 | HR:86 | RR:18 | Temp:36.6 | SpO2:nan",Red
+epigastric pain | Infectious or septic colitis | SBP:120 | DBP:80 | HR:106 | RR:20 | Temp:36.2 | SpO2:98,Orange
+abd pain | Acute peritonitis | SBP:121 | DBP:78 | HR:80 | RR:20 | Temp:36.4 | SpO2:nan,Red
+headache | Infective endocarditis | SBP:135 | DBP:82 | HR:106 | RR:20 | Temp:37.6 | SpO2:nan,Red
+"headache | Subarachnoid haemorrhage, unspecified | SBP:140 | DBP:100 | HR:80 | RR:20 | Temp:36.0 | SpO2:98",Orange
+?? | Acute gastroenteritis | SBP:121 | DBP:76 | HR:85 | RR:20 | Temp:37.4 | SpO2:nan,Red
+"Open Wound | Open wound of other parts of head, face | SBP:130 | DBP:80 | HR:100 | RR:20 | Temp:36.4 | SpO2:97",Orange
+RUQ pain | Hepatitis NOS | SBP:100 | DBP:60 | HR:90 | RR:20 | Temp:36.4 | SpO2:98,Orange
+Gingival swelling | Odontogenic infection | SBP:133 | DBP:93 | HR:109 | RR:16 | Temp:36.5 | SpO2:nan,Red
+"chin pain | Closed fracture of humerus, NOS | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.2 | SpO2:98",Orange
+Finger Injury | Dislocation of finger | SBP:140 | DBP:62 | HR:68 | RR:20 | Temp:36.5 | SpO2:nan,Red
+skin rash | Anaphylaxis | SBP:110 | DBP:66 | HR:125 | RR:20 | Temp:37 | SpO2:nan,Red
+"Rt. side motor weakness | Intracranial haemorrhage (nontraumatic), unspecified | SBP:140 | DBP:80 | HR:88 | RR:20 | Temp:36.5 | SpO2:97",Orange
+"Lt. hip joint pain | Fracture of femur, intertrochanter closed | SBP:124 | DBP:72 | HR:94 | RR:16 | Temp:37.1 | SpO2:nan",Red
+face laceration | Acute intoxication of alcohol | SBP:118 | DBP:79 | HR:76 | RR:20 | Temp:36.8 | SpO2:nan,Red
+throat pain | Acute epiglottitis without obstruction | SBP:140 | DBP:90 | HR:98 | RR:22 | Temp:36.8 | SpO2:98,Orange
+"chest wall pain right | Multiple fracture of involving three ribs,Closed | SBP:80 | DBP:50 | HR:98 | RR:22 | Temp:36.1 | SpO2:98",Orange
+"pain, arm | Complex regional pain syndrome, type I multiple site | SBP:140 | DBP:90 | HR:101 | RR:18 | Temp:36 | SpO2:nan",Red
+Seizure Like Activity | Seizure | SBP:180 | DBP:82 | HR:101 | RR:18 | Temp:37.4 | SpO2:nan,Red
+post seizure | Fracture of mandible open | SBP:124 | DBP:81 | HR:101 | RR:18 | Temp:36.7 | SpO2:nan,Red
+vomiting | Vomiting | SBP:125 | DBP:82 | HR:74 | RR:20 | Temp:36.1 | SpO2:nan,Red
+palpitation | Paroxysmal supraventricular tachycardia | SBP:91 | DBP:74 | HR:145 | RR:18 | Temp:36.8 | SpO2:nan,Red
+syncope | Syncope | SBP:162 | DBP:75 | HR:75 | RR:20 | Temp:36 | SpO2:nan,Red
+?? | Acute gastritis | SBP:116 | DBP:77 | HR:64 | RR:16 | Temp:36.9 | SpO2:nan,Red
+"hematochezia | Gastrointestinal haemorrhage, unspecified | SBP:120 | DBP:80 | HR:84 | RR:20 | Temp:36.8 | SpO2:97",Orange
+"injury, finger | Laceration of finger with nail damage | SBP:152 | DBP:76 | HR:91 | RR:16 | Temp:36.3 | SpO2:nan",Red
+syncope | Syncope | SBP:164 | DBP:79 | HR:66 | RR:20 | Temp:36.5 | SpO2:nan,Red
+?? | Laceration of oral cavity | SBP:141 | DBP:95 | HR:76 | RR:18 | Temp:36.6 | SpO2:nan,Red
+hyperventilation | Panic attack | SBP:196 | DBP:104 | HR:98 | RR:20 | Temp:37.2 | SpO2:nan,Red
+involuntary movt. | Abnormal involuntary movement | SBP:140 | DBP:62 | HR:79 | RR:20 | Temp:36.2 | SpO2:nan,Red
+Urticarial rash | Acute urticaria | SBP:144 | DBP:97 | HR:117 | RR:20 | Temp:36.2 | SpO2:nan,Red
+Foreign body sensation in neck | Chronic sore throat | SBP:120 | DBP:70 | HR:106 | RR:20 | Temp:36.6 | SpO2:98,Orange
+throat pain | Acute pharyngitis | SBP:148 | DBP:90 | HR:90 | RR:20 | Temp:36.9 | SpO2:nan,Red
+"swelling, facial | Fracture of nasal bone closed | SBP:150 | DBP:109 | HR:111 | RR:18 | Temp:36.5 | SpO2:nan",Red
+post seizure | Alcohol withdrawal seizure | SBP:140 | DBP:65 | HR:111 | RR:16 | Temp:36.9 | SpO2:nan,Red
+dyspnea | Lobar pneumonia | SBP:116 | DBP:76 | HR:90 | RR:20 | Temp:36.7 | SpO2:nan,Red
+mental change | Cerebral infarction due to unspecified occlusion or stenosis of middle cerebral artery | SBP:110 | DBP:70 | HR:68 | RR:20 | Temp:36.4 | SpO2:98,Orange
+fever | Liver transplant status | SBP:130 | DBP:80 | HR:110 | RR:20 | Temp:36.7 | SpO2:98,Orange
+"melena | Acute with haemorrhage, duodenal ulcer | SBP:100 | DBP:60 | HR:74 | RR:20 | Temp:36.2 | SpO2:95",Orange
+"Abdominal pain (finding) | Maternal care for cervical incompetence, 22 weeks or more pregnant ~ less than 34 weeks pregnant | SBP:120 | DBP:80 | HR:101 | RR:20 | Temp:36.8 | SpO2:98",Orange
+"both leg pain | Rhabdomyolysis, lower leg | SBP:130 | DBP:80 | HR:93 | RR:20 | Temp:36.3 | SpO2:99",Orange
+"Left leg pain | Closed, fracture of shaft of femur | SBP:200 | DBP:160 | HR:80 | RR:20 | Temp:36.0 | SpO2:98",Orange
+"knee pain | Pain in limb, knee joint | SBP:110 | DBP:70 | HR:88 | RR:20 | Temp:36.4 | SpO2:98",Orange
+H-Headache | Traumatic subdural hemorrhage without open intracranial wound | SBP:150 | DBP:90 | HR:85 | RR:20 | Temp:36 | SpO2:95,Orange
+needle stick injury | Needlestick injury | SBP:113 | DBP:71 | HR:76 | RR:20 | Temp:36.5 | SpO2:nan,Red
+Left chest pain | Unstable angina | SBP:110 | DBP:70 | HR:92 | RR:20 | Temp:36.7 | SpO2:96,Orange
+palpitation | Palpitation | SBP:119 | DBP:60 | HR:93 | RR:16 | Temp:36.8 | SpO2:nan,Red
+fever | Liver abscess | SBP:156 | DBP:97 | HR:126 | RR:22 | Temp:38 | SpO2:nan,Red
+abd pain | Functional gastrointestinal disorder | SBP:165 | DBP:80 | HR:93 | RR:20 | Temp:37 | SpO2:nan,Red
+fever | Fever | SBP:132 | DBP:65 | HR:85 | RR:20 | Temp:38.3 | SpO2:nan,Red
+dyspnea | Dyspnoea | SBP:?? | DBP:?? | HR:96 | RR:22 | Temp:36.3 | SpO2:78,Orange
+vomiting | Acute gastroenteritis | SBP:199 | DBP:93 | HR:80 | RR:20 | Temp:37.1 | SpO2:nan,Red
+lip laceration | Laceration of oral cavity | SBP:138 | DBP:71 | HR:76 | RR:20 | Temp:36 | SpO2:nan,Red
+ant. chest pain | Ischaemic chest pain | SBP:110 | DBP:80 | HR:101 | RR:20 | Temp:36.3 | SpO2:100,Orange
+?? ?? | Hyperventilation | SBP:176 | DBP:103 | HR:73 | RR:16 | Temp:36.8 | SpO2:nan,Red
+"right lower quadrant abdominal pain | Benign neoplasm of ovary, right | SBP:120 | DBP:80 | HR:84 | RR:20 | Temp:36.6 | SpO2:98",Orange
+right hemiparesis | Cerebral infarction due to thrombosis of middle cerebral artery | SBP:160 | DBP:100 | HR:83 | RR:20 | Temp:36.3 | SpO2:99,Orange
+"leg pain, Lt. | Herniated disc disease of lumbar spine | SBP:165 | DBP:101 | HR:117 | RR:16 | Temp:36.8 | SpO2:nan",Red
+left wrist swelling | Rheumatoid arthritis of wrist | SBP:144 | DBP:86 | HR:81 | RR:16 | Temp:36.8 | SpO2:nan,Red
+watery diarrhea | Acute watery diarrhoea | SBP:110 | DBP:70 | HR:84 | RR:20 | Temp:36.5 | SpO2:99,Orange
+abd pain | Colitis | SBP:170 | DBP:89 | HR:87 | RR:20 | Temp:37.1 | SpO2:nan,Red
+chest pain rt | Atypical chest pain | SBP:116 | DBP:72 | HR:70 | RR:20 | Temp:36 | SpO2:nan,Red
+epigastric pain | Epigastric pain | SBP:156 | DBP:85 | HR:75 | RR:20 | Temp:36.3 | SpO2:nan,Red
+epigastric pain | Infectious or septic colitis | SBP:100 | DBP:60 | HR:90 | RR:20 | Temp:36.0 | SpO2:98,Orange
+V - vomiting | Nause with vomiting | SBP:110 | DBP:60 | HR:72 | RR:20 | Temp:36.0 | SpO2:97,Orange
+HA - Headache | Headache | SBP:100 | DBP:70 | HR:84 | RR:20 | Temp:37.6 | SpO2:98,Orange
+both eye pain | Keratoconjunctivitis due to Acanthamoeba (H19.2*) | SBP:110 | DBP:70 | HR:74 | RR:20 | Temp:36.4 | SpO2:98,Orange
+leg pain left | Complex regional pain syndrome type II of lower limb | SBP:110 | DBP:70 | HR:110 | RR:20 | Temp:36.4 | SpO2:98,Orange
+tooth pain | Toothache | SBP:162 | DBP:107 | HR:62 | RR:20 | Temp:36.2 | SpO2:nan,Red
+acute epigastric pain | Functional gastrointestinal disturbance | SBP:118 | DBP:71 | HR:90 | RR:18 | Temp:36.5 | SpO2:nan,Red
+"upper abdominal pain | Acute pancreatitis, unspecified | SBP:140 | DBP:90 | HR:76 | RR:20 | Temp:36.4 | SpO2:98",Orange
+"Edema, Cheek | Parotitis | SBP:169 | DBP:111 | HR:93 | RR:20 | Temp:37.5 | SpO2:nan",Red
+headache | Headache | SBP:120 | DBP:70 | HR:76 | RR:20 | Temp:36.5 | SpO2:99,Orange
+epigastric pain | Epigastric pain | SBP:100 | DBP:60 | HR:92 | RR:20 | Temp:36.4 | SpO2:96,Orange
+epigastric pain | Unspecified abdominal pain | SBP:140 | DBP:100 | HR:60 | RR:18 | Temp:36.2 | SpO2:97,Orange
+fever | Unspecified abdominal pain | SBP:150 | DBP:80 | HR:64 | RR:20 | Temp:36.5 | SpO2:97,Orange
+"pain, low back | Sprain of cervical spine | SBP:136 | DBP:77 | HR:73 | RR:18 | Temp:36.7 | SpO2:nan",Red
+"Low Back Pain, Undetermined | Low back pain, site unspecified | SBP:110 | DBP:70 | HR:78 | RR:20 | Temp:36.9 | SpO2:99",Orange
+"pain, low back | Acute pyelonephritis | SBP:120 | DBP:87 | HR:81 | RR:18 | Temp:36.8 | SpO2:nan",Red
+hematuria | Gross hematuria | SBP:130 | DBP:80 | HR:90 | RR:20 | Temp:36.6 | SpO2:98,Orange
+"pain, back | Non-ST elevation myocardial infarction | SBP:138 | DBP:80 | HR:87 | RR:18 | Temp:36.8 | SpO2:nan",Red
+both wrist pain | Chronic alcoholism | SBP:100 | DBP:60 | HR:64 | RR:18 | Temp:36.6 | SpO2:100,Orange
+testis pain | Torsion of testis | SBP:130 | DBP:80 | HR:70 | RR:20 | Temp:36.6 | SpO2:99,Orange
+"right upper abdominal pain | Female pelvic inflammatory disease, unspecified | SBP:100 | DBP:60 | HR:80 | RR:20 | Temp:36.2 | SpO2:98",Orange
+Generalized abdominal pain | Unspecified abdominal pain | SBP:120 | DBP:70 | HR:108 | RR:22 | Temp:36.4 | SpO2:99,Orange
+"pain, low back | Low back pain lumbar region | SBP:141 | DBP:97 | HR:64 | RR:18 | Temp:36.8 | SpO2:nan",Red
+"abd pain | Urinary tract infection, site not specified | SBP:130 | DBP:90 | HR:92 | RR:22 | Temp:38.2 | SpO2:98",Orange
+"pain, abdominal | Urinary tract infection | SBP:141 | DBP:74 | HR:76 | RR:18 | Temp:36.5 | SpO2:nan",Red
+"Pain, Hip | Pelvic pain | SBP:194 | DBP:104 | HR:105 | RR:20 | Temp:37.9 | SpO2:nan",Red
+"acute epigastric pain | Upper abdominal pain, unspecified | SBP:120 | DBP:80 | HR:60 | RR:20 | Temp:36.3 | SpO2:99",Orange
+"Abd. pain | Calculus of bile duct with cholangitis, With obstruction | SBP:140 | DBP:90 | HR:88 | RR:20 | Temp:37.1 | SpO2:97",Orange
+"Elbow Injury | Fracture of humerus, supracondyle closed | SBP:150 | DBP:86 | HR:102 | RR:16 | Temp:37.2 | SpO2:nan",Red
+fever | Acute pyelonephritis | SBP:122 | DBP:73 | HR:109 | RR:20 | Temp:39.8 | SpO2:nan,Red
+Rt. flank pain | Acute pyelonephritis | SBP:110 | DBP:60 | HR:75 | RR:20 | Temp:36.5 | SpO2:98,Orange
+H-Headache | Closed multiple fracture of thoracic spine | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36 | SpO2:97,Orange
+headache | Tension-type headache | SBP:100 | DBP:60 | HR:92 | RR:20 | Temp:36.4 | SpO2:98,Orange
+"LLQ pain | Female pelvic inflammatory disease, unspecified | SBP:110 | DBP:60 | HR:85 | RR:20 | Temp:36.8 | SpO2:98",Orange
+rt flank pain | Ureteric stone | SBP:120 | DBP:80 | HR:74 | RR:20 | Temp:36.2 | SpO2:99,Orange
+"occipital area headache | Superficial injury of other parts of head, contusion | SBP:150 | DBP:100 | HR:88 | RR:20 | Temp:36.3 | SpO2:98",Orange
+Lt flank pain | Unspecified abdominal pain | SBP:160 | DBP:80 | HR:66 | RR:20 | Temp:36.2 | SpO2:99,Orange
+RLQ pain | Unspecified abdominal pain | SBP:130 | DBP:80 | HR:80 | RR:22 | Temp:36.8 | SpO2:96,Orange
+"Lt flank pain | Urinary tract infection, site not specified | SBP:110 | DBP:60 | HR:86 | RR:20 | Temp:36.0 | SpO2:98",Orange
+both leg pain | Cellulitis | SBP:214 | DBP:93 | HR:81 | RR:16 | Temp:37.1 | SpO2:nan,Red
+"ocular pain, Lt. | Pupillary block glaucoma | SBP:135 | DBP:101 | HR:103 | RR:18 | Temp:36.2 | SpO2:nan",Red
+Open Wound | Multiple contusion NOS | SBP:80 | DBP:50 | HR:110 | RR:22 | Temp:36.0 | SpO2:98,Orange
+"leg pain left | Complex regional pain syndrome, type I lower leg | SBP:178 | DBP:105 | HR:119 | RR:20 | Temp:37.2 | SpO2:nan",Red
+headache | Headache | SBP:108 | DBP:80 | HR:76 | RR:18 | Temp:36.2 | SpO2:nan,Red
+Arm Injury | Fracture of radius head closed | SBP:135 | DBP:66 | HR:58 | RR:16 | Temp:36.1 | SpO2:nan,Red
+HA | Headache | SBP:152 | DBP:96 | HR:50 | RR:16 | Temp:36.7 | SpO2:nan,Red
+vomiting | Acute gastroenteritis | SBP:138 | DBP:70 | HR:54 | RR:20 | Temp:36.1 | SpO2:nan,Red
+dyspnea | Dyspnea | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:?? | SpO2:nan,Red
+"Blood Pressure, Low | Colitis | SBP:50 | DBP:33 | HR:37 | RR:28 | Temp:?? | SpO2:nan",Red
+"Blood Pressure, Low | Hypotension | SBP:50 | DBP:33 | HR:37 | RR:28 | Temp:?? | SpO2:nan",Red
+"syncope | Compression fracture of lumbar spine L1, closed | SBP:145 | DBP:73 | HR:77 | RR:18 | Temp:37.4 | SpO2:nan",Red
+general weakness | Dizziness | SBP:214 | DBP:95 | HR:66 | RR:20 | Temp:37.2 | SpO2:nan,Red
+dyspnea | Chronic urticaria | SBP:142 | DBP:84 | HR:68 | RR:20 | Temp:36.6 | SpO2:nan,Red
+general weakness | Alcohol addiction | SBP:210 | DBP:114 | HR:97 | RR:18 | Temp:37.4 | SpO2:nan,Red
+"fever | Fever, unspecified | SBP:100 | DBP:60 | HR:80 | RR:20 | Temp:38.3 | SpO2:99",Orange
+fever & chill | Fever | SBP:143 | DBP:70 | HR:130 | RR:20 | Temp:38.1 | SpO2:nan,Red
+"fever | Fever, unspecified | SBP:100 | DBP:60 | HR:92 | RR:20 | Temp:38.0 | SpO2:96",Orange
+"dyspnea | Bradycardia, unspecified | SBP:140 | DBP:90 | HR:32 | RR:20 | Temp:36.7 | SpO2:97",Orange
+"dyspnea | Bacterial pneumonia, unspecified | SBP:150 | DBP:100 | HR:116 | RR:26 | Temp:37.0 | SpO2:68",Orange
+"acute dyspnea | Colon cancer, sigmoid | SBP:65 | DBP:45 | HR:100 | RR:30 | Temp:36 | SpO2:nan",Red
+"dyspnea | Other specified chronic obstructive pulmonary disease, unspecified | SBP:150 | DBP:90 | HR:110 | RR:26 | Temp:36.5 | SpO2:88",Orange
+general weakness | Necrotizing pancreatitis | SBP:129 | DBP:94 | HR:120 | RR:18 | Temp:36.5 | SpO2:nan,Red
+vomiting | Acute gastroenteritis | SBP:123 | DBP:78 | HR:82 | RR:20 | Temp:36.2 | SpO2:nan,Red
+weakness | Presyncope | SBP:158 | DBP:79 | HR:93 | RR:20 | Temp:36.1 | SpO2:nan,Red
+diffuse chest discomfort | Unstable angina | SBP:100 | DBP:60 | HR:60 | RR:20 | Temp:36.0 | SpO2:98,Orange
+dizziness | Dizziness | SBP:187 | DBP:98 | HR:84 | RR:20 | Temp:36.5 | SpO2:nan,Red
+dyspnea | nan | SBP:140 | DBP:80 | HR:86 | RR:24 | Temp:36.4 | SpO2:89,Orange
+"dizziness | Acute renal failure, unspecified | SBP:140 | DBP:100 | HR:58 | RR:20 | Temp:36.1 | SpO2:99",Orange
+D - Diarrhea | Illness NOS | SBP:160 | DBP:100 | HR:108 | RR:20 | Temp:36.5 | SpO2:97,Orange
+general weakness | Diabetic neuropathy polyneuropathy | SBP:194 | DBP:90 | HR:93 | RR:20 | Temp:36.9 | SpO2:nan,Red
+dizziness | Dizziness and giddiness | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.4 | SpO2:99,Orange
+low Hb | Stomach cancer advanced | SBP:96 | DBP:59 | HR:100 | RR:20 | Temp:36 | SpO2:nan,Red
+Suicidal Attempt | Suicide tendency | SBP:143 | DBP:78 | HR:98 | RR:20 | Temp:36.9 | SpO2:nan,Red
+chest palpitation | Panic attack | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36 | SpO2:98,Orange
+general weakness | Unspecified abdominal pain | SBP:120 | DBP:80 | HR:74 | RR:20 | Temp:36.3 | SpO2:97,Orange
+"AVF site bleeding | Chronic kidney disease, unspecified | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.0 | SpO2:95",Orange
+mental change | End stage kidney disease on dialysis | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:?? | SpO2:nan,Red
+"dyspnea | Hydrocephalus, unspecified | SBP:110 | DBP:70 | HR:65 | RR:20 | Temp:36.3 | SpO2:97",Orange
+"mental change | Encephalopathy, unspecified | SBP:110 | DBP:70 | HR:140 | RR:24 | Temp:36.2 | SpO2:92",Orange
+mental change | Traumatic subdural hemorrhage without open intracranial wound | SBP:70 | DBP:?? | HR:100 | RR:20 | Temp:36.0 | SpO2:94,Orange
+"acute delirium | Encephalopathy, unspecified | SBP:100 | DBP:60 | HR:75 | RR:20 | Temp:36.5 | SpO2:98",Orange
+Motor weakness | Dysarthria | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:?? | SpO2:nan,Red
+fever | Fever | SBP:123 | DBP:73 | HR:98 | RR:20 | Temp:38.2 | SpO2:nan,Red
+fever | Community-acquired pneumonia | SBP:102 | DBP:81 | HR:109 | RR:20 | Temp:39.4 | SpO2:nan,Red
+Catheter removal | Percutaneous catheter problem | SBP:161 | DBP:69 | HR:86 | RR:18 | Temp:36.5 | SpO2:nan,Red
+"dyspnea | Heart failure, unspecified | SBP:100 | DBP:60 | HR:64 | RR:20 | Temp:36.2 | SpO2:95",Orange
+Generalized abdominal pain | Acidosis NOS | SBP:90 | DBP:60 | HR:128 | RR:22 | Temp:36 | SpO2:99,Orange
+melena | Hematochezia | SBP:?? | DBP:?? | HR:?? | RR:24 | Temp:37.4 | SpO2:nan,Red
+"hematemesis | Gastrointestinal haemorrhage, unspecified | SBP:80 | DBP:40 | HR:100 | RR:20 | Temp:36.4 | SpO2:98",Orange
+"oliguria | Chronic kidney disease, unspecified | SBP:80 | DBP:40 | HR:80 | RR:20 | Temp:36.4 | SpO2:98",Orange
+dyspnea | Dyspnoea | SBP:100 | DBP:60 | HR:100 | RR:?? | Temp:36.6 | SpO2:??,Orange
+both leg  motor weakness | Hypokalaemic periodic paralysis(familial) | SBP:130 | DBP:100 | HR:88 | RR:20 | Temp:36.7 | SpO2:98,Orange
+Drug Intoxication | Drug intoxication | SBP:105 | DBP:71 | HR:97 | RR:18 | Temp:37 | SpO2:nan,Red
+Amnesia | Transient global amnesia | SBP:100 | DBP:60 | HR:90 | RR:20 | Temp:36.4 | SpO2:98,Orange
+limb paresthesia | Acute pain | SBP:164 | DBP:92 | HR:79 | RR:16 | Temp:36.7 | SpO2:nan,Red
+right hemiparesis | Intracerebral haemorrhage in basal ganglia | SBP:160 | DBP:100 | HR:64 | RR:20 | Temp:36.5 | SpO2:94,Orange
+fever | Acute pharyngotonsillitis | SBP:124 | DBP:83 | HR:109 | RR:20 | Temp:38.8 | SpO2:nan,Red
+fever | Acute pyelonephritis | SBP:140 | DBP:94 | HR:105 | RR:20 | Temp:39.5 | SpO2:nan,Red
+"AVF malfunction | Chronic kidney disease, unspecified | SBP:130 | DBP:100 | HR:86 | RR:20 | Temp:36.5 | SpO2:97",Orange
+"post neck pain | Cellulitis, unspecified | SBP:130 | DBP:80 | HR:82 | RR:20 | Temp:37.2 | SpO2:98",Orange
+generalized urticaria | Allergic urticaria | SBP:120 | DBP:80 | HR:92 | RR:20 | Temp:36.1 | SpO2:94,Orange
+headache | Headache | SBP:120 | DBP:70 | HR:95 | RR:20 | Temp:36.5 | SpO2:100,Orange
+left facial numbness | Cellulitis of external ear | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.4 | SpO2:100,Orange
+upper abdominal pain | Observation for suspected malignant neoplasm | SBP:120 | DBP:80 | HR:74 | RR:20 | Temp:36.3 | SpO2:98,Orange
+Rt. flank pain | Ureteric stone | SBP:110 | DBP:60 | HR:70 | RR:22 | Temp:36.0 | SpO2:98,Orange
+"arm pain, Rt | Complex regional pain syndrome type II | SBP:140 | DBP:100 | HR:78 | RR:20 | Temp:36.5 | SpO2:99",Orange
+"erection, penile | Priapism | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:?? | SpO2:??",Orange
+"melena | Gastrointestinal haemorrhage, unspecified | SBP:90 | DBP:50 | HR:74 | RR:20 | Temp:36.2 | SpO2:99",Orange
+dysarthria | Cerebral infarction due to unspecified occlusion or stenosis of middle cerebral artery | SBP:160 | DBP:90 | HR:84 | RR:20 | Temp:37.2 | SpO2:99,Orange
+"PPROM | Preterm labour without delivery, 22 weeks or more and less than 34weeks pregnant | SBP:120 | DBP:80 | HR:98 | RR:20 | Temp:36.5 | SpO2:98",Orange
+"dyspnea | Atrioventricular block, complete | SBP:130 | DBP:80 | HR:36 | RR:20 | Temp:36.2 | SpO2:97",Orange
+Facial Palsy | Facial palsy | SBP:100 | DBP:60 | HR:70 | RR:20 | Temp:36.5 | SpO2:98,Orange
+Urticarial rash | Allergic urticaria | SBP:196 | DBP:102 | HR:72 | RR:20 | Temp:37 | SpO2:nan,Red
+FB in eye | Foreign body in eye | SBP:190 | DBP:110 | HR:58 | RR:18 | Temp:36.3 | SpO2:nan,Red
+abdomen discomfort | Functional gastrointestinal disorder | SBP:151 | DBP:77 | HR:118 | RR:18 | Temp:36.9 | SpO2:nan,Red
+?? ??? ?? | Dislocation of jaw | SBP:137 | DBP:76 | HR:77 | RR:20 | Temp:36.3 | SpO2:nan,Red
+?? | Chest pain | SBP:?? | DBP:?? | HR:?? | RR:16 | Temp:35.9 | SpO2:nan,Red
+"Open Wound | Open wound of other parts of head, face | SBP:110 | DBP:70 | HR:78 | RR:20 | Temp:36.2 | SpO2:99",Orange
+hand tingling sense | Injury of finger | SBP:194 | DBP:101 | HR:79 | RR:18 | Temp:36.8 | SpO2:nan,Red
+Dislocation of Jaw | Dislocation of jaw | SBP:130 | DBP:90 | HR:82 | RR:20 | Temp:36.4 | SpO2:98,Orange
+Foreign body sensation in throat | Chronic sore throat | SBP:120 | DBP:80 | HR:66 | RR:20 | Temp:36.3 | SpO2:99,Orange
+Rt. Chest pain | Other chest pain | SBP:110 | DBP:80 | HR:84 | RR:20 | Temp:36.6 | SpO2:98,Orange
+chest wall pain left | Pneumothorax | SBP:143 | DBP:78 | HR:79 | RR:20 | Temp:37.2 | SpO2:nan,Red
+head trauma | Head trauma | SBP:151 | DBP:95 | HR:80 | RR:18 | Temp:36.6 | SpO2:nan,Red
+HA | Superficial injury of head contusion | SBP:142 | DBP:87 | HR:75 | RR:16 | Temp:36.5 | SpO2:nan,Red
+F/C-fever/chills | Cellulitis of leg | SBP:120 | DBP:80 | HR:104 | RR:20 | Temp:38.2 | SpO2:98,Orange
+blurred vision | Hyphaema | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.8 | SpO2:98,Orange
+scalp lac. | Laceration of scalp | SBP:142 | DBP:94 | HR:103 | RR:16 | Temp:35.7 | SpO2:nan,Red
+Rt side numbness | Cerebrovascular accident NOS | SBP:140 | DBP:80 | HR:68 | RR:20 | Temp:36.5 | SpO2:98,Orange
+epigastric pain | Obstructive ileus NOS | SBP:130 | DBP:90 | HR:78 | RR:22 | Temp:36 | SpO2:99,Orange
+vaginal bleeding | Carcinoma in situ of cervix | SBP:134 | DBP:81 | HR:78 | RR:20 | Temp:36.8 | SpO2:nan,Red
+vomiting | Acute gastroenteritis | SBP:124 | DBP:73 | HR:79 | RR:18 | Temp:36.5 | SpO2:nan,Red
+"Flank pain, Rt. | Contusion of front wall of thorax | SBP:130 | DBP:90 | HR:80 | RR:20 | Temp:36.4 | SpO2:99",Orange
+low abdominal pain | Liver transplant status | SBP:100 | DBP:60 | HR:74 | RR:18 | Temp:36.4 | SpO2:99,Orange
+ant. chest pain | Unstable angina | SBP:150 | DBP:100 | HR:78 | RR:22 | Temp:36.4 | SpO2:96,Orange
+Ankle Injury | Sprain of ankle | SBP:119 | DBP:74 | HR:68 | RR:16 | Temp:36.7 | SpO2:nan,Red
+"pain, periumbilical | Acute cholecystitis | SBP:130 | DBP:80 | HR:98 | RR:22 | Temp:37.2 | SpO2:99",Orange
+"abdominal pain, Rt | Renal and perinephric abscess | SBP:130 | DBP:80 | HR:74 | RR:20 | Temp:37.6 | SpO2:98",Orange
+Arm Injury | Fracture of clavicle closed | SBP:129 | DBP:68 | HR:74 | RR:16 | Temp:36.6 | SpO2:nan,Red
+Abd. pain | Unspecified abdominal pain | SBP:120 | DBP:70 | HR:60 | RR:20 | Temp:36.4 | SpO2:98,Orange
+"Discomfort, Chest | Acute coronary syndrome | SBP:106 | DBP:70 | HR:73 | RR:20 | Temp:36.6 | SpO2:nan",Red
+mental change | Traumatic subdural hemorrhage without open intracranial wound | SBP:160 | DBP:90 | HR:88 | RR:?? | Temp:36.4 | SpO2:99,Orange
+"pain, flank | Ureter stone | SBP:150 | DBP:87 | HR:79 | RR:18 | Temp:36.5 | SpO2:nan",Red
+Urticarial rash | Urticaria | SBP:149 | DBP:92 | HR:101 | RR:20 | Temp:36 | SpO2:nan,Red
+"pain, chest | Chest pain | SBP:141 | DBP:77 | HR:45 | RR:18 | Temp:36 | SpO2:nan",Red
+abd pain | Symptomatic gallbladder stone without obstruction | SBP:189 | DBP:100 | HR:79 | RR:18 | Temp:36.3 | SpO2:nan,Red
+"pain, low back | Low back pain sacral and sacrococcygeal region | SBP:197 | DBP:109 | HR:74 | RR:18 | Temp:36.8 | SpO2:nan",Red
+"pain, chest | Chest pain | SBP:150 | DBP:93 | HR:73 | RR:18 | Temp:36.8 | SpO2:nan",Red
+LBP - Low back pain | Injury of lower back | SBP:155 | DBP:84 | HR:71 | RR:20 | Temp:37 | SpO2:nan,Red
+fever | Fever | SBP:180 | DBP:103 | HR:100 | RR:20 | Temp:37.5 | SpO2:nan,Red
+for A/tapping | Liver cirrhosis Child-Pugh A | SBP:131 | DBP:54 | HR:69 | RR:16 | Temp:37.4 | SpO2:nan,Red
+"Discomfort, Chest | Sprain and strain of rib | SBP:131 | DBP:73 | HR:70 | RR:20 | Temp:36.7 | SpO2:nan",Red
+?? ?? | Epigastric pain | SBP:133 | DBP:101 | HR:121 | RR:20 | Temp:36 | SpO2:nan,Red
+??? ?? | Constipation | SBP:120 | DBP:76 | HR:100 | RR:20 | Temp:36 | SpO2:nan,Red
+HA | Headache | SBP:150 | DBP:80 | HR:86 | RR:16 | Temp:37.3 | SpO2:nan,Red
+headache | Headache | SBP:168 | DBP:87 | HR:65 | RR:20 | Temp:36.8 | SpO2:nan,Red
+acute epigastric pain | Acute gastritis | SBP:141 | DBP:83 | HR:58 | RR:16 | Temp:36.2 | SpO2:nan,Red
+throat pain | Acute pharyngotonsillitis | SBP:161 | DBP:97 | HR:90 | RR:20 | Temp:39.3 | SpO2:nan,Red
+"H-Headache | Non-insulin-dependent diabetes of the young, with nonketotic hyperglycemic-hyperosmolar coma(NKHHC) | SBP:100 | DBP:60 | HR:76 | RR:20 | Temp:36.3 | SpO2:99",Orange
+ocular pain | Acute conjunctivitis | SBP:120 | DBP:75 | HR:89 | RR:18 | Temp:36.2 | SpO2:nan,Red
+PTx - Pneumothorax | Pneumothorax | SBP:125 | DBP:66 | HR:75 | RR:20 | Temp:36.5 | SpO2:nan,Red
+"abd pain | Abdomen pain, generalized | SBP:136 | DBP:90 | HR:98 | RR:20 | Temp:37 | SpO2:nan",Red
+Abd. pain | Hirschsprung's disease | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.8 | SpO2:98,Orange
+"lower abdominal pain | Regional colitis, unspecified | SBP:110 | DBP:70 | HR:104 | RR:22 | Temp:37.5 | SpO2:99",Orange
+abd pain | Acute gastroenteritis | SBP:120 | DBP:70 | HR:105 | RR:18 | Temp:36.3 | SpO2:nan,Red
+left knee swelling | Cellulitis | SBP:166 | DBP:77 | HR:85 | RR:18 | Temp:36.8 | SpO2:nan,Red
+sorethroat | Peritonsillar abscess | SBP:126 | DBP:75 | HR:83 | RR:20 | Temp:37.2 | SpO2:nan,Red
+"laceration, chin | Laceration of face | SBP:115 | DBP:82 | HR:115 | RR:18 | Temp:36.2 | SpO2:nan",Red
+abd pain | Acute gastritis | SBP:96 | DBP:71 | HR:79 | RR:20 | Temp:37 | SpO2:nan,Red
+acute epigastric pain | Acute gastroenteritis | SBP:128 | DBP:75 | HR:111 | RR:18 | Temp:36.2 | SpO2:nan,Red
+Vaginal Bleeding | Vaginal bleeding | SBP:114 | DBP:79 | HR:119 | RR:20 | Temp:37.1 | SpO2:nan,Red
+"Burn, arm | Burn, first degree | SBP:153 | DBP:80 | HR:106 | RR:20 | Temp:36.7 | SpO2:nan",Red
+abd pain | Colitis | SBP:140 | DBP:92 | HR:109 | RR:20 | Temp:37.2 | SpO2:nan,Red
+epigastric pain | Acute gastroenteritis | SBP:115 | DBP:70 | HR:95 | RR:18 | Temp:36.7 | SpO2:nan,Red
+dysuria | Acute cystitis | SBP:139 | DBP:67 | HR:95 | RR:20 | Temp:36 | SpO2:nan,Red
+"pain, chest | Chest pain | SBP:141 | DBP:63 | HR:64 | RR:20 | Temp:36 | SpO2:nan",Red
+Gingival bleeding | Gingival disease | SBP:136 | DBP:84 | HR:86 | RR:20 | Temp:36.5 | SpO2:nan,Red
+anal bleeding | Colitis | SBP:148 | DBP:69 | HR:87 | RR:20 | Temp:37.2 | SpO2:nan,Red
+"pain, chest | Chest pain | SBP:160 | DBP:94 | HR:114 | RR:20 | Temp:37.1 | SpO2:nan",Red
+"swelling, neck | Acute pharyngotonsillitis | SBP:134 | DBP:69 | HR:68 | RR:16 | Temp:36.9 | SpO2:nan",Red
+headache | Headache | SBP:152 | DBP:96 | HR:74 | RR:20 | Temp:36 | SpO2:nan,Red
+FB in pharynx | Foreign body in throat food | SBP:117 | DBP:71 | HR:80 | RR:20 | Temp:36 | SpO2:nan,Red
+abdomen pain | Constipation | SBP:101 | DBP:66 | HR:67 | RR:20 | Temp:36 | SpO2:nan,Red
+"injury, finger | Laceration of finger without nail damage | SBP:159 | DBP:83 | HR:74 | RR:20 | Temp:36.5 | SpO2:nan",Red
+abd pain | Acute gastroenteritis | SBP:121 | DBP:76 | HR:74 | RR:16 | Temp:36 | SpO2:nan,Red
+chest discomfort left | Other chest pain | SBP:120 | DBP:80 | HR:72 | RR:20 | Temp:36.6 | SpO2:98,Orange
+LLQ pain | Unspecified abdominal pain | SBP:130 | DBP:80 | HR:92 | RR:20 | Temp:36.5 | SpO2:97,Orange
+vomiting | Vomiting | SBP:115 | DBP:74 | HR:85 | RR:16 | Temp:36.7 | SpO2:nan,Red
+Knee Injury | Multiple abrasion | SBP:136 | DBP:79 | HR:94 | RR:16 | Temp:36.2 | SpO2:nan,Red
+LBP - Low back pain | Fracture of coccyx closed | SBP:149 | DBP:90 | HR:95 | RR:20 | Temp:36 | SpO2:nan,Red
+headache | Headache | SBP:119 | DBP:95 | HR:75 | RR:18 | Temp:36.5 | SpO2:nan,Red
+facial injury | Fracture of orbital wall closed | SBP:117 | DBP:65 | HR:82 | RR:20 | Temp:36.2 | SpO2:nan,Red
+epigastric pain | Acute gastroenteritis | SBP:145 | DBP:78 | HR:73 | RR:20 | Temp:36.2 | SpO2:nan,Red
+eyebrow laceration | Laceration of face | SBP:148 | DBP:92 | HR:106 | RR:20 | Temp:36.7 | SpO2:nan,Red
+abd pain | Acute appendicitis | SBP:120 | DBP:72 | HR:90 | RR:20 | Temp:37.3 | SpO2:nan,Red
+"pain, foot | Contusion of foot | SBP:149 | DBP:99 | HR:85 | RR:20 | Temp:36.5 | SpO2:nan",Red
+blurred vision | Corneal abrasion | SBP:100 | DBP:60 | HR:86 | RR:20 | Temp:36.3 | SpO2:99,Orange
+"pain, chest | Atypical chest pain | SBP:134 | DBP:81 | HR:82 | RR:20 | Temp:36.5 | SpO2:nan",Red
+vomiting | Acute gastroenteritis | SBP:138 | DBP:88 | HR:97 | RR:20 | Temp:36 | SpO2:nan,Red
+"vaginal spotting | Injury of uterus (S376) without open wound, concussion injuries | SBP:131 | DBP:63 | HR:82 | RR:20 | Temp:37 | SpO2:nan",Red
+abdomen pain | Acute gastroenteritis | SBP:138 | DBP:91 | HR:68 | RR:20 | Temp:36 | SpO2:nan,Red
+"Open Wound | Open wound of other parts of head, face | SBP:100 | DBP:60 | HR:80 | RR:20 | Temp:36.0 | SpO2:98",Orange
+anxiety | Anxiety disorder | SBP:156 | DBP:99 | HR:80 | RR:18 | Temp:36.6 | SpO2:nan,Red
+?? ??? | Nausea | SBP:199 | DBP:112 | HR:111 | RR:20 | Temp:36.9 | SpO2:nan,Red
+myalgia | Acute tonsillitis not specified as recurrent | SBP:136 | DBP:72 | HR:106 | RR:20 | Temp:37.3 | SpO2:nan,Red
+headache | Acute gastroenteritis | SBP:105 | DBP:77 | HR:67 | RR:20 | Temp:37.1 | SpO2:nan,Red
+headache | Headache | SBP:125 | DBP:83 | HR:64 | RR:16 | Temp:36.6 | SpO2:nan,Red
+"right monoparesis | Intracerebral haemorrhage in hemisphere, subcortical | SBP:110 | DBP:70 | HR:64 | RR:20 | Temp:36.9 | SpO2:99",Orange
+throat pain | Chronic sore throat | SBP:100 | DBP:60 | HR:98 | RR:20 | Temp:36.1 | SpO2:98,Orange
+"pain, periumbilical | Other Crohns disease, unspecified | SBP:100 | DBP:70 | HR:74 | RR:20 | Temp:36.1 | SpO2:99",Orange
+"pain, low back | Back pain | SBP:109 | DBP:77 | HR:79 | RR:16 | Temp:36 | SpO2:nan",Red
+Rt abd pain | Acute gastroenteritis | SBP:121 | DBP:86 | HR:80 | RR:16 | Temp:36.2 | SpO2:nan,Red
+RLQ abd. pain | Acute appendicitis | SBP:114 | DBP:82 | HR:94 | RR:20 | Temp:36.7 | SpO2:nan,Red
+"Lt flank pain | Fracture of rib other, closed | SBP:178 | DBP:122 | HR:85 | RR:20 | Temp:36.5 | SpO2:nan",Red
+With chest discomfort | Other chest pain | SBP:120 | DBP:80 | HR:68 | RR:20 | Temp:36.4 | SpO2:99,Orange
+"ocular pain, Rt. | Corneal abrasion | SBP:130 | DBP:80 | HR:80 | RR:20 | Temp:36 | SpO2:97",Orange
+left eyelid laceration | Laceration of face | SBP:178 | DBP:102 | HR:72 | RR:20 | Temp:36.5 | SpO2:nan,Red
+Chest pain NOS (finding) | Obstructive hypertrophic cardiomyopathy | SBP:100 | DBP:70 | HR:83 | RR:20 | Temp:37 | SpO2:97,Orange
+"ocular pain, Lt. | Epidemic keratoconjunctivitis | SBP:110 | DBP:70 | HR:74 | RR:20 | Temp:36.6 | SpO2:98",Orange
+sorethroat | Acute laryngitis | SBP:151 | DBP:97 | HR:73 | RR:20 | Temp:36.6 | SpO2:nan,Red
+epigastric pain | Acute gastroenteritis | SBP:136 | DBP:79 | HR:74 | RR:20 | Temp:36.7 | SpO2:nan,Red
+Midmenstrual pain | Dysmenorrhea | SBP:131 | DBP:79 | HR:60 | RR:16 | Temp:36 | SpO2:nan,Red
+fever | Ureteric stone | SBP:120 | DBP:80 | HR:100 | RR:20 | Temp:36.5 | SpO2:99,Orange
+"diffuse abdominal pain | Upper abdominal pain, unspecified | SBP:110 | DBP:70 | HR:76 | RR:20 | Temp:36.5 | SpO2:98",Orange
+Eye Injury | Subconjunctival hemorrhage | SBP:113 | DBP:76 | HR:59 | RR:20 | Temp:36.5 | SpO2:nan,Red
+headache | Headache | SBP:100 | DBP:60 | HR:80 | RR:20 | Temp:36.4 | SpO2:98,Orange
+LOC - Loss of consciousness | Syncope | SBP:140 | DBP:80 | HR:105 | RR:20 | Temp:36.8 | SpO2:98,Orange
+Lt flank pain | Acute gastroenteritis | SBP:128 | DBP:87 | HR:102 | RR:20 | Temp:36.5 | SpO2:nan,Red
+ant. chest pain | Unstable angina | SBP:140 | DBP:100 | HR:76 | RR:18 | Temp:36.1 | SpO2:99,Orange
+cough | Cough | SBP:157 | DBP:109 | HR:86 | RR:22 | Temp:36.8 | SpO2:nan,Red
+abd pain | Epigastric pain | SBP:114 | DBP:77 | HR:77 | RR:16 | Temp:37.4 | SpO2:nan,Red
+painful skin lesion | Herpes zoster | SBP:161 | DBP:101 | HR:76 | RR:18 | Temp:36.2 | SpO2:nan,Red
+ant. chest pain | Pericardial effusion (noninflammatory) | SBP:120 | DBP:80 | HR:82 | RR:20 | Temp:36.1 | SpO2:100,Orange
+Rt abd pain | Herpes zoster | SBP:101 | DBP:79 | HR:86 | RR:16 | Temp:36.2 | SpO2:nan,Red
+upper abdominal pain | Acute gastritis | SBP:138 | DBP:82 | HR:86 | RR:20 | Temp:36.3 | SpO2:nan,Red
+H-Headache | Headache | SBP:120 | DBP:80 | HR:62 | RR:20 | Temp:36.2 | SpO2:99,Orange
+"Leg pain, NOS | Complex regional pain syndrome type II | SBP:110 | DBP:80 | HR:80 | RR:20 | Temp:36.4 | SpO2:??",Orange
+leg pain | Complex regional pain syndrome type II | SBP:120 | DBP:80 | HR:88 | RR:20 | Temp:36.6 | SpO2:98,Orange
+RLQ pain | Ureter stone | SBP:144 | DBP:96 | HR:97 | RR:18 | Temp:37 | SpO2:nan,Red
+"abd pain | Malignant neoplasm of body of stomach, early | SBP:110 | DBP:70 | HR:73 | RR:20 | Temp:36.2 | SpO2:98",Orange
+"Open Wound | Open wound of head, part unspecified | SBP:130 | DBP:90 | HR:88 | RR:20 | Temp:36.6 | SpO2:98",Orange
+"Open Wound | Open wound of other parts of head, face | SBP:120 | DBP:70 | HR:70 | RR:18 | Temp:36.4 | SpO2:98",Orange
+"bleeding, knee | Hemangioma of knee | SBP:129 | DBP:83 | HR:70 | RR:20 | Temp:36.8 | SpO2:nan",Red
+headache | Headache | SBP:148 | DBP:90 | HR:108 | RR:20 | Temp:36.9 | SpO2:nan,Red
+Rt. flank pain | Ureter stone | SBP:123 | DBP:72 | HR:75 | RR:20 | Temp:36.4 | SpO2:nan,Red
+Rt. flank pain | Acute pyelonephritis | SBP:120 | DBP:80 | HR:98 | RR:20 | Temp:36.8 | SpO2:99,Orange
+"Open Wound | Open wound of other parts of head, face | SBP:130 | DBP:90 | HR:72 | RR:20 | Temp:36.5 | SpO2:99",Orange
+"LLQ pain | Leiomyoma of uterus, unspecified | SBP:100 | DBP:60 | HR:76 | RR:18 | Temp:36.4 | SpO2:95",Orange
+HA | Headache | SBP:136 | DBP:97 | HR:91 | RR:16 | Temp:37 | SpO2:nan,Red
+dyspnea | Acute HIV infection syndrome | SBP:130 | DBP:80 | HR:102 | RR:20 | Temp:37.1 | SpO2:98,Orange
+"Pain, Ankle | Gout, unspecified, ankle joint | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.0 | SpO2:98",Orange
+Abd. pain | Unspecified abdominal pain | SBP:120 | DBP:80 | HR:72 | RR:20 | Temp:36.9 | SpO2:98,Orange
+abdomen pain | Acute gastroenteritis | SBP:140 | DBP:75 | HR:68 | RR:20 | Temp:36 | SpO2:nan,Red
+chest palpitation | Palpitations | SBP:100 | DBP:60 | HR:86 | RR:20 | Temp:36.8 | SpO2:98,Orange
+"pain, neck | Injury of neck | SBP:182 | DBP:119 | HR:70 | RR:20 | Temp:36.5 | SpO2:nan",Red
+"ocular pain, Rt. | Corneal abrasion | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.8 | SpO2:98",Orange
+Foreign Body Sense | Chronic sore throat | SBP:120 | DBP:70 | HR:100 | RR:20 | Temp:36.4 | SpO2:96,Orange
+"abd pain | Acute appendicitis, other and unspecified | SBP:120 | DBP:80 | HR:76 | RR:20 | Temp:36.3 | SpO2:98",Orange
+"Open Wound | Open wound of other parts of head, face | SBP:130 | DBP:80 | HR:110 | RR:20 | Temp:36.6 | SpO2:97",Orange
+Abd. pain | Unspecified abdominal pain | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.3 | SpO2:98,Orange
+mental change | Hypo-osmolality and hyponatraemia | SBP:100 | DBP:60 | HR:100 | RR:20 | Temp:36. | SpO2:90,Orange
+"Open Wound | Open wound of other parts of head, face | SBP:120 | DBP:80 | HR:74 | RR:20 | Temp:36.2 | SpO2:98",Orange
+HA - Headache | Headache | SBP:150 | DBP:90 | HR:62 | RR:20 | Temp:36.0 | SpO2:98,Orange
+ant. chest pain | Ischaemic chest pain | SBP:110 | DBP:80 | HR:84 | RR:20 | Temp:36.6 | SpO2:98,Orange
+whirling type vertigo | Anxiety disorder | SBP:138 | DBP:98 | HR:68 | RR:20 | Temp:36 | SpO2:nan,Red
+rt flank pain | Kidney and ureter stone | SBP:145 | DBP:92 | HR:65 | RR:20 | Temp:36.6 | SpO2:nan,Red
+rt. side neck pain | Herniated disc disease of cervical spine | SBP:144 | DBP:89 | HR:74 | RR:20 | Temp:36 | SpO2:nan,Red
+H-Headache | Headache | SBP:150 | DBP:100 | HR:98 | RR:20 | Temp:36.4 | SpO2:98,Orange
+diffuse abdominal pain | Unspecified abdominal pain | SBP:150 | DBP:100 | HR:98 | RR:20 | Temp:36.4 | SpO2:97,Orange
+fever | Abscess of liver | SBP:120 | DBP:80 | HR:66 | RR:20 | Temp:36.6 | SpO2:98,Orange
+"Open Wound | Open wound of other parts of head, face | SBP:110 | DBP:70 | HR:88 | RR:20 | Temp:36.7 | SpO2:98",Orange
+RUQ pain | Unspecified abdominal pain | SBP:110 | DBP:70 | HR:100 | RR:20 | Temp:37.0 | SpO2:98,Orange
+ant. chest pain | Other chest pain | SBP:110 | DBP:70 | HR:72 | RR:20 | Temp:36.1 | SpO2:99,Orange
+arm pain | Complex regional pain syndrome type II | SBP:130 | DBP:90 | HR:88 | RR:20 | Temp:36.3 | SpO2:98,Orange
+finger laceration wound | Laceration of finger without nail damage | SBP:182 | DBP:101 | HR:80 | RR:18 | Temp:36 | SpO2:nan,Red
+"head trauma | Injury of head, closed | SBP:119 | DBP:78 | HR:74 | RR:20 | Temp:36.7 | SpO2:nan",Red
+pain on Knee | Alcohol abuse | SBP:111 | DBP:69 | HR:101 | RR:20 | Temp:36.5 | SpO2:nan,Red
+abd pain | Acute gastroenteritis | SBP:152 | DBP:96 | HR:71 | RR:20 | Temp:37 | SpO2:nan,Red
+Left chest pain | Ischaemic chest pain | SBP:150 | DBP:90 | HR:68 | RR:20 | Temp:36.4 | SpO2:99,Orange
+Epigastric discomfort(+) | Epigastric pain | SBP:120 | DBP:80 | HR:78 | RR:20 | Temp:36.2 | SpO2:97,Orange
+both leg pain | Knee pain | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:?? | SpO2:nan,Red
+abd pain | Cholangitis | SBP:155 | DBP:89 | HR:81 | RR:20 | Temp:36.3 | SpO2:nan,Red
+abd. Distension | Hepatocellular carcinoma | SBP:110 | DBP:70 | HR:94 | RR:20 | Temp:36.2 | SpO2:98,Orange
+epigastric pain | Acute gastroenteritis | SBP:111 | DBP:57 | HR:56 | RR:18 | Temp:36.2 | SpO2:nan,Red
+for medication | Small cell lung cancer left | SBP:133 | DBP:74 | HR:98 | RR:20 | Temp:36 | SpO2:nan,Red
+"ocular pain, Rt. | Corneal abrasion | SBP:110 | DBP:70 | HR:84 | RR:20 | Temp:36.0 | SpO2:97",Orange
+"Lt flank pain | Acute pancreatitis, unspecified | SBP:120 | DBP:80 | HR:96 | RR:20 | Temp:36.5 | SpO2:99",Orange
+ant. chest pain | Varient angina | SBP:140 | DBP:90 | HR:70 | RR:20 | Temp:36.3 | SpO2:99,Orange
+headache | Headache | SBP:180 | DBP:100 | HR:68 | RR:22 | Temp:36.2 | SpO2:98,Orange
+Lt hemiparesis | Cerebral infarction due to thrombosis of middle cerebral artery | SBP:150 | DBP:100 | HR:55 | RR:20 | Temp:36.0 | SpO2:98,Orange
+ant. chest pain | Myocardial infarction with non-ST elevation | SBP:140 | DBP:100 | HR:70 | RR:20 | Temp:36.0 | SpO2:98,Orange
+"Open Wound | Open wound of other parts of head, face | SBP:110 | DBP:70 | HR:60 | RR:20 | Temp:36.3 | SpO2:94",Orange
+"abdominal pain, Rt | Acute pancreatitis, unspecified | SBP:160 | DBP:100 | HR:98 | RR:20 | Temp:36.5 | SpO2:97",Orange
+Left chest pain | Other chest pain | SBP:120 | DBP:80 | HR:96 | RR:20 | Temp:36.5 | SpO2:98,Orange
+ant. chest pain | Unstable angina | SBP:160 | DBP:100 | HR:80 | RR:20 | Temp:36.0 | SpO2:98,Orange
+"pain, flank | Ureter stone | SBP:128 | DBP:78 | HR:69 | RR:18 | Temp:36.5 | SpO2:nan",Red
+LLQ pain | Constipation | SBP:142 | DBP:89 | HR:135 | RR:20 | Temp:36.8 | SpO2:nan,Red
+abd pain | Spasm | SBP:163 | DBP:83 | HR:71 | RR:20 | Temp:36.2 | SpO2:nan,Red
+upper abdominal pain | Obstructive ileus NOS | SBP:100 | DBP:60 | HR:60 | RR:20 | Temp:36.5 | SpO2:99,Orange
+"Open Wound | Open wound of other parts of head, face | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.8 | SpO2:98",Orange
+headache | Granuloma | SBP:167 | DBP:86 | HR:60 | RR:20 | Temp:36.8 | SpO2:nan,Red
+left eye pain | Corneal abrasion | SBP:120 | DBP:80 | HR:88 | RR:20 | Temp:36.6 | SpO2:97,Orange
+Rt hemiparesis | Cerebral infarction due to thrombosis of basilar artery | SBP:150 | DBP:100 | HR:88 | RR:20 | Temp:36.0 | SpO2:98,Orange
+ant. chest pain | Contusion of front wall of thorax | SBP:100 | DBP:60 | HR:84 | RR:20 | Temp:36.4 | SpO2:98,Orange
+???? | Rash | SBP:90 | DBP:53 | HR:109 | RR:16 | Temp:37 | SpO2:nan,Red
+"ant. chest pain | Pneumonia, unspecified | SBP:150 | DBP:90 | HR:100 | RR:20 | Temp:37.4 | SpO2:98",Orange
+"dyspnea | Atrial fibrillation and atrial flutter, unspecified | SBP:110 | DBP:70 | HR:67 | RR:20 | Temp:36.0 | SpO2:96",Orange
+"abdominal pain, Rt | Gallstone(impacted) of gallbladder with cholecystitis (chronic), With obstruction | SBP:110 | DBP:70 | HR:78 | RR:20 | Temp:36.3 | SpO2:98",Orange
+head trauma | Head trauma | SBP:105 | DBP:58 | HR:62 | RR:20 | Temp:36.3 | SpO2:nan,Red
+ant. chest pain | Varient angina | SBP:130 | DBP:90 | HR:78 | RR:20 | Temp:36.3 | SpO2:97,Orange
+"dizziness | Atrial fibrillation and atrial flutter, unspecified | SBP:150 | DBP:80 | HR:61 | RR:20 | Temp:36.4 | SpO2:97",Orange
+Abd. pain | Unspecified abdominal pain | SBP:130 | DBP:100 | HR:78 | RR:20 | Temp:36.4 | SpO2:96,Orange
+ant. chest pain | Ischaemic chest pain | SBP:110 | DBP:70 | HR:84 | RR:20 | Temp:36.4 | SpO2:99,Orange
+VOIDING PAIN | Acute urinary retension | SBP:129 | DBP:82 | HR:64 | RR:20 | Temp:36.6 | SpO2:nan,Red
+??? | Acute gastroenteritis | SBP:127 | DBP:63 | HR:97 | RR:20 | Temp:37.5 | SpO2:nan,Red
+LOC - Loss of consciousness | Dizziness and giddiness | SBP:130 | DBP:80 | HR:80 | RR:20 | Temp:36.5 | SpO2:97,Orange
+ant. chest pain | Other chest pain | SBP:120 | DBP:80 | HR:63 | RR:20 | Temp:36.0 | SpO2:97,Orange
+"RLQ pain | Acute appendicitis, other and unspecified | SBP:120 | DBP:80 | HR:88 | RR:20 | Temp:36.3 | SpO2:97",Orange
+LOC | Syncope | SBP:110 | DBP:70 | HR:62 | RR:22 | Temp:36.0 | SpO2:95,Orange
+"pain, chest | Chest pain | SBP:140 | DBP:98 | HR:96 | RR:20 | Temp:36 | SpO2:nan",Red
+"Pain, Eye | Absolute glaucoma | SBP:150 | DBP:72 | HR:78 | RR:20 | Temp:36.1 | SpO2:nan",Red
+dizziness | Dizziness and giddiness | SBP:170 | DBP:100 | HR:80 | RR:20 | Temp:36.2 | SpO2:99,Orange
+left thigh swelling | Cellulitis | SBP:138 | DBP:70 | HR:78 | RR:20 | Temp:37 | SpO2:nan,Red
+abd pain | Acute gastroenteritis | SBP:126 | DBP:70 | HR:86 | RR:20 | Temp:36.5 | SpO2:nan,Red
+diarrhea | Acute watery diarrhoea | SBP:140 | DBP:100 | HR:80 | RR:20 | Temp:36.2 | SpO2:98,Orange
+ant. chest pain | Ischaemic chest pain | SBP:160 | DBP:90 | HR:74 | RR:20 | Temp:36.7 | SpO2:98,Orange
+??? ? ??? | Benign prostatic hyperplasia with obstruction | SBP:149 | DBP:80 | HR:94 | RR:20 | Temp:36.8 | SpO2:nan,Red
+abd pain | Observation for suspected malignant neoplasm | SBP:170 | DBP:100 | HR:80 | RR:20 | Temp:36.0 | SpO2:98,Orange
+"ant. chest pain | Atrial fibrillation and atrial flutter, unspecified | SBP:100 | DBP:60 | HR:54 | RR:20 | Temp:36.5 | SpO2:96",Orange
+"ant. chest pain | Acute myocardial infarction, unspecified | SBP:150 | DBP:80 | HR:66 | RR:20 | Temp:36.2 | SpO2:95",Orange
+diffuse chest discomfort | Pericardial effusion (noninflammatory) | SBP:100 | DBP:60 | HR:99 | RR:22 | Temp:36.0 | SpO2:99,Orange
+dyspnea | Ischaemic chest pain | SBP:100 | DBP:60 | HR:106 | RR:20 | Temp:36.1 | SpO2:93,Orange
+epigastric pain | Epigastric pain | SBP:125 | DBP:66 | HR:97 | RR:20 | Temp:36 | SpO2:nan,Red
+"general weakness | Atrioventricular block, second degree | SBP:140 | DBP:100 | HR:51 | RR:20 | Temp:36.0 | SpO2:100",Orange
+abdomen pain | Acute abdomen | SBP:110 | DBP:70 | HR:64 | RR:20 | Temp:36.2 | SpO2:97,Orange
+"Abd. pain | Ileus, unspecified | SBP:110 | DBP:70 | HR:73 | RR:20 | Temp:36.4 | SpO2:98",Orange
+"Lower Back Pain | Vertebra compression fracture, NOS, Lumbar region | SBP:140 | DBP:80 | HR:96 | RR:20 | Temp:36.2 | SpO2:97",Orange
+backache | Herniated disc disease of lumbar spine with radiculopathy | SBP:121 | DBP:80 | HR:101 | RR:16 | Temp:36.9 | SpO2:nan,Red
+abd pain | Unspecified abdominal pain | SBP:90 | DBP:60 | HR:110 | RR:20 | Temp:36.8 | SpO2:91,Orange
+"left forearm pain | Fracture of lower end of radius with dorsal angulation, closed | SBP:100 | DBP:60 | HR:72 | RR:18 | Temp:36.6 | SpO2:97",Orange
+"post neck pain | Superficial injury of head, part unspecified, contusion | SBP:100 | DBP:60 | HR:72 | RR:18 | Temp:36.6 | SpO2:96",Orange
+fever | Fever | SBP:158 | DBP:59 | HR:76 | RR:20 | Temp:39.5 | SpO2:nan,Red
+abd pain | Acute abdomen | SBP:142 | DBP:85 | HR:109 | RR:16 | Temp:36.6 | SpO2:nan,Red
+both leg cellulitis | Cellulitis of lower limb | SBP:120 | DBP:80 | HR:60 | RR:20 | Temp:36.3 | SpO2:97,Orange
+RLQ abdominal pain | Ureteric stone | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.0 | SpO2:98,Orange
+left side motor weakness | Intracerebral haemorrhage in thalamus | SBP:140 | DBP:100 | HR:100 | RR:20 | Temp:36.6 | SpO2:98,Orange
+headache | Headache | SBP:147 | DBP:89 | HR:86 | RR:20 | Temp:37 | SpO2:nan,Red
+Abd. pain | Chronic viral hepatitis C | SBP:120 | DBP:80 | HR:98 | RR:20 | Temp:36.3 | SpO2:97,Orange
+"dyspnea | Heart failure, unspecified | SBP:110 | DBP:70 | HR:61 | RR:20 | Temp:36.4 | SpO2:98",Orange
+Lt flank pain | Unspecified abdominal pain | SBP:120 | DBP:80 | HR:67 | RR:20 | Temp:36.3 | SpO2:93,Orange
+Low abd discomfort | Abscess of abdominopelvic | SBP:110 | DBP:70 | HR:89 | RR:20 | Temp:36.7 | SpO2:96,Orange
+"fever | Infective arthritis NOS, pelvic region and thigh | SBP:120 | DBP:80 | HR:69 | RR:20 | Temp:36.5 | SpO2:96",Orange
+"RUQ pain | Choledocholithiasis with cholangitis, With obstruction | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.0 | SpO2:97",Orange
+alcohol smell | Acute intoxication of alcohol | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:?? | SpO2:nan,Red
+diffuse chest discomfort | Unstable angina | SBP:150 | DBP:100 | HR:82 | RR:20 | Temp:36.8 | SpO2:95,Orange
+ant. chest pain | Unstable angina | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.4 | SpO2:98,Orange
+"RUQ pain | Empyema of gallbladder, without calculus | SBP:110 | DBP:70 | HR:90 | RR:20 | Temp:36.2 | SpO2:98",Orange
+"abdomen pain | Ileus, unspecified | SBP:130 | DBP:80 | HR:60 | RR:20 | Temp:36.4 | SpO2:97",Orange
+abd pain | Cholangitis | SBP:159 | DBP:95 | HR:76 | RR:20 | Temp:36.6 | SpO2:nan,Red
+Left chest pain | Unstable angina | SBP:100 | DBP:60 | HR:68 | RR:20 | Temp:36.8 | SpO2:96,Orange
+dyspnea | Acute and subacute infective endocarditis | SBP:120 | DBP:80 | HR:118 | RR:20 | Temp:36.0 | SpO2:76,Orange
+abdomen pain | Acute gastroenteritis | SBP:142 | DBP:80 | HR:106 | RR:20 | Temp:37 | SpO2:nan,Red
+Voiding Failure | Percutaneous catheter problem | SBP:153 | DBP:75 | HR:99 | RR:20 | Temp:37.2 | SpO2:nan,Red
+dyspnea | Paroxysmal atrial fibrillation | SBP:100 | DBP:60 | HR:95 | RR:20 | Temp:36.0 | SpO2:94,Orange
+left motor weakness | Cerebral infarction due to unspecified occlusion or stenosis of posterior cerebral artery | SBP:130 | DBP:100 | HR:65 | RR:20 | Temp:36.6 | SpO2:95,Orange
+both eyelid swelling | Hypo-osmolality and hyponatraemia | SBP:140 | DBP:100 | HR:64 | RR:20 | Temp:36.3 | SpO2:96,Orange
+ant. chest pain | Ischaemic chest pain | SBP:140 | DBP:90 | HR:72 | RR:22 | Temp:36.1 | SpO2:93,Orange
+"Abd. pain | Choledocholithiasis with cholecystitis (with cholangitis), Without mention of obstruction | SBP:160 | DBP:100 | HR:102 | RR:20 | Temp:36.5 | SpO2:97",Orange
+cough | Cough | SBP:110 | DBP:80 | HR:92 | RR:20 | Temp:36.9 | SpO2:97,Orange
+dizziness | Dizziness and giddiness | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.7 | SpO2:95,Orange
+Rt hemiparesis | Cerebrovascular accident NOS | SBP:140 | DBP:80 | HR:80 | RR:20 | Temp:36.4 | SpO2:98,Orange
+ant. chest pain | Myocardial infarction with non-ST elevation | SBP:110 | DBP:70 | HR:66 | RR:20 | Temp:36.3 | SpO2:90,Orange
+fever | Viral infection | SBP:126 | DBP:79 | HR:90 | RR:22 | Temp:36.7 | SpO2:nan,Red
+ant. chest pain | Ischaemic chest pain | SBP:110 | DBP:70 | HR:104 | RR:24 | Temp:36.6 | SpO2:97,Orange
+"abdominal pain, LUQ | Unspecified abdominal pain | SBP:170 | DBP:100 | HR:68 | RR:20 | Temp:36.1 | SpO2:99",Orange
+distended abdomen | Alcoholic liver disease | SBP:155 | DBP:88 | HR:105 | RR:20 | Temp:37.8 | SpO2:nan,Red
+ascites tapping | Alcoholic liver cirrhosis with ascites | SBP:102 | DBP:90 | HR:100 | RR:20 | Temp:36 | SpO2:nan,Red
+"pain, chest | Acute bronchitis | SBP:115 | DBP:88 | HR:100 | RR:16 | Temp:36.8 | SpO2:nan",Red
+"discomfort, chest | Atypical chest pain | SBP:154 | DBP:99 | HR:90 | RR:20 | Temp:36.1 | SpO2:nan",Red
+"pain, chest | Chest pain | SBP:152 | DBP:70 | HR:60 | RR:20 | Temp:36 | SpO2:nan",Red
+palpitation | Atrial flutter | SBP:118 | DBP:69 | HR:148 | RR:20 | Temp:37.3 | SpO2:nan,Red
+"Open Wound | Open wound of other parts of head, face | SBP:120 | DBP:70 | HR:82 | RR:20 | Temp:36.6 | SpO2:98",Orange
+Ankle Injury | Injury of ankle | SBP:114 | DBP:61 | HR:80 | RR:20 | Temp:37.5 | SpO2:nan,Red
+right forearm laceration | Laceration of forearm | SBP:120 | DBP:84 | HR:88 | RR:18 | Temp:36.8 | SpO2:nan,Red
+Ankle Injury | Injury of ankle | SBP:154 | DBP:70 | HR:75 | RR:20 | Temp:36 | SpO2:nan,Red
+H-Headache | Infectious or septic colitis | SBP:110 | DBP:70 | HR:72 | RR:20 | Temp:36.4 | SpO2:98,Orange
+"Open Wound | Open wound of other parts of head, face | SBP:110 | DBP:70 | HR:100 | RR:20 | Temp:36.5 | SpO2:99",Orange
+mandibular pain | Injury of mandible | SBP:160 | DBP:73 | HR:117 | RR:18 | Temp:36 | SpO2:nan,Red
+Toe injury | Fracture of foot closed | SBP:119 | DBP:56 | HR:75 | RR:20 | Temp:36.5 | SpO2:nan,Red
+both leg pain | Rhabdomyolysis | SBP:115 | DBP:70 | HR:79 | RR:20 | Temp:37.2 | SpO2:nan,Red
+"Convulsion | Open wound of other parts of head, face | SBP:120 | DBP:80 | HR:88 | RR:20 | Temp:36.4 | SpO2:97",Orange
+"abd pain | Pelvic inflammatory disease, female | SBP:118 | DBP:64 | HR:71 | RR:20 | Temp:36.7 | SpO2:nan",Red
+"otalgia, Rt. | Otalgia | SBP:138 | DBP:68 | HR:89 | RR:18 | Temp:36.3 | SpO2:nan",Red
+"pain, chest | Sprain and strain of rib | SBP:112 | DBP:76 | HR:88 | RR:20 | Temp:36.4 | SpO2:nan",Red
+"otalgia, Lt. | Acute otitis media, unspecified unilateral or unspecified | SBP:137 | DBP:68 | HR:62 | RR:18 | Temp:36.7 | SpO2:nan",Red
+nausea | Toxic effect of unspecified substance | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.0 | SpO2:98,Orange
+"Open Wound | Open wound of other parts of head, face | SBP:120 | DBP:80 | HR:88 | RR:20 | Temp:36.6 | SpO2:98",Orange
+Ankle Injury | Injury of ankle | SBP:118 | DBP:66 | HR:76 | RR:20 | Temp:36.5 | SpO2:nan,Red
+abd pain | Primary dysmenorrhea | SBP:109 | DBP:63 | HR:62 | RR:18 | Temp:36.7 | SpO2:nan,Red
+"Pain, Hand | Multiple fracture of metacarpal bone closed | SBP:137 | DBP:110 | HR:89 | RR:20 | Temp:36.9 | SpO2:nan",Red
+"Open Wound | Open wound of other parts of head, face | SBP:120 | DBP:70 | HR:80 | RR:20 | Temp:36.7 | SpO2:99",Orange
+"abd pain | Crohns disease, unspecified, unspecified | SBP:110 | DBP:70 | HR:106 | RR:20 | Temp:36.5 | SpO2:98",Orange
+facial injury | Open wound of eyelid and periocular area | SBP:156 | DBP:93 | HR:126 | RR:18 | Temp:36.8 | SpO2:nan,Red
+abd pain | Diverticulitis of large intestine without bleeding | SBP:156 | DBP:89 | HR:80 | RR:16 | Temp:36.4 | SpO2:nan,Red
+facial injury | Multiple abrasion | SBP:179 | DBP:103 | HR:61 | RR:18 | Temp:36.4 | SpO2:nan,Red
+"headache | Subarachnoid haemorrhage, unspecified | SBP:140 | DBP:80 | HR:76 | RR:20 | Temp:36.3 | SpO2:99",Orange
+Arm Injury | Injury of arm | SBP:143 | DBP:92 | HR:85 | RR:20 | Temp:36 | SpO2:nan,Red
+Foot Injury | Cellulitis of foot | SBP:112 | DBP:72 | HR:56 | RR:20 | Temp:36.9 | SpO2:nan,Red
+cough | Upper respiratory infection | SBP:148 | DBP:82 | HR:85 | RR:20 | Temp:36.2 | SpO2:nan,Red
+abd pain | Acute gastroenteritis | SBP:154 | DBP:95 | HR:98 | RR:18 | Temp:37.2 | SpO2:nan,Red
+"ocular pain, Rt. | Corneal abrasion | SBP:140 | DBP:90 | HR:68 | RR:20 | Temp:36.4 | SpO2:98",Orange
+ankle pain | Fracture of medial malleolus closed | SBP:149 | DBP:72 | HR:94 | RR:18 | Temp:36.7 | SpO2:nan,Red
+Toe redness | Leg skin defect | SBP:149 | DBP:89 | HR:103 | RR:20 | Temp:36.8 | SpO2:nan,Red
+abd pain | Acute abdomen | SBP:108 | DBP:71 | HR:106 | RR:20 | Temp:38.7 | SpO2:nan,Red
+epigastric pain | Dehydration | SBP:90 | DBP:60 | HR:86 | RR:20 | Temp:36 | SpO2:98,Orange
+ear pain lt | Otalgia | SBP:133 | DBP:88 | HR:57 | RR:20 | Temp:36 | SpO2:nan,Red
+toothache | Toothache | SBP:176 | DBP:106 | HR:74 | RR:18 | Temp:36.8 | SpO2:nan,Red
+Throat Pain | Retropharyngeal and parapharyngeal abscess | SBP:100 | DBP:60 | HR:72 | RR:20 | Temp:36.6 | SpO2:98,Orange
+Open Wound | Open wound of other parts of wrist and hand | SBP:130 | DBP:80 | HR:88 | RR:20 | Temp:36.1 | SpO2:96,Orange
+ant. chest pain | Ischaemic chest pain | SBP:140 | DBP:90 | HR:62 | RR:20 | Temp:36.0 | SpO2:99,Orange
+"injury, finger | Injury of finger | SBP:191 | DBP:94 | HR:88 | RR:20 | Temp:36.5 | SpO2:nan",Red
+general weakness | Guillain-Barre syndrome | SBP:140 | DBP:80 | HR:50 | RR:20 | Temp:36.0 | SpO2:98,Orange
+Open Wound | Traumatic hyphaema | SBP:150 | DBP:90 | HR:88 | RR:20 | Temp:36.4 | SpO2:98,Orange
+facial painful swelling | Cellulitis of nose(septum) | SBP:110 | DBP:70 | HR:110 | RR:20 | Temp:37.2 | SpO2:98,Orange
+"dizziness | Atrial fibrillation and atrial flutter, unspecified | SBP:100 | DBP:60 | HR:52 | RR:20 | Temp:36.8 | SpO2:96",Orange
+"pain, chest | Gastroesophageal reflux disease | SBP:153 | DBP:67 | HR:67 | RR:18 | Temp:36.5 | SpO2:nan",Red
+"otalgia, Lt. | Otalgia | SBP:100 | DBP:60 | HR:60 | RR:20 | Temp:36.4 | SpO2:98",Orange
+facial injury | Injury of face | SBP:93 | DBP:55 | HR:78 | RR:18 | Temp:36.5 | SpO2:nan,Red
+headache | Other chest pain | SBP:160 | DBP:80 | HR:62 | RR:20 | Temp:36.4 | SpO2:97,Orange
+"left leg pain | Fracture of trochanteric section of femur, unspecified, closed | SBP:100 | DBP:60 | HR:76 | RR:20 | Temp:36.3 | SpO2:98",Orange
+diffuse abdominal pain | Hepatocellular carcinoma | SBP:110 | DBP:70 | HR:110 | RR:20 | Temp:36.4 | SpO2:97,Orange
+ant. chest pain | Ischaemic chest pain | SBP:140 | DBP:90 | HR:56 | RR:20 | Temp:36.6 | SpO2:100,Orange
+"abd pain | Cholecystitis with cholelithiasis NOS, With obstruction | SBP:120 | DBP:70 | HR:78 | RR:18 | Temp:36.4 | SpO2:98",Orange
+"Left leg pain | Pain in limb, hip (joint) | SBP:120 | DBP:70 | HR:76 | RR:20 | Temp:36.1 | SpO2:98",Orange
+"ocular pain | Fracture of medial wall of orbit, closed | SBP:120 | DBP:80 | HR:72 | RR:20 | Temp:36.4 | SpO2:98",Orange
+"toe pain | Contusion of toe(s), NOS | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.8 | SpO2:98",Orange
+Left chest pain | Brugada syndrome | SBP:120 | DBP:80 | HR:96 | RR:20 | Temp:36.9 | SpO2:97,Orange
+Rt abd pain | Gallbladder cancer | SBP:115 | DBP:95 | HR:103 | RR:18 | Temp:36.3 | SpO2:nan,Red
+"pain, foot | Injury of foot | SBP:163 | DBP:77 | HR:62 | RR:18 | Temp:36.8 | SpO2:nan",Red
+epigastric pain | Acute gastritis | SBP:132 | DBP:72 | HR:70 | RR:20 | Temp:36.6 | SpO2:nan,Red
+RLQ abd. pain | Acute appendicitis | SBP:163 | DBP:94 | HR:83 | RR:16 | Temp:37 | SpO2:nan,Red
+"Open Wound | Open wound of other parts of head, face | SBP:120 | DBP:80 | HR:78 | RR:18 | Temp:36.4 | SpO2:99",Orange
+Left chest pain | Varient angina | SBP:120 | DBP:80 | HR:76 | RR:20 | Temp:36.5 | SpO2:99,Orange
+"Discomfort, Chest | Depression | SBP:151 | DBP:77 | HR:79 | RR:20 | Temp:36.9 | SpO2:nan",Red
+facial injury | Laceration of oral cavity | SBP:158 | DBP:97 | HR:62 | RR:20 | Temp:36.7 | SpO2:nan,Red
+ant. chest pain | Ischaemic chest pain | SBP:140 | DBP:90 | HR:60 | RR:20 | Temp:36.0 | SpO2:99,Orange
+left eye swelling | Cellulitis | SBP:138 | DBP:76 | HR:94 | RR:18 | Temp:36.3 | SpO2:nan,Red
+"pain, abdominal | Colitis | SBP:98 | DBP:70 | HR:75 | RR:16 | Temp:36.3 | SpO2:nan",Red
+abd pain | Acute gastroenteritis | SBP:162 | DBP:96 | HR:94 | RR:20 | Temp:36.8 | SpO2:nan,Red
+"wrist pain, Lt | Fracture of distal radius closed | SBP:141 | DBP:65 | HR:70 | RR:18 | Temp:36.6 | SpO2:nan",Red
+epigastric pain | Epigastric pain | SBP:157 | DBP:109 | HR:73 | RR:16 | Temp:36.7 | SpO2:nan,Red
+abd pain | Urinary retension | SBP:198 | DBP:117 | HR:137 | RR:18 | Temp:36.6 | SpO2:nan,Red
+"Open Wound | Multiple fracture of unspecified ribs,Closed | SBP:130 | DBP:80 | HR:88 | RR:20 | Temp:36.6 | SpO2:97",Orange
+ant. chest pain | Ischaemic chest pain | SBP:140 | DBP:100 | HR:62 | RR:20 | Temp:36.2 | SpO2:99,Orange
+Left chest pain | Unstable angina | SBP:140 | DBP:90 | HR:98 | RR:24 | Temp:36. | SpO2:99,Orange
+low abdominal pain | Chronic gastritis | SBP:129 | DBP:87 | HR:75 | RR:20 | Temp:36.8 | SpO2:nan,Red
+Lt. side weakness | Cerebral infarction due to thrombosis of posterior cerebral artery | SBP:160 | DBP:100 | HR:78 | RR:18 | Temp:36.0 | SpO2:100,Orange
+finger pain | Open wound of finger(s) without damage to nail | SBP:140 | DBP:90 | HR:66 | RR:20 | Temp:36.4 | SpO2:97,Orange
+hypertension | Hypertension | SBP:204 | DBP:109 | HR:65 | RR:16 | Temp:36.3 | SpO2:nan,Red
+ant. chest pain | Supraventricular tachycardia | SBP:110 | DBP:70 | HR:52 | RR:20 | Temp:36.0 | SpO2:98,Orange
+Rt. flank pain | Ureteric stone | SBP:120 | DBP:80 | HR:51 | RR:20 | Temp:36.5 | SpO2:98,Orange
+Head Injury | Acute intoxication of alcohol | SBP:149 | DBP:94 | HR:78 | RR:20 | Temp:36.3 | SpO2:nan,Red
+right upper abdominal pain | Unspecified abdominal pain | SBP:110 | DBP:70 | HR:95 | RR:20 | Temp:36.3 | SpO2:99,Orange
+Rt abd pain | Acute appendicitis | SBP:124 | DBP:72 | HR:71 | RR:20 | Temp:36.1 | SpO2:nan,Red
+"shoulder pain, Lt | Injury of arm | SBP:131 | DBP:52 | HR:94 | RR:20 | Temp:36 | SpO2:nan",Red
+right leg injury | Multiple abrasion | SBP:145 | DBP:84 | HR:77 | RR:16 | Temp:36.8 | SpO2:nan,Red
+"Abd. pain | Acute renal failure, unspecified | SBP:120 | DBP:60 | HR:63 | RR:20 | Temp:36.4 | SpO2:96",Orange
+???? | Herpes zoster | SBP:148 | DBP:72 | HR:70 | RR:16 | Temp:36.3 | SpO2:nan,Red
+"leg swelling, Lt. | Lymphedema, lower limb | SBP:143 | DBP:70 | HR:101 | RR:16 | Temp:37.5 | SpO2:nan",Red
+"abdominal pain, periumbilical area | Intussusception | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:37.3 | SpO2:96",Orange
+"ocular pain, Lt. | Corneal abrasion | SBP:130 | DBP:80 | HR:66 | RR:20 | Temp:36.3 | SpO2:97",Orange
+Abd. pain | Acute cholecystitis | SBP:110 | DBP:70 | HR:86 | RR:20 | Temp:36.9 | SpO2:97,Orange
+diarrhea | Acute watery diarrhoea | SBP:100 | DBP:60 | HR:78 | RR:20 | Temp:36.6 | SpO2:100,Orange
+"hip pain Lt. | Fracture of trochanteric section of femur, unspecified, closed | SBP:150 | DBP:100 | HR:88 | RR:20 | Temp:36.2 | SpO2:97",Orange
+both ocular pain | Punctate keratatitis | SBP:150 | DBP:90 | HR:72 | RR:20 | Temp:36.2 | SpO2:98,Orange
+"wrist pain, Rt | Fracture of lower end of radius, unspecified, closed | SBP:120 | DBP:80 | HR:76 | RR:20 | Temp:36.0 | SpO2:96",Orange
+Abd. pain | Cholangitis NOS | SBP:100 | DBP:60 | HR:110 | RR:22 | Temp:37.1 | SpO2:93,Orange
+"dyspnea | Asthma, unspecified | SBP:140 | DBP:90 | HR:64 | RR:22 | Temp:36.4 | SpO2:96",Orange
+abd pain | Acute gastroenteritis | SBP:134 | DBP:83 | HR:95 | RR:16 | Temp:36.8 | SpO2:nan,Red
+"Head pain | Open wound of head, part unspecified | SBP:140 | DBP:90 | HR:78 | RR:20 | Temp:36.2 | SpO2:98",Orange
+Left chest pain | Other chest pain | SBP:100 | DBP:60 | HR:48 | RR:20 | Temp:36.0 | SpO2:95,Orange
+abd pain | Acute pancreatitis | SBP:166 | DBP:88 | HR:103 | RR:16 | Temp:37.9 | SpO2:nan,Red
+dizziness | Dizziness | SBP:164 | DBP:96 | HR:86 | RR:16 | Temp:36.5 | SpO2:nan,Red
+"leg swelling, Lt. | Cellulitis | SBP:118 | DBP:73 | HR:74 | RR:16 | Temp:36.9 | SpO2:nan",Red
+vomiting | Acute gastroenteritis | SBP:167 | DBP:80 | HR:74 | RR:18 | Temp:36.7 | SpO2:nan,Red
+abd pain | Hypokalemia | SBP:131 | DBP:92 | HR:111 | RR:20 | Temp:37.6 | SpO2:nan,Red
+"pain, chest | Chest pain | SBP:145 | DBP:83 | HR:73 | RR:20 | Temp:37 | SpO2:nan",Red
+"leg pain, Rt. | Deep vein thrombosis | SBP:177 | DBP:101 | HR:78 | RR:20 | Temp:37.7 | SpO2:nan",Red
+Femur Lesion | Fracture of femur closed | SBP:195 | DBP:90 | HR:87 | RR:20 | Temp:36 | SpO2:nan,Red
+"ocular pain, Lt. | Contusion of eyelid and periocular area | SBP:100 | DBP:60 | HR:76 | RR:20 | Temp:36.6 | SpO2:98",Orange
+abd pain | Abdominal pain | SBP:141 | DBP:75 | HR:84 | RR:16 | Temp:37 | SpO2:nan,Red
+abd pain | Abdominal pain | SBP:107 | DBP:64 | HR:109 | RR:20 | Temp:38.4 | SpO2:nan,Red
+abd pain | Acute abdomen | SBP:113 | DBP:58 | HR:101 | RR:20 | Temp:37.2 | SpO2:nan,Red
+abd pain | Acute gastroenteritis | SBP:143 | DBP:74 | HR:109 | RR:18 | Temp:36.7 | SpO2:nan,Red
+HA | Headache | SBP:138 | DBP:82 | HR:67 | RR:16 | Temp:36.9 | SpO2:nan,Red
+Eye Foreign Body | Punctate keratatitis | SBP:100 | DBP:60 | HR:80 | RR:20 | Temp:36 | SpO2:97,Orange
+abd pain | Acute gastroenteritis | SBP:132 | DBP:68 | HR:111 | RR:18 | Temp:38.1 | SpO2:nan,Red
+Hand Injury | Injury of hand | SBP:171 | DBP:77 | HR:96 | RR:20 | Temp:36.5 | SpO2:nan,Red
+headache | Multiple abrasion | SBP:106 | DBP:69 | HR:71 | RR:16 | Temp:36.5 | SpO2:nan,Red
+"pain, abdominal | Acute gastritis | SBP:183 | DBP:105 | HR:129 | RR:18 | Temp:37.2 | SpO2:nan",Red
+"pain, abdominal | Acute gastroenteritis | SBP:102 | DBP:72 | HR:76 | RR:18 | Temp:37.2 | SpO2:nan",Red
+finger lac. | Laceration of finger without nail damage | SBP:128 | DBP:62 | HR:94 | RR:18 | Temp:36.9 | SpO2:nan,Red
+chest discomfort left | Ischaemic chest pain | SBP:160 | DBP:100 | HR:98 | RR:20 | Temp:36.5 | SpO2:98,Orange
+RLQ pain | Diverticulitis of large intestine without bleeding | SBP:152 | DBP:88 | HR:90 | RR:20 | Temp:36 | SpO2:nan,Red
+"right shoulder pain | Fracture of clavicle, shaft closed | SBP:160 | DBP:88 | HR:68 | RR:16 | Temp:36.8 | SpO2:nan",Red
+epigastric pain | Somatization disorder | SBP:134 | DBP:97 | HR:97 | RR:20 | Temp:36.2 | SpO2:nan,Red
+abd pain | Acute gastroenteritis | SBP:144 | DBP:81 | HR:70 | RR:20 | Temp:36.1 | SpO2:nan,Red
+foot swelling | Injury of ankle | SBP:129 | DBP:67 | HR:80 | RR:20 | Temp:36.5 | SpO2:nan,Red
+abd pain | Acute pancreatitis | SBP:152 | DBP:85 | HR:98 | RR:16 | Temp:37.5 | SpO2:nan,Red
+Finger Injury | Laceration of finger without nail damage | SBP:138 | DBP:87 | HR:82 | RR:20 | Temp:36.5 | SpO2:nan,Red
+"pain, abdominal | Acute gastroenteritis | SBP:115 | DBP:71 | HR:90 | RR:16 | Temp:36.5 | SpO2:nan",Red
+Wrist Injury | Injury of wrist | SBP:159 | DBP:82 | HR:87 | RR:16 | Temp:36.5 | SpO2:nan,Red
+myalgia | Viral infection | SBP:136 | DBP:63 | HR:94 | RR:18 | Temp:37.2 | SpO2:nan,Red
+"Open Wound | Open wound of head, part unspecified | SBP:170 | DBP:90 | HR:112 | RR:22 | Temp:36.4 | SpO2:99",Orange
+abd pain | Acute gastroenteritis | SBP:111 | DBP:67 | HR:78 | RR:20 | Temp:36.5 | SpO2:nan,Red
+abd pain | Acute gastroenteritis | SBP:91 | DBP:54 | HR:98 | RR:18 | Temp:36.9 | SpO2:nan,Red
+abd pain | Acute gastroenteritis | SBP:114 | DBP:79 | HR:67 | RR:20 | Temp:36.7 | SpO2:nan,Red
+skin rash | Acute urticaria | SBP:121 | DBP:82 | HR:75 | RR:16 | Temp:37.2 | SpO2:nan,Red
+abd pain | Contusion of abdominal wall | SBP:119 | DBP:63 | HR:97 | RR:16 | Temp:37 | SpO2:nan,Red
+sorethroat | Acute pharyngotonsillitis | SBP:144 | DBP:87 | HR:62 | RR:20 | Temp:37.1 | SpO2:nan,Red
+Abdominal pain (finding) | Gastroenteritis and colitis of unspecified origin | SBP:100 | DBP:60 | HR:90 | RR:20 | Temp:36.0 | SpO2:98,Orange
+fever | Fever | SBP:144 | DBP:71 | HR:91 | RR:16 | Temp:37.8 | SpO2:nan,Red
+head injury | Head trauma | SBP:145 | DBP:84 | HR:65 | RR:16 | Temp:36.6 | SpO2:nan,Red
+elbow painful swelling | Cellulitis | SBP:164 | DBP:111 | HR:94 | RR:18 | Temp:36.7 | SpO2:nan,Red
+headache | Headache | SBP:131 | DBP:83 | HR:86 | RR:16 | Temp:36 | SpO2:nan,Red
+abd pain | Acute gastroenteritis | SBP:135 | DBP:86 | HR:79 | RR:18 | Temp:36.8 | SpO2:nan,Red
+"pain, chest wall, Rt | Sprain and strain of thorax | SBP:129 | DBP:65 | HR:70 | RR:18 | Temp:37.2 | SpO2:nan",Red
+"pain, flank | Ureter stone | SBP:163 | DBP:100 | HR:78 | RR:18 | Temp:36.9 | SpO2:nan",Red
+"Pain, Hip | Fracture of femur shaft closed | SBP:145 | DBP:71 | HR:80 | RR:18 | Temp:36 | SpO2:nan",Red
+diffuse abdominal pain | Other acute pancreatitis | SBP:140 | DBP:90 | HR:87 | RR:20 | Temp:36.0 | SpO2:96,Orange
+elbow painful swelling lt. | Contusion of elbow | SBP:140 | DBP:100 | HR:108 | RR:20 | Temp:36.4 | SpO2:98,Orange
+ankle pain | Injury of ankle and foot | SBP:139 | DBP:80 | HR:97 | RR:18 | Temp:36.3 | SpO2:nan,Red
+LBP - Low back pain | Sprain of lumbar spine | SBP:146 | DBP:88 | HR:75 | RR:20 | Temp:36 | SpO2:nan,Red
+"Open Wound | Superficial injury of head, part unspecified, contusion | SBP:130 | DBP:80 | HR:93 | RR:20 | Temp:36.3 | SpO2:98",Orange
+backache | Herniated disc disease of lumbar spine with radiculopathy | SBP:116 | DBP:60 | HR:57 | RR:16 | Temp:36.8 | SpO2:nan,Red
+"Open Wound | Open wound of finger(s), NOS | SBP:110 | DBP:60 | HR:92 | RR:20 | Temp:36.6 | SpO2:98",Orange
+right chest pain | Unstable angina | SBP:120 | DBP:80 | HR:64 | RR:20 | Temp:36.3 | SpO2:99,Orange
+Ankle Injury | Sprain of ankle | SBP:140 | DBP:86 | HR:95 | RR:20 | Temp:36.5 | SpO2:nan,Red
+epigastric pain | Ampulla of vater cancer | SBP:121 | DBP:69 | HR:86 | RR:16 | Temp:37.1 | SpO2:nan,Red
+Foot Injury | Fracture of calcaneus closed | SBP:137 | DBP:81 | HR:68 | RR:20 | Temp:36.5 | SpO2:nan,Red
+"injury, ankle | Fracture of lower leg closed | SBP:166 | DBP:80 | HR:61 | RR:20 | Temp:37 | SpO2:nan",Red
+"injury, ankle | Pilon fracture closed | SBP:166 | DBP:80 | HR:61 | RR:20 | Temp:37 | SpO2:nan",Red
+ant. chest pain | Unstable angina | SBP:120 | DBP:80 | HR:78 | RR:18 | Temp:36.4 | SpO2:99,Orange
+"headache | Migraine, unspecified | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.0 | SpO2:98",Orange
+"abd pain | Other and unspecified cirrhosis of liver, Child-Pugh C | SBP:110 | DBP:70 | HR:86 | RR:20 | Temp:36.4 | SpO2:100",Orange
+FB in eye | Foreign body in eye | SBP:149 | DBP:107 | HR:74 | RR:18 | Temp:36.2 | SpO2:nan,Red
+abdomen pain | Liver abscess | SBP:137 | DBP:77 | HR:129 | RR:20 | Temp:37.8 | SpO2:nan,Red
+abdomen pain | Metastatic cancer to the liver | SBP:137 | DBP:77 | HR:129 | RR:20 | Temp:37.8 | SpO2:nan,Red
+dizziness | Stroke | SBP:143 | DBP:70 | HR:115 | RR:18 | Temp:36 | SpO2:nan,Red
+abd pain | Abdominal pain | SBP:190 | DBP:92 | HR:69 | RR:20 | Temp:36.6 | SpO2:nan,Red
+Chin swelling | Periodontal abscess | SBP:194 | DBP:84 | HR:112 | RR:20 | Temp:37.1 | SpO2:nan,Red
+"abd pain | Gastrointestinal haemorrhage, unspecified | SBP:120 | DBP:80 | HR:100 | RR:20 | Temp:36.3 | SpO2:97",Orange
+epigastric pain | Acute gastroenteritis | SBP:140 | DBP:87 | HR:68 | RR:20 | Temp:36.4 | SpO2:nan,Red
+"Open Wound | Localized swelling, mass and lump, neck | SBP:110 | DBP:70 | HR:100 | RR:20 | Temp:37.2 | SpO2:97",Orange
+"pain, chest | Palpitation | SBP:169 | DBP:89 | HR:57 | RR:18 | Temp:36.3 | SpO2:nan",Red
+abdomen pain | Acute gastroenteritis | SBP:95 | DBP:62 | HR:50 | RR:18 | Temp:37.3 | SpO2:nan,Red
+Rt. flank pain | Contusion of flank | SBP:140 | DBP:90 | HR:80 | RR:20 | Temp:36.6 | SpO2:98,Orange
+RUQ pain | Cholangitis | SBP:140 | DBP:100 | HR:104 | RR:20 | Temp:38.1 | SpO2:97,Orange
+abd pain | Ureter stone | SBP:140 | DBP:84 | HR:102 | RR:20 | Temp:36.7 | SpO2:nan,Red
+"Pain, ?nus | Urinoma | SBP:159 | DBP:94 | HR:74 | RR:20 | Temp:36.5 | SpO2:nan",Red
+"burn, face | Burn of first degree of head and neck, multiple sites head, face, and neck | SBP:140 | DBP:90 | HR:72 | RR:20 | Temp:36.3 | SpO2:97",Orange
+Lt. hip joint pain | Contusion of hip | SBP:146 | DBP:80 | HR:101 | RR:16 | Temp:36.7 | SpO2:nan,Red
+abd pain | Acute gastroenteritis | SBP:107 | DBP:58 | HR:83 | RR:20 | Temp:36.8 | SpO2:nan,Red
+"pain, abdominal | Abdominal pain | SBP:136 | DBP:90 | HR:93 | RR:16 | Temp:36.6 | SpO2:nan",Red
+"Lt flank pain | Chronic kidney disease, unspecified | SBP:160 | DBP:90 | HR:101 | RR:20 | Temp:36.7 | SpO2:98",Orange
+abd pain | Fecal impaction | SBP:141 | DBP:76 | HR:79 | RR:18 | Temp:36.7 | SpO2:nan,Red
+left leg pain | Chondromalacia patellae | SBP:154 | DBP:101 | HR:101 | RR:16 | Temp:36.4 | SpO2:nan,Red
+abd pain | Urinary stone | SBP:135 | DBP:79 | HR:57 | RR:18 | Temp:36.6 | SpO2:nan,Red
+voiding difficulty | Acute urinary retension | SBP:136 | DBP:84 | HR:89 | RR:20 | Temp:36 | SpO2:nan,Red
+myalgia | Common cold | SBP:134 | DBP:89 | HR:93 | RR:20 | Temp:36.8 | SpO2:nan,Red
+abd pain | Constipation | SBP:196 | DBP:94 | HR:101 | RR:20 | Temp:37 | SpO2:nan,Red
+ant. chest pain | Other chest pain | SBP:140 | DBP:90 | HR:85 | RR:20 | Temp:36.2 | SpO2:95,Orange
+Ankle Injury | Fracture of ankle closed | SBP:171 | DBP:72 | HR:74 | RR:16 | Temp:37.1 | SpO2:nan,Red
+"pain, abdominal | Hepatic failure without coma | SBP:107 | DBP:73 | HR:102 | RR:16 | Temp:36.3 | SpO2:nan",Red
+abd pain | Acute gastroenteritis | SBP:149 | DBP:79 | HR:60 | RR:20 | Temp:36.6 | SpO2:nan,Red
+headache | Multiple contusion NOS | SBP:120 | DBP:80 | HR:88 | RR:22 | Temp:36.4 | SpO2:98,Orange
+"abd pain | Ileus, unspecified | SBP:130 | DBP:90 | HR:96 | RR:20 | Temp:36.2 | SpO2:98",Orange
+Left chest pain | Ischaemic chest pain | SBP:150 | DBP:90 | HR:108 | RR:24 | Temp:36.7 | SpO2:99,Orange
+leg pain | Transient ischemia attack | SBP:165 | DBP:78 | HR:64 | RR:16 | Temp:36.8 | SpO2:nan,Red
+Urticarial rash | Angioedema | SBP:197 | DBP:84 | HR:100 | RR:18 | Temp:36.9 | SpO2:nan,Red
+headache | Postnasal drip syndrome | SBP:163 | DBP:106 | HR:80 | RR:18 | Temp:36.8 | SpO2:nan,Red
+TMJ pain | Derangement of temporomandibular joint | SBP:110 | DBP:70 | HR:82 | RR:20 | Temp:36.6 | SpO2:98,Orange
+abd pain | Adenocarcinoma of prostate | SBP:143 | DBP:76 | HR:103 | RR:16 | Temp:36.9 | SpO2:nan,Red
+"shoulder pain, both | Frozen shoulder | SBP:163 | DBP:86 | HR:86 | RR:20 | Temp:36.7 | SpO2:nan",Red
+"ant. chest pain | Acute myocardial infarction, unspecified | SBP:170 | DBP:100 | HR:68 | RR:20 | Temp:36.6 | SpO2:99",Orange
+"shoulder pain, Rt | Contusion of forearm | SBP:109 | DBP:65 | HR:72 | RR:20 | Temp:36 | SpO2:nan",Red
+"pain, chest wall | Multiple fracture of unspecified ribs,Closed | SBP:110 | DBP:70 | HR:74 | RR:20 | Temp:36.3 | SpO2:95",Orange
+"lower chest wall pain | Abdomen pain, right upper quadrant | SBP:202 | DBP:91 | HR:88 | RR:16 | Temp:36.6 | SpO2:nan",Red
+headache | Headache | SBP:146 | DBP:63 | HR:110 | RR:20 | Temp:37.4 | SpO2:nan,Red
+"pain, tooth | Toothache | SBP:174 | DBP:89 | HR:80 | RR:20 | Temp:36 | SpO2:nan",Red
+ant. chest pain | Unstable angina | SBP:190 | DBP:100 | HR:66 | RR:20 | Temp:36.6 | SpO2:96,Orange
+"Burn, hand | Burn, second degree | SBP:141 | DBP:61 | HR:97 | RR:20 | Temp:36 | SpO2:nan",Red
+general ache | Pain | SBP:137 | DBP:67 | HR:72 | RR:16 | Temp:37.6 | SpO2:nan,Red
+"abd pain | Gallstone(impacted) of cystic duct with acute cholecystitis, With obstruction | SBP:110 | DBP:70 | HR:80 | RR:18 | Temp:36.9 | SpO2:94",Orange
+"pain, chest | Gastroesophageal reflux disease | SBP:159 | DBP:89 | HR:91 | RR:20 | Temp:36.6 | SpO2:nan",Red
+"pain, chest | Chest pain | SBP:113 | DBP:56 | HR:110 | RR:20 | Temp:36.3 | SpO2:nan",Red
+visual disturbance | Injury of eye | SBP:157 | DBP:72 | HR:103 | RR:18 | Temp:36.6 | SpO2:nan,Red
+"scrotal pain | Epididymo-orchitis, without abscess | SBP:140 | DBP:90 | HR:70 | RR:20 | Temp:36.5 | SpO2:96",Orange
+leg pain | Multiple contusion | SBP:123 | DBP:70 | HR:74 | RR:18 | Temp:36.5 | SpO2:nan,Red
+abd pain | Acute gastroenteritis | SBP:108 | DBP:71 | HR:64 | RR:20 | Temp:36.6 | SpO2:nan,Red
+Finger Injury | Injury of finger | SBP:159 | DBP:89 | HR:108 | RR:20 | Temp:36.2 | SpO2:nan,Red
+"pain, abdominal | Allergic reaction | SBP:137 | DBP:92 | HR:58 | RR:18 | Temp:37.6 | SpO2:nan",Red
+abd pain | Dysmenorrhea | SBP:140 | DBP:73 | HR:50 | RR:16 | Temp:36 | SpO2:nan,Red
+foreign body ingestion | Chronic sore throat | SBP:140 | DBP:100 | HR:84 | RR:20 | Temp:36.5 | SpO2:??,Orange
+"Open Wound | Open wound of forearm, part unspecified | SBP:120 | DBP:70 | HR:88 | RR:20 | Temp:36.6 | SpO2:97",Orange
+RLQ pain | Acute abdomen | SBP:113 | DBP:67 | HR:87 | RR:20 | Temp:36 | SpO2:nan,Red
+headache | Vascular headache | SBP:187 | DBP:120 | HR:82 | RR:20 | Temp:36.9 | SpO2:nan,Red
+Wrist Injury | Multiple trauma | SBP:167 | DBP:86 | HR:80 | RR:18 | Temp:36 | SpO2:nan,Red
+"Vaginal Bleeding | Abnormal uterine and vaginal bleeding, unspecified | SBP:160 | DBP:100 | HR:74 | RR:20 | Temp:37.4 | SpO2:100",Orange
+"pain, flank | Kidney and ureter stone | SBP:122 | DBP:78 | HR:81 | RR:20 | Temp:36.2 | SpO2:nan",Red
+"ocular injury, Lt. | Ocular pain | SBP:120 | DBP:80 | HR:78 | RR:18 | Temp:36.1 | SpO2:99",Orange
+"Open Wound | Open wound of other parts of head, face | SBP:100 | DBP:60 | HR:72 | RR:18 | Temp:37.2 | SpO2:97",Orange
+"RUQ pain | Calculus of gallbladder with other cholecystitis, Without mention of obstruction | SBP:110 | DBP:60 | HR:90 | RR:20 | Temp:36.5 | SpO2:98",Orange
+"ant. chest pain | Angina pectoris, unspecified | SBP:140 | DBP:100 | HR:96 | RR:20 | Temp:36.5 | SpO2:98",Orange
+headache | Headache | SBP:180 | DBP:100 | HR:94 | RR:26 | Temp:36.8 | SpO2:99,Orange
+"pain, arm | Contusion of forearm | SBP:176 | DBP:78 | HR:93 | RR:16 | Temp:36 | SpO2:nan",Red
+"lower extremity paraparesis | Stress fracture of vertebra, Cervical region | SBP:110 | DBP:80 | HR:78 | RR:20 | Temp:36.0 | SpO2:94",Orange
+Foreign Body Sense | Foreign body in oesophagus | SBP:120 | DBP:80 | HR:76 | RR:20 | Temp:36.3 | SpO2:96,Orange
+upper back pain | Transmural myocardial infarction NOS | SBP:120 | DBP:60 | HR:64 | RR:20 | Temp:36.5 | SpO2:97,Orange
+"ocular pain, Rt. | Corneal abrasion | SBP:110 | DBP:60 | HR:61 | RR:20 | Temp:36.3 | SpO2:98",Orange
+"pain, low back | Herniated disc disease of lumbar spine | SBP:153 | DBP:85 | HR:75 | RR:18 | Temp:36.3 | SpO2:nan",Red
+"ocular pain | Angle closure glaucoma, acute | SBP:154 | DBP:99 | HR:70 | RR:18 | Temp:37.1 | SpO2:nan",Red
+bee sting | Insect bites and stings | SBP:142 | DBP:92 | HR:66 | RR:18 | Temp:37.2 | SpO2:nan,Red
+"pelvic pain, Lt | Fracture of hip closed | SBP:105 | DBP:75 | HR:83 | RR:20 | Temp:37 | SpO2:nan",Red
+right elbow pain | Contusion of elbow | SBP:141 | DBP:77 | HR:78 | RR:20 | Temp:36.4 | SpO2:nan,Red
+palpitation | Palpitations | SBP:130 | DBP:80 | HR:73 | RR:22 | Temp:36.2 | SpO2:98,Orange
+"Left chest pain | Angina pectoris, unspecified | SBP:160 | DBP:100 | HR:110 | RR:20 | Temp:36.5 | SpO2:98",Orange
+"ocular pain, Lt. | nan | SBP:160 | DBP:100 | HR:84 | RR:20 | Temp:36.5 | SpO2:97",Orange
+ant. chest pain | Acute transmural myocardial infarction of inferior wall | SBP:110 | DBP:60 | HR:62 | RR:20 | Temp:36.2 | SpO2:97,Orange
+"Open Wound | Open wound of other parts of head, face | SBP:140 | DBP:100 | HR:75 | RR:20 | Temp:36.3 | SpO2:95",Orange
+dysuria | Urinary tract obstruction NOS | SBP:130 | DBP:60 | HR:66 | RR:20 | Temp:36.6 | SpO2:??,Orange
+abd pain | Contusion of abdomen wall | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:?? | SpO2:??,Orange
+Left chest pain | Ischaemic chest pain | SBP:110 | DBP:80 | HR:78 | RR:20 | Temp:36.2 | SpO2:98,Orange
+"D - Diarrhea | Regional colitis, unspecified | SBP:110 | DBP:60 | HR:98 | RR:20 | Temp:36.5 | SpO2:99",Orange
+"facial injury | Open wound of head, other part | SBP:86 | DBP:44 | HR:66 | RR:20 | Temp:36.3 | SpO2:nan",Red
+headache | Tension-type headache | SBP:200 | DBP:110 | HR:90 | RR:20 | Temp:36.8 | SpO2:98,Orange
+RUQ pain | Acute cholecystitis | SBP:120 | DBP:80 | HR:78 | RR:20 | Temp:36.8 | SpO2:98,Orange
+epigastric pain | Unstable angina | SBP:160 | DBP:100 | HR:72 | RR:20 | Temp:36.4 | SpO2:98,Orange
+"chest discomfort | Angina pectoris, unspecified | SBP:150 | DBP:100 | HR:70 | RR:20 | Temp:36.4 | SpO2:97",Orange
+Rt. shoulder pain | Contusion of shoulder and upper arm | SBP:154 | DBP:73 | HR:78 | RR:20 | Temp:37.1 | SpO2:nan,Red
+Left chest pain | Contusion of abdomen wall | SBP:100 | DBP:60 | HR:86 | RR:24 | Temp:36.4 | SpO2:94,Orange
+"pain, flank | Hydronephrosis | SBP:168 | DBP:86 | HR:65 | RR:18 | Temp:37.3 | SpO2:nan",Red
+abd pain | Parkinsonism | SBP:118 | DBP:78 | HR:77 | RR:16 | Temp:36.9 | SpO2:nan,Red
+ant. chest pain | Observation for suspected myocardial infarction | SBP:110 | DBP:60 | HR:60 | RR:20 | Temp:36.6 | SpO2:96,Orange
+ant. chest pain | Ischaemic chest pain | SBP:110 | DBP:60 | HR:60 | RR:20 | Temp:36.1 | SpO2:98,Orange
+headache | Intracerebral haemorrhage in cerebellum | SBP:190 | DBP:100 | HR:84 | RR:20 | Temp:36.5 | SpO2:97,Orange
+"Hip joint pain | Abscess of fascia, buttock | SBP:110 | DBP:60 | HR:84 | RR:20 | Temp:36.7 | SpO2:97",Orange
+"pain, facial | Superficial injury of face contusion | SBP:94 | DBP:47 | HR:86 | RR:18 | Temp:36.2 | SpO2:nan",Red
+ant. chest pain | Acute transmural myocardial infarction of unspecified site | SBP:120 | DBP:60 | HR:100 | RR:20 | Temp:36.3 | SpO2:99,Orange
+RUQ pain | Acute cholecystitis | SBP:110 | DBP:60 | HR:65 | RR:20 | Temp:36.0 | SpO2:95,Orange
+epigastric pain | Acute gastroenteritis | SBP:116 | DBP:61 | HR:56 | RR:16 | Temp:35.6 | SpO2:nan,Red
+abd pain | Abdominal pain | SBP:133 | DBP:72 | HR:88 | RR:18 | Temp:36.5 | SpO2:nan,Red
+general weakness | Liver cirrhosis Child-Pugh A | SBP:144 | DBP:94 | HR:96 | RR:20 | Temp:36.8 | SpO2:nan,Red
+myalgia | Functional dyspepsia | SBP:150 | DBP:98 | HR:84 | RR:18 | Temp:36.8 | SpO2:nan,Red
+leg pain | Spinal stenosis lumbosacral region | SBP:166 | DBP:71 | HR:102 | RR:20 | Temp:36 | SpO2:nan,Red
+buttock pain | Hip pain | SBP:108 | DBP:63 | HR:98 | RR:18 | Temp:36.6 | SpO2:nan,Red
+abd pain | Abdominal pain | SBP:122 | DBP:55 | HR:100 | RR:16 | Temp:37.3 | SpO2:nan,Red
+abd pain | Acute gastroenteritis | SBP:159 | DBP:101 | HR:78 | RR:16 | Temp:36.4 | SpO2:nan,Red
+wrist laceration | Laceration of wrist | SBP:182 | DBP:91 | HR:93 | RR:16 | Temp:36.5 | SpO2:nan,Red
+both leg pain | Complex regional pain syndrome type II | SBP:100 | DBP:60 | HR:78 | RR:20 | Temp:36.6 | SpO2:97,Orange
+both shoulder pain | Whiplash injury | SBP:125 | DBP:76 | HR:68 | RR:16 | Temp:36.6 | SpO2:nan,Red
+abd pain | Ureter stone | SBP:131 | DBP:70 | HR:53 | RR:20 | Temp:36.6 | SpO2:nan,Red
+"Injury, Leg | Multiple abrasion | SBP:135 | DBP:85 | HR:96 | RR:24 | Temp:36.6 | SpO2:nan",Red
+"COCCYGEAL PAIN | Injury of abdomen, lower back and pelvis | SBP:129 | DBP:64 | HR:106 | RR:18 | Temp:36.7 | SpO2:nan",Red
+abd pain | Constipation | SBP:146 | DBP:81 | HR:95 | RR:20 | Temp:36.5 | SpO2:nan,Red
+Lt flank pain | Ureter stone | SBP:178 | DBP:108 | HR:87 | RR:16 | Temp:36 | SpO2:nan,Red
+Lt flank pain | Ureter stone | SBP:200 | DBP:105 | HR:88 | RR:16 | Temp:35.6 | SpO2:nan,Red
+abd pain | Chronic pancreatitis | SBP:122 | DBP:82 | HR:102 | RR:16 | Temp:36.4 | SpO2:nan,Red
+Lt flank pain | Ureter stone | SBP:165 | DBP:85 | HR:72 | RR:20 | Temp:36.7 | SpO2:nan,Red
+abd pain | Ileus | SBP:190 | DBP:116 | HR:76 | RR:22 | Temp:36.8 | SpO2:nan,Red
+LLQ pain | Ureter stone | SBP:157 | DBP:115 | HR:86 | RR:24 | Temp:36.9 | SpO2:nan,Red
+leg pain | Herniated disc disease of lumbar spine | SBP:150 | DBP:70 | HR:89 | RR:18 | Temp:37.1 | SpO2:nan,Red
+"Flank pain, Rt. | Ureter stone | SBP:139 | DBP:63 | HR:61 | RR:24 | Temp:36.1 | SpO2:nan",Red
+epigastric pain | Acute gastroenteritis | SBP:115 | DBP:74 | HR:72 | RR:22 | Temp:36 | SpO2:nan,Red
+epigastric pain | Unclassified epithelial ovarian cancer unspecified side | SBP:187 | DBP:103 | HR:115 | RR:16 | Temp:35.5 | SpO2:nan,Red
+"pain, low back | Squamous cell carcinoma of lung left | SBP:132 | DBP:74 | HR:84 | RR:18 | Temp:37.9 | SpO2:nan",Red
+"tooth pain, Lt | Gingivitis | SBP:181 | DBP:92 | HR:68 | RR:16 | Temp:36.2 | SpO2:nan",Red
+abd pain | Advanced gastric cancer | SBP:135 | DBP:72 | HR:89 | RR:16 | Temp:36.7 | SpO2:nan,Red
+"pain, shoulder | Unspecified dislocation of shoulder | SBP:149 | DBP:66 | HR:95 | RR:20 | Temp:36 | SpO2:nan",Red
+ant. chest pain | Myocardial infarction with non-ST elevation | SBP:140 | DBP:90 | HR:60 | RR:20 | Temp:36.0 | SpO2:99,Orange
+finger pain | Injury of hand | SBP:202 | DBP:102 | HR:71 | RR:18 | Temp:37.3 | SpO2:nan,Red
+"upper back pain | Abdominal aortic aneurysm, ruptured | SBP:180 | DBP:100 | HR:84 | RR:22 | Temp:36.0 | SpO2:100",Orange
+abdomen pain | Alcoholic liver cirrhosis with ascites | SBP:114 | DBP:71 | HR:112 | RR:28 | Temp:38.1 | SpO2:nan,Red
+HA | Headache | SBP:134 | DBP:90 | HR:84 | RR:16 | Temp:37 | SpO2:nan,Red
+"pain, chest | Chest pain | SBP:75 | DBP:54 | HR:95 | RR:28 | Temp:36.3 | SpO2:nan",Red
+dyspnea | Dyspnea | SBP:164 | DBP:65 | HR:88 | RR:20 | Temp:36.7 | SpO2:nan,Red
+dizziness | Dizziness | SBP:211 | DBP:105 | HR:102 | RR:18 | Temp:36.8 | SpO2:nan,Red
+for PEG tube change | Percutaneous catheter problem | SBP:119 | DBP:73 | HR:89 | RR:16 | Temp:36.8 | SpO2:nan,Red
+Rt.arm weakness | Borderzone infarction | SBP:179 | DBP:112 | HR:90 | RR:18 | Temp:36.8 | SpO2:nan,Red
+general weakness | Fever | SBP:94 | DBP:55 | HR:115 | RR:16 | Temp:36.5 | SpO2:nan,Red
+high BSL | Hyperglycemia | SBP:197 | DBP:88 | HR:63 | RR:16 | Temp:36.8 | SpO2:nan,Red
+dyspnea | Dyspnea | SBP:139 | DBP:45 | HR:113 | RR:28 | Temp:36.9 | SpO2:nan,Red
+"Discomfort, Chest | Bradycardia | SBP:119 | DBP:65 | HR:35 | RR:16 | Temp:36.7 | SpO2:nan",Red
+sezure like motion | Meningioma | SBP:120 | DBP:81 | HR:63 | RR:16 | Temp:36.8 | SpO2:nan,Red
+dizziness | Benign paroxysmal positional vertigo | SBP:173 | DBP:98 | HR:84 | RR:16 | Temp:36.5 | SpO2:nan,Red
+dizziness | Orthostatic hypotension | SBP:128 | DBP:72 | HR:64 | RR:16 | Temp:37 | SpO2:nan,Red
+general weakness | Syncope | SBP:123 | DBP:66 | HR:54 | RR:16 | Temp:36.2 | SpO2:nan,Red
+vomiting | Gastroduodenitis | SBP:120 | DBP:74 | HR:68 | RR:16 | Temp:36.3 | SpO2:nan,Red
+dizziness | Dizziness | SBP:154 | DBP:96 | HR:78 | RR:18 | Temp:35.7 | SpO2:nan,Red
+Nasal swelling | Abscess of nose | SBP:124 | DBP:84 | HR:105 | RR:16 | Temp:36.9 | SpO2:nan,Red
+Sudden hearing loss | Tinnitus | SBP:156 | DBP:95 | HR:91 | RR:16 | Temp:36.6 | SpO2:nan,Red
+for A/tapping | Ascites | SBP:199 | DBP:111 | HR:72 | RR:20 | Temp:36.9 | SpO2:nan,Red
+hematemesis | Hematemesis | SBP:115 | DBP:78 | HR:90 | RR:20 | Temp:36 | SpO2:nan,Red
+distended abdomen | Alcoholic liver cirrhosis with ascites | SBP:121 | DBP:75 | HR:83 | RR:20 | Temp:36 | SpO2:nan,Red
+dizziness | Dizziness | SBP:152 | DBP:97 | HR:98 | RR:20 | Temp:36.2 | SpO2:nan,Red
+"distension, abd | Alcoholic hepatitis with ascites | SBP:91 | DBP:61 | HR:100 | RR:16 | Temp:36.8 | SpO2:nan",Red
+decreased activity | Liver cirrhosis with hepatitis B Unspecified | SBP:140 | DBP:82 | HR:100 | RR:20 | Temp:36.9 | SpO2:nan,Red
+for ascites tapping | Hepatocellular carcinoma | SBP:137 | DBP:69 | HR:62 | RR:20 | Temp:36.6 | SpO2:nan,Red
+fever | Nosocomial pneumonia | SBP:100 | DBP:70 | HR:100 | RR:24 | Temp:36.9 | SpO2:nan,Red
+sleeping tendency | Hepatic encephalopathy without coma | SBP:153 | DBP:64 | HR:100 | RR:20 | Temp:37.8 | SpO2:nan,Red
+hematochezia | Liver cirrhosis with hepatitis C Unspecified | SBP:141 | DBP:83 | HR:61 | RR:16 | Temp:36.8 | SpO2:nan,Red
+"distension, abd | Hepatocellular carcinoma | SBP:135 | DBP:81 | HR:73 | RR:22 | Temp:36.3 | SpO2:nan",Red
+vomiting | Acute gastroenteritis | SBP:147 | DBP:69 | HR:66 | RR:20 | Temp:37.3 | SpO2:nan,Red
+sezure like motion | Seizure | SBP:?? | DBP:?? | HR:118 | RR:28 | Temp:37 | SpO2:nan,Red
+fever | Fever | SBP:139 | DBP:96 | HR:114 | RR:30 | Temp:39.5 | SpO2:nan,Red
+rt. side weakness | Stroke | SBP:193 | DBP:115 | HR:86 | RR:20 | Temp:36.2 | SpO2:nan,Red
+post seizure | Seizure | SBP:182 | DBP:74 | HR:115 | RR:18 | Temp:36 | SpO2:nan,Red
+"Retention, Bladder | Urinary retension | SBP:143 | DBP:90 | HR:97 | RR:18 | Temp:37.3 | SpO2:nan",Red
+Free voiding | Other urinary difficulty | SBP:112 | DBP:80 | HR:100 | RR:18 | Temp:36.5 | SpO2:nan,Red
+??? ?? | Benign prostatic hyperplasia | SBP:170 | DBP:100 | HR:108 | RR:20 | Temp:36.5 | SpO2:nan,Red
+facial injury | Head trauma | SBP:165 | DBP:89 | HR:61 | RR:20 | Temp:36.2 | SpO2:nan,Red
+Amnesia | Amnesia | SBP:205 | DBP:102 | HR:66 | RR:20 | Temp:36.6 | SpO2:nan,Red
+"dyspnea | Edema, generalized | SBP:165 | DBP:89 | HR:66 | RR:18 | Temp:36.8 | SpO2:nan",Red
+dizziness | Anxiety disorder | SBP:94 | DBP:54 | HR:85 | RR:18 | Temp:35 | SpO2:nan,Red
+fever | Fever | SBP:117 | DBP:60 | HR:85 | RR:16 | Temp:36.8 | SpO2:nan,Red
+dyspnea | Anemia | SBP:168 | DBP:73 | HR:75 | RR:20 | Temp:36.1 | SpO2:nan,Red
+for PEG tube change | Percutaneous catheter problem | SBP:99 | DBP:57 | HR:69 | RR:16 | Temp:37 | SpO2:nan,Red
+anxiety | Dementia in Alzheimer`s disease with late onset | SBP:158 | DBP:85 | HR:66 | RR:16 | Temp:36 | SpO2:nan,Red
+fever | Fever | SBP:80 | DBP:44 | HR:65 | RR:20 | Temp:37.4 | SpO2:nan,Red
+epistaxis | Epistaxis | SBP:122 | DBP:65 | HR:86 | RR:18 | Temp:36.8 | SpO2:nan,Red
+"mental change | Ruptured aneurysm, anterior communicating artery (AComA) | SBP:80 | DBP:45 | HR:61 | RR:20 | Temp:36 | SpO2:nan",Red
+right hip pain | Hip pain | SBP:90 | DBP:55 | HR:53 | RR:20 | Temp:36 | SpO2:nan,Red
+"F/C, C/S | Urinary tract infection | SBP:140 | DBP:65 | HR:110 | RR:30 | Temp:38.5 | SpO2:nan",Red
+for L-tube insertion | Percutaneous catheter problem | SBP:116 | DBP:64 | HR:102 | RR:20 | Temp:38.4 | SpO2:nan,Red
+"swelling, facial | Injury of face | SBP:120 | DBP:80 | HR:74 | RR:20 | Temp:36 | SpO2:nan",Red
+fever | Aspiration pneumonia | SBP:142 | DBP:86 | HR:110 | RR:24 | Temp:38.6 | SpO2:nan,Red
+dyspnea | End stage renal disease | SBP:275 | DBP:154 | HR:120 | RR:28 | Temp:38.1 | SpO2:nan,Red
+"Discomfort, Chest | Type 2 diabetes mellitus with multiple complications | SBP:198 | DBP:101 | HR:103 | RR:20 | Temp:36.5 | SpO2:nan",Red
+hypoglycemic symptom | Hypoglycemia | SBP:132 | DBP:89 | HR:62 | RR:18 | Temp:36.7 | SpO2:nan,Red
+epistaxis | Epistaxis | SBP:173 | DBP:97 | HR:76 | RR:20 | Temp:36.9 | SpO2:nan,Red
+anxiety | Palpitation | SBP:201 | DBP:106 | HR:64 | RR:20 | Temp:36.3 | SpO2:nan,Red
+Voice changes | Hoarseness | SBP:137 | DBP:77 | HR:80 | RR:20 | Temp:36 | SpO2:nan,Red
+abnormal lab. | Atrial fibrillation | SBP:137 | DBP:72 | HR:84 | RR:16 | Temp:37.2 | SpO2:nan,Red
+vomiting | Acute gastroenteritis | SBP:148 | DBP:81 | HR:65 | RR:20 | Temp:36.5 | SpO2:nan,Red
+general weakness | Internal carotid artery occlusion | SBP:168 | DBP:78 | HR:81 | RR:20 | Temp:36.5 | SpO2:nan,Red
+dyspnea | Dyspnea | SBP:116 | DBP:85 | HR:112 | RR:28 | Temp:37 | SpO2:nan,Red
+mental change | Cardiac arrest | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:?? | SpO2:nan,Red
+dizziness | Dizziness | SBP:108 | DBP:66 | HR:66 | RR:18 | Temp:36.6 | SpO2:nan,Red
+dyspnea | Dyspnea | SBP:?? | DBP:?? | HR:87 | RR:28 | Temp:36.8 | SpO2:nan,Red
+dyspnea | Heart failure | SBP:181 | DBP:74 | HR:61 | RR:22 | Temp:36.3 | SpO2:nan,Red
+anemia w/u | Irritability and anger | SBP:110 | DBP:66 | HR:100 | RR:20 | Temp:37 | SpO2:nan,Red
+DZ - Dizziness | Dizziness | SBP:160 | DBP:76 | HR:64 | RR:20 | Temp:36 | SpO2:nan,Red
+"Discomfort, Chest | Dyspnea | SBP:119 | DBP:66 | HR:75 | RR:20 | Temp:36.5 | SpO2:nan",Red
+forehead laceration | Injury of head | SBP:137 | DBP:79 | HR:81 | RR:16 | Temp:37.7 | SpO2:nan,Red
+post seizure | Seizure | SBP:132 | DBP:98 | HR:94 | RR:18 | Temp:36.6 | SpO2:nan,Red
+light headness | Syncope | SBP:100 | DBP:60 | HR:68 | RR:20 | Temp:36.2 | SpO2:98,Orange
+H-Headache | (Seizure) Convulsive NOS | SBP:90 | DBP:60 | HR:128 | RR:24 | Temp:38.1 | SpO2:99,Orange
+altered mentality | Acute ethanol intoxication | SBP:102 | DBP:65 | HR:86 | RR:20 | Temp:36.3 | SpO2:nan,Red
+eye discomfort | Corneal erosion | SBP:132 | DBP:78 | HR:91 | RR:20 | Temp:36.5 | SpO2:nan,Red
+po medication | Acute urticaria | SBP:117 | DBP:70 | HR:72 | RR:16 | Temp:36 | SpO2:nan,Red
+"fever | Fever, unspecified | SBP:130 | DBP:80 | HR:110 | RR:20 | Temp:38.4 | SpO2:98",Orange
+both hand numbness | Hyperventilation | SBP:120 | DBP:70 | HR:78 | RR:24 | Temp:36 | SpO2:98,Orange
+??? ??? ?? | Schizophrenia | SBP:163 | DBP:85 | HR:100 | RR:20 | Temp:36 | SpO2:nan,Red
+finger laceration | Laceration of finger without nail damage | SBP:154 | DBP:86 | HR:98 | RR:18 | Temp:36.4 | SpO2:nan,Red
+Sexual Abuse of Adult | Sexual abuse | SBP:150 | DBP:87 | HR:115 | RR:18 | Temp:36.5 | SpO2:nan,Red
+"DI, drug intoxication | Poisoning by benzodiazepine | SBP:113 | DBP:55 | HR:87 | RR:18 | Temp:36.9 | SpO2:nan",Red
+dyspnea | Other specified interstitial pulmonary diseases | SBP:130 | DBP:90 | HR:108 | RR:20 | Temp:36.6 | SpO2:92,Orange
+skin rash | Rash and other nonspecific skin eruption | SBP:100 | DBP:60 | HR:84 | RR:20 | Temp:37.3 | SpO2:98,Orange
+hematemesis | Mallory - Weiss syndrome | SBP:100 | DBP:60 | HR:84 | RR:20 | Temp:36.6 | SpO2:98,Orange
+"bleeding, gingival | Gingival hemorrhage | SBP:140 | DBP:110 | HR:70 | RR:20 | Temp:36.5 | SpO2:nan",Red
+???? | Palpitation | SBP:99 | DBP:65 | HR:74 | RR:20 | Temp:36.6 | SpO2:nan,Red
+mental change | Stupor | SBP:100 | DBP:60 | HR:98 | RR:24 | Temp:37.6 | SpO2:85,Orange
+"laceration, scalp | Laceration of scalp | SBP:167 | DBP:105 | HR:78 | RR:18 | Temp:36.5 | SpO2:nan",Red
+nasal injury | Fracture of nasal bone closed | SBP:132 | DBP:77 | HR:65 | RR:18 | Temp:36.4 | SpO2:nan,Red
+Near syncope | Syncope | SBP:139 | DBP:77 | HR:70 | RR:18 | Temp:36 | SpO2:nan,Red
+po medication | Prescription of emergency contraception | SBP:129 | DBP:69 | HR:89 | RR:20 | Temp:36.9 | SpO2:nan,Red
+dyspnea | Anaphylaxis NOS | SBP:110 | DBP:70 | HR:82 | RR:20 | Temp:36.0 | SpO2:99,Orange
+post seizure | Seizure | SBP:144 | DBP:84 | HR:88 | RR:18 | Temp:37.4 | SpO2:nan,Red
+syncope | Vasovagal syncope | SBP:134 | DBP:86 | HR:100 | RR:16 | Temp:36.8 | SpO2:nan,Red
+vomiting | Acute gastroenteritis | SBP:120 | DBP:75 | HR:84 | RR:16 | Temp:36.9 | SpO2:nan,Red
+"hematochezia | Crohns disease NOS, unspecified | SBP:130 | DBP:80 | HR:90 | RR:20 | Temp:36.2 | SpO2:99",Orange
+sexual violence | Sexual abuse of adult | SBP:103 | DBP:66 | HR:80 | RR:18 | Temp:37 | SpO2:nan,Red
+eyelid laceration | Laceration of face | SBP:139 | DBP:80 | HR:83 | RR:18 | Temp:36.5 | SpO2:nan,Red
+dizziness | Dizziness | SBP:127 | DBP:73 | HR:85 | RR:20 | Temp:36.5 | SpO2:nan,Red
+finger laceration | Injury of hand | SBP:183 | DBP:92 | HR:117 | RR:20 | Temp:37.5 | SpO2:nan,Red
+vomiting | Vasovagal syncope | SBP:168 | DBP:106 | HR:81 | RR:22 | Temp:37 | SpO2:nan,Red
+sexual violence | Sexual abuse of adult | SBP:117 | DBP:86 | HR:83 | RR:16 | Temp:36 | SpO2:nan,Red
+vomiting | Acute gastroenteritis | SBP:107 | DBP:56 | HR:90 | RR:18 | Temp:36.9 | SpO2:nan,Red
+dizziness | Benign paroxysmal positional vertigo | SBP:119 | DBP:76 | HR:72 | RR:16 | Temp:36 | SpO2:nan,Red
+"laceration, chin | Fracture of mandible, condylar process closed | SBP:145 | DBP:91 | HR:114 | RR:16 | Temp:36 | SpO2:nan",Red
+"F/C, C/S | Fever | SBP:165 | DBP:106 | HR:102 | RR:20 | Temp:37.3 | SpO2:nan",Red
+general weakness | Dyspepsia | SBP:158 | DBP:109 | HR:77 | RR:20 | Temp:36.6 | SpO2:nan,Red
+cough | Cough | SBP:118 | DBP:85 | HR:86 | RR:20 | Temp:36 | SpO2:nan,Red
+depression | Major depressive disorder | SBP:149 | DBP:85 | HR:103 | RR:20 | Temp:36.5 | SpO2:nan,Red
+dizziness | Dizziness | SBP:177 | DBP:102 | HR:80 | RR:18 | Temp:36.8 | SpO2:nan,Red
+hematemesis | Viral infection | SBP:163 | DBP:99 | HR:86 | RR:16 | Temp:37.1 | SpO2:nan,Red
+fever | Aspiration pneumonia | SBP:86 | DBP:77 | HR:97 | RR:16 | Temp:37.3 | SpO2:nan,Red
+Suicidal Attempt | Suicide tendency | SBP:110 | DBP:69 | HR:96 | RR:20 | Temp:36.2 | SpO2:nan,Red
+"alcohol smelling state, drunken state | Acute intoxication of alcohol | SBP:122 | DBP:68 | HR:96 | RR:18 | Temp:35.5 | SpO2:nan",Red
+Facial Palsy | Bell's palsy | SBP:134 | DBP:76 | HR:68 | RR:20 | Temp:37 | SpO2:nan,Red
+finger laceration | Laceration of finger without nail damage | SBP:129 | DBP:76 | HR:87 | RR:18 | Temp:36.8 | SpO2:nan,Red
+eyebrow laceration | Laceration of face | SBP:139 | DBP:78 | HR:89 | RR:18 | Temp:36.6 | SpO2:nan,Red
+skin rash | Allergy | SBP:146 | DBP:72 | HR:77 | RR:18 | Temp:36.1 | SpO2:nan,Red
+diarrhea | Acute gastroenteritis | SBP:138 | DBP:85 | HR:126 | RR:20 | Temp:37.4 | SpO2:nan,Red
+hallucination | Paranoid schizophrenia | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.0 | SpO2:98,Orange
+erythematous papule | Allergic urticaria | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.0 | SpO2:96,Orange
+"fever & chill | Fever, unspecified | SBP:90 | DBP:50 | HR:84 | RR:20 | Temp:38.7 | SpO2:97",Orange
+dyspnea | Cough with dyspnea | SBP:90 | DBP:60 | HR:103 | RR:20 | Temp:36.8 | SpO2:98,Orange
+Suicidal thoughts (finding) | Melena | SBP:150 | DBP:108 | HR:90 | RR:18 | Temp:36.6 | SpO2:nan,Red
+right nasal bleeding | Epistaxis | SBP:160 | DBP:100 | HR:108 | RR:22 | Temp:36.4 | SpO2:98,Orange
+fever | Viral infection | SBP:117 | DBP:68 | HR:108 | RR:18 | Temp:36.8 | SpO2:nan,Red
+post seizure | Paranoid schizophrenia | SBP:164 | DBP:90 | HR:111 | RR:20 | Temp:36 | SpO2:nan,Red
+epistaxis | Epistaxis | SBP:136 | DBP:85 | HR:100 | RR:16 | Temp:36.1 | SpO2:nan,Red
+seizure | Seizure | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:?? | SpO2:nan,Red
+eye discomfort | Allergy | SBP:147 | DBP:87 | HR:81 | RR:20 | Temp:37.2 | SpO2:nan,Red
+"nausea | Superficial injury of other parts of head, contusion | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.1 | SpO2:99",Orange
+Delusional Idea | Sore throat | SBP:156 | DBP:96 | HR:123 | RR:18 | Temp:36.5 | SpO2:nan,Red
+dyspnea | Asthma | SBP:132 | DBP:77 | HR:76 | RR:20 | Temp:36.6 | SpO2:nan,Red
+DZ - Dizziness | Dizziness | SBP:117 | DBP:80 | HR:76 | RR:16 | Temp:36 | SpO2:nan,Red
+cerebral concussion | Injury of head | SBP:139 | DBP:83 | HR:90 | RR:20 | Temp:36 | SpO2:nan,Red
+fever | Seasonal influenza virus identified influenzal acute upper respiratory infection | SBP:170 | DBP:100 | HR:80 | RR:20 | Temp:36.0 | SpO2:98,Orange
+fever | Acute pyelonephritis | SBP:110 | DBP:70 | HR:87 | RR:20 | Temp:36.3 | SpO2:99,Orange
+Convulsion | Other and unspecified convulsions | SBP:130 | DBP:80 | HR:95 | RR:20 | Temp:36.0 | SpO2:100,Orange
+anterior chest discomfort | Toxic effect of carbon monoxide | SBP:120 | DBP:80 | HR:66 | RR:20 | Temp:37.5 | SpO2:99,Orange
+Vaginal Bleeding | Delayed and secondary postpartum haemorrhage | SBP:100 | DBP:60 | HR:102 | RR:20 | Temp:36.5 | SpO2:99,Orange
+anxiety | Anxiety disorder | SBP:124 | DBP:75 | HR:86 | RR:20 | Temp:36.6 | SpO2:nan,Red
+Vaginal Bleeding | Vaginal bleeding | SBP:99 | DBP:64 | HR:58 | RR:20 | Temp:36.4 | SpO2:nan,Red
+dyspnea | Dyspnoea | SBP:120 | DBP:80 | HR:68 | RR:24 | Temp:36.4 | SpO2:100,Orange
+vaginal bleeding | Threatened abortion | SBP:129 | DBP:69 | HR:58 | RR:16 | Temp:36.7 | SpO2:nan,Red
+abd pain | Abdominal pain | SBP:126 | DBP:65 | HR:108 | RR:18 | Temp:38 | SpO2:nan,Red
+???? | Dizziness | SBP:157 | DBP:100 | HR:66 | RR:22 | Temp:36 | SpO2:nan,Red
+dizziness | Dizziness and giddiness | SBP:140 | DBP:90 | HR:78 | RR:20 | Temp:36.4 | SpO2:99,Orange
+headache | Headache | SBP:110 | DBP:60 | HR:68 | RR:20 | Temp:36.3 | SpO2:??,Orange
+face laceration | Laceration of face | SBP:163 | DBP:94 | HR:109 | RR:20 | Temp:36 | SpO2:nan,Red
+vaginal bleeding | Vaginal bleeding | SBP:140 | DBP:90 | HR:103 | RR:20 | Temp:36.2 | SpO2:nan,Red
+dizziness | Benign paroxysmal positional vertigo | SBP:136 | DBP:88 | HR:71 | RR:20 | Temp:37.1 | SpO2:nan,Red
+fever | Liver abscess | SBP:153 | DBP:84 | HR:119 | RR:16 | Temp:39 | SpO2:nan,Red
+Confusion state | Hepatorenal syndrome | SBP:80 | DBP:50 | HR:72 | RR:20 | Temp:36.8 | SpO2:86,Orange
+Vaginal Bleeding | Vaginal bleeding | SBP:96 | DBP:78 | HR:86 | RR:16 | Temp:36.2 | SpO2:nan,Red
+anxiety | Anxiety disorder | SBP:203 | DBP:104 | HR:108 | RR:18 | Temp:36.5 | SpO2:nan,Red
+Open Wound | Contusion of other and unspecified parts of foot | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.7 | SpO2:98,Orange
+anxiety | Anxiety state | SBP:102 | DBP:80 | HR:100 | RR:18 | Temp:36.7 | SpO2:nan,Red
+sexual violence | Sexual abuse | SBP:133 | DBP:107 | HR:127 | RR:28 | Temp:37.2 | SpO2:nan,Red
+scratch wound | Superficial injury of forearm | SBP:194 | DBP:130 | HR:102 | RR:18 | Temp:36.5 | SpO2:nan,Red
+facial injury | Acute pain | SBP:158 | DBP:93 | HR:89 | RR:16 | Temp:36.7 | SpO2:nan,Red
+scalp lac. | Laceration of scalp | SBP:123 | DBP:65 | HR:86 | RR:18 | Temp:36.6 | SpO2:nan,Red
+diarrhea | Acute gastroenteritis | SBP:117 | DBP:71 | HR:94 | RR:16 | Temp:37.1 | SpO2:nan,Red
+"distension, abd | Chronic cough | SBP:204 | DBP:115 | HR:118 | RR:20 | Temp:36.8 | SpO2:nan",Red
+facial palsy left | Paresthesia | SBP:150 | DBP:82 | HR:70 | RR:16 | Temp:36.4 | SpO2:nan,Red
+FB in esophagus | Foreign body in throat food | SBP:126 | DBP:79 | HR:75 | RR:16 | Temp:36.7 | SpO2:nan,Red
+forehead laceration | Laceration of face | SBP:124 | DBP:78 | HR:83 | RR:20 | Temp:36.2 | SpO2:nan,Red
+left side weakness | Muscle weakness other | SBP:?? | DBP:?? | HR:?? | RR:16 | Temp:37 | SpO2:nan,Red
+epistaxis | Head trauma | SBP:102 | DBP:64 | HR:74 | RR:20 | Temp:36.5 | SpO2:nan,Red
+?? | Ureter stone | SBP:126 | DBP:81 | HR:86 | RR:20 | Temp:36.8 | SpO2:nan,Red
+Facial Palsy | Bell's palsy | SBP:160 | DBP:94 | HR:88 | RR:20 | Temp:36.4 | SpO2:nan,Red
+right ocular pain | Corneal abrasion | SBP:120 | DBP:80 | HR:84 | RR:20 | Temp:36.4 | SpO2:97,Orange
+"hematemesis | Gastrointestinal haemorrhage, unspecified | SBP:150 | DBP:70 | HR:84 | RR:20 | Temp:36.5 | SpO2:96",Orange
+mental change | Intracerebral haemorrhage in thalamus | SBP:180 | DBP:100 | HR:82 | RR:22 | Temp:36.7 | SpO2:96,Orange
+LOC | Syncope | SBP:100 | DBP:60 | HR:75 | RR:20 | Temp:36.2 | SpO2:98,Orange
+??? ?? | Paresthesia | SBP:139 | DBP:86 | HR:51 | RR:16 | Temp:36.2 | SpO2:nan,Red
+dizziness | Benign paroxysmal positional vertigo | SBP:170 | DBP:92 | HR:70 | RR:20 | Temp:37 | SpO2:nan,Red
+"skin defect | Amputation of hand and wrist, traumatic | SBP:162 | DBP:76 | HR:102 | RR:20 | Temp:36 | SpO2:nan",Red
+skin eruption | Rash and other nonspecific skin eruption | SBP:110 | DBP:60 | HR:110 | RR:20 | Temp:37.5 | SpO2:98,Orange
+syncope | Syncope | SBP:100 | DBP:60 | HR:82 | RR:20 | Temp:36.4 | SpO2:98,Orange
+fever | Breast cancer left | SBP:105 | DBP:62 | HR:93 | RR:20 | Temp:38.6 | SpO2:nan,Red
+dizziness | Vestibular neuronitis | SBP:145 | DBP:83 | HR:67 | RR:20 | Temp:36.7 | SpO2:nan,Red
+general weakness | Hypocalcemia | SBP:122 | DBP:81 | HR:88 | RR:18 | Temp:37.7 | SpO2:nan,Red
+Chemical Burn | Burn of cornea and conjunctival sac | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.5 | SpO2:98,Orange
+"alcohol smelling state, drunken state | Acute intoxication of alcohol | SBP:154 | DBP:81 | HR:94 | RR:16 | Temp:36.4 | SpO2:nan",Red
+"diarrhea | Chronic kidney disease, unspecified | SBP:150 | DBP:90 | HR:98 | RR:18 | Temp:36.4 | SpO2:99",Orange
+Urticarial rash | Allergic urticaria | SBP:100 | DBP:60 | HR:72 | RR:22 | Temp:36.8 | SpO2:98,Orange
+dizziness | Dizziness | SBP:104 | DBP:77 | HR:72 | RR:18 | Temp:36.6 | SpO2:nan,Red
+palpitation | Other chest pain | SBP:100 | DBP:60 | HR:100 | RR:20 | Temp:36.7 | SpO2:92,Orange
+Lt. hemiparesis | Cerebral infarction due to unspecified occlusion or stenosis of middle cerebral artery | SBP:160 | DBP:90 | HR:66 | RR:20 | Temp:36.6 | SpO2:98,Orange
+knee pain | Headache | SBP:121 | DBP:87 | HR:71 | RR:18 | Temp:36 | SpO2:nan,Red
+Suicidal ideation | Acute intoxication of alcohol | SBP:132 | DBP:71 | HR:114 | RR:18 | Temp:36.5 | SpO2:nan,Red
+facial injury | Laceration of chin | SBP:210 | DBP:112 | HR:79 | RR:20 | Temp:37.6 | SpO2:nan,Red
+dizziness | Benign paroxysmal positional vertigo | SBP:102 | DBP:45 | HR:59 | RR:18 | Temp:36.3 | SpO2:nan,Red
+dyspnea | Dyspnea | SBP:79 | DBP:40 | HR:125 | RR:20 | Temp:36.9 | SpO2:nan,Red
+"hematemesis | Esophageal varices with bleeding, Idiopathic | SBP:130 | DBP:80 | HR:78 | RR:18 | Temp:36.2 | SpO2:99",Orange
+finger laceration | Laceration of finger without nail damage | SBP:142 | DBP:87 | HR:102 | RR:18 | Temp:36.5 | SpO2:nan,Red
+Suicidal Attempt | Suicide tendency | SBP:114 | DBP:76 | HR:109 | RR:18 | Temp:36.5 | SpO2:nan,Red
+"DI, drug intoxication | Drug intoxication | SBP:210 | DBP:131 | HR:121 | RR:24 | Temp:37.5 | SpO2:nan",Red
+nausea | Nausea alone | SBP:140 | DBP:90 | HR:64 | RR:22 | Temp:36.3 | SpO2:99,Orange
+ant. chest pain | Ischaemic chest pain | SBP:110 | DBP:60 | HR:76 | RR:20 | Temp:36.0 | SpO2:99,Orange
+eyelid laceration | Laceration of face | SBP:137 | DBP:76 | HR:103 | RR:16 | Temp:36.3 | SpO2:nan,Red
+Urticarial rash | Dyspnea | SBP:140 | DBP:73 | HR:91 | RR:22 | Temp:37.4 | SpO2:nan,Red
+??? | Depression | SBP:140 | DBP:65 | HR:60 | RR:16 | Temp:37 | SpO2:nan,Red
+skin defect | Injury of face | SBP:151 | DBP:93 | HR:74 | RR:16 | Temp:36 | SpO2:nan,Red
+vaginal bleeding | Other specified abnormal uterine and vaginal bleeding | SBP:140 | DBP:100 | HR:68 | RR:20 | Temp:36.2 | SpO2:98,Orange
+chest palpitation | Supraventricular tachycardia | SBP:100 | DBP:60 | HR:110 | RR:20 | Temp:36.2 | SpO2:96,Orange
+hemoptysis | Haemoptysis | SBP:130 | DBP:90 | HR:90 | RR:20 | Temp:36.3 | SpO2:98,Orange
+Vaginal Bleeding | Vaginal bleeding | SBP:118 | DBP:54 | HR:111 | RR:18 | Temp:36.1 | SpO2:nan,Red
+CT film copy | Hepatocellular carcinoma | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:?? | SpO2:nan,Red
+mental change | Cardiac arrest with successful resuscitation | SBP:60 | DBP:?? | HR:72 | RR:?? | Temp:35.7 | SpO2:86,Orange
+whirling type vertigo | Dizziness and giddiness | SBP:140 | DBP:70 | HR:72 | RR:20 | Temp:36.2 | SpO2:96,Orange
+"melena | Gastrointestinal haemorrhage, unspecified | SBP:190 | DBP:100 | HR:80 | RR:20 | Temp:36.0 | SpO2:98",Orange
+fever | Acute pyelonephritis | SBP:70 | DBP:?? | HR:80 | RR:20 | Temp:38.5 | SpO2:97,Orange
+altered mentality | Acute intoxication of alcohol | SBP:163 | DBP:99 | HR:93 | RR:18 | Temp:36 | SpO2:nan,Red
+dizziness | Dizziness | SBP:169 | DBP:106 | HR:70 | RR:20 | Temp:37.1 | SpO2:nan,Red
+hematemesis | Hepatocellular carcinoma | SBP:119 | DBP:68 | HR:86 | RR:16 | Temp:36.5 | SpO2:nan,Red
+"hematemesis | Gastrointestinal haemorrhage, unspecified | SBP:100 | DBP:60 | HR:100 | RR:20 | Temp:36.6 | SpO2:98",Orange
+"hematemesis | Gastrointestinal haemorrhage, unspecified | SBP:130 | DBP:90 | HR:84 | RR:20 | Temp:36.0 | SpO2:99",Orange
+"hematemesis | Esophageal varices without bleeding, Sencondary | SBP:100 | DBP:60 | HR:110 | RR:20 | Temp:36.1 | SpO2:98",Orange
+"Abnormality, Visual Acuity | Cerebrovascular accident NOS | SBP:110 | DBP:60 | HR:74 | RR:20 | Temp:36.6 | SpO2:95",Orange
+"diarrhea | Chronic kidney disease, unspecified | SBP:100 | DBP:60 | HR:84 | RR:20 | Temp:36.4 | SpO2:97",Orange
+dizziness | Vestibular neuritis | SBP:221 | DBP:111 | HR:62 | RR:20 | Temp:36 | SpO2:nan,Red
+dizziness | Peripheral vertigo | SBP:103 | DBP:67 | HR:70 | RR:18 | Temp:36.5 | SpO2:nan,Red
+head injury | Laceration of scalp | SBP:161 | DBP:97 | HR:64 | RR:20 | Temp:36.7 | SpO2:nan,Red
+dizziness | Orthostatic hypotension | SBP:100 | DBP:60 | HR:68 | RR:18 | Temp:36.2 | SpO2:99,Orange
+"anterior chest discomfort | Atrial fibrillation and atrial flutter, unspecified | SBP:130 | DBP:80 | HR:104 | RR:22 | Temp:36.2 | SpO2:98",Orange
+whirling type vertigo | Vestibular neuronitis | SBP:110 | DBP:70 | HR:70 | RR:20 | Temp:36.0 | SpO2:98,Orange
+"dizziness | Ingested mushrooms, toxic effect of | SBP:130 | DBP:80 | HR:80 | RR:18 | Temp:36.1 | SpO2:97",Orange
+"D - Diarrhea | Pesticide, unspecified, toxic effect of | SBP:130 | DBP:80 | HR:101 | RR:20 | Temp:36.5 | SpO2:96",Orange
+cough | Dyspnoea | SBP:180 | DBP:100 | HR:108 | RR:24 | Temp:36.6 | SpO2:80,Orange
+dysarthria | Dysarthria | SBP:169 | DBP:110 | HR:100 | RR:20 | Temp:36.9 | SpO2:nan,Red
+hemoptysis | Bronchiectasis | SBP:130 | DBP:90 | HR:90 | RR:20 | Temp:36.2 | SpO2:97,Orange
+urinary Sx.-symptom | Acute cystitis | SBP:137 | DBP:78 | HR:80 | RR:20 | Temp:36.4 | SpO2:nan,Red
+syncope | Panic attack | SBP:134 | DBP:90 | HR:80 | RR:20 | Temp:36.6 | SpO2:nan,Red
+dizziness | Headache | SBP:200 | DBP:120 | HR:64 | RR:20 | Temp:36.4 | SpO2:98,Orange
+for examination | Abnormal finding on abdominal and retroperitoneal imaging | SBP:135 | DBP:85 | HR:90 | RR:18 | Temp:37.3 | SpO2:nan,Red
+voiding difficulty | Acute urinary retension | SBP:107 | DBP:65 | HR:83 | RR:20 | Temp:36 | SpO2:nan,Red
+Urticarial rash | Allergic urticaria | SBP:120 | DBP:70 | HR:78 | RR:20 | Temp:36.6 | SpO2:97,Orange
+nausea | Hepatocellular carcinoma | SBP:100 | DBP:60 | HR:72 | RR:20 | Temp:36.5 | SpO2:97,Orange
+right side weakness | Muscle weakness multiple site | SBP:177 | DBP:100 | HR:119 | RR:18 | Temp:36.5 | SpO2:nan,Red
+desaturation | Dyspnea | SBP:124 | DBP:74 | HR:78 | RR:28 | Temp:37 | SpO2:nan,Red
+eyebrow laceration | Laceration of face | SBP:133 | DBP:67 | HR:89 | RR:16 | Temp:36.8 | SpO2:nan,Red
+"eye trauma | Hyphema, traumatic | SBP:157 | DBP:97 | HR:82 | RR:20 | Temp:36 | SpO2:nan",Red
+palpitation | Paroxysmal atrial fibrillation | SBP:130 | DBP:90 | HR:106 | RR:20 | Temp:36.5 | SpO2:99,Orange
+"dysuria | Urinary tract infection, site not specified | SBP:130 | DBP:70 | HR:74 | RR:20 | Temp:36.2 | SpO2:98",Orange
+fever | Hepatitis NOS | SBP:130 | DBP:80 | HR:100 | RR:20 | Temp:36.9 | SpO2:98,Orange
+D - Diarrhea | Acute watery diarrhoea | SBP:110 | DBP:60 | HR:100 | RR:18 | Temp:36.2 | SpO2:98,Orange
+post-CPR state | Cardiac arrest with successful resuscitation | SBP:140 | DBP:80 | HR:122 | RR:?? | Temp:36.0 | SpO2:90,Orange
+"Discomfort, Throat | Ingested mushrooms, toxic effect of | SBP:100 | DBP:60 | HR:104 | RR:28 | Temp:36.7 | SpO2:94",Orange
+vomiting | Nause with vomiting | SBP:160 | DBP:100 | HR:94 | RR:22 | Temp:36.4 | SpO2:98,Orange
+"post-CPR state | Cardiac arrest, unspecified | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:?? | SpO2:??",Orange
+facial lesion | Dermatitis | SBP:145 | DBP:96 | HR:93 | RR:18 | Temp:36.6 | SpO2:nan,Red
+Rt. side motor weakness | Secondary malignant neoplasm of brain | SBP:100 | DBP:60 | HR:106 | RR:20 | Temp:36.3 | SpO2:97,Orange
+"dizziness | Atrial fibrillation and atrial flutter, unspecified | SBP:130 | DBP:90 | HR:72 | RR:20 | Temp:36.4 | SpO2:98",Orange
+right motor weakness | Cerebral infarction due to thrombosis of unspecified cerebral arteries | SBP:160 | DBP:100 | HR:84 | RR:20 | Temp:36.7 | SpO2:98,Orange
+"Fever, Unspecified | Viral infection, unspecified | SBP:140 | DBP:90 | HR:88 | RR:20 | Temp:37.8 | SpO2:99",Orange
+"melena | Gastrointestinal haemorrhage, unspecified | SBP:110 | DBP:60 | HR:70 | RR:20 | Temp:36.5 | SpO2:98",Orange
+mental change | Traumatic subdural hemorrhage without open intracranial wound | SBP:160 | DBP:100 | HR:66 | RR:20 | Temp:36.5 | SpO2:99,Orange
+palpitation | Palpitation | SBP:179 | DBP:98 | HR:70 | RR:18 | Temp:36 | SpO2:nan,Red
+dysarthria | Stroke | SBP:196 | DBP:108 | HR:66 | RR:16 | Temp:36 | SpO2:nan,Red
+itching | Acute urticaria | SBP:149 | DBP:100 | HR:97 | RR:18 | Temp:36.4 | SpO2:nan,Red
+copy | Stroke | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:?? | SpO2:nan,Red
+hemoptysis | Haemoptysis | SBP:120 | DBP:80 | HR:76 | RR:20 | Temp:36.3 | SpO2:98,Orange
+facial palsy left | Bell's palsy | SBP:149 | DBP:75 | HR:85 | RR:20 | Temp:36.4 | SpO2:nan,Red
+DZ - Dizziness | Vestibular neuritis | SBP:146 | DBP:80 | HR:81 | RR:20 | Temp:36 | SpO2:nan,Red
+Rt. side motor weakness | Cerebrovascular accident NOS | SBP:120 | DBP:60 | HR:110 | RR:20 | Temp:36.8 | SpO2:95,Orange
+"fever | Choledocholithiasis with cholangitis, With obstruction | SBP:140 | DBP:80 | HR:82 | RR:20 | Temp:36.0 | SpO2:98",Orange
+dyspnea | Dilated cardiomyopathy | SBP:130 | DBP:80 | HR:98 | RR:20 | Temp:36.4 | SpO2:99,Orange
+dyspnea | Dyspnea | SBP:143 | DBP:61 | HR:73 | RR:16 | Temp:36.7 | SpO2:nan,Red
+Dental Problem | Avulsion of tooth | SBP:136 | DBP:71 | HR:81 | RR:20 | Temp:37.1 | SpO2:nan,Red
+skin rash | Urticaria | SBP:122 | DBP:68 | HR:67 | RR:16 | Temp:36.2 | SpO2:nan,Red
+PTBD malfunction | Percutaneous catheter problem | SBP:101 | DBP:73 | HR:93 | RR:16 | Temp:36.4 | SpO2:nan,Red
+"PTBD malfunction | Cholangiocarcinoma, extrahepatic | SBP:101 | DBP:73 | HR:93 | RR:16 | Temp:36.4 | SpO2:nan",Red
+dizziness | Other acute renal failure | SBP:120 | DBP:80 | HR:42 | RR:20 | Temp:36.6 | SpO2:98,Orange
+dizziness | Dizziness and giddiness | SBP:100 | DBP:60 | HR:54 | RR:20 | Temp:36.2 | SpO2:97,Orange
+dizziness | Vestibular neuronitis | SBP:100 | DBP:60 | HR:68 | RR:20 | Temp:36.3 | SpO2:99,Orange
+Lt. side weakness | Intracerebral hemorrhage | SBP:233 | DBP:136 | HR:86 | RR:20 | Temp:37 | SpO2:nan,Red
+mood depression | Illness NOS | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.0 | SpO2:99,Orange
+dizziness | Dizziness and giddiness | SBP:110 | DBP:70 | HR:64 | RR:20 | Temp:36.0 | SpO2:98,Orange
+Rt. side motor weakness | Cerebrovascular accident NOS | SBP:160 | DBP:100 | HR:90 | RR:20 | Temp:36.4 | SpO2:98,Orange
+arrest | Cardiac arrest | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:?? | SpO2:nan,Red
+"dyspnea | Chronic obstructive pulmonary disease, unspecified, unspecified | SBP:140 | DBP:100 | HR:88 | RR:24 | Temp:36.3 | SpO2:94",Orange
+"distension, abd | Adenocarcinoma of colon, sigmoid | SBP:120 | DBP:79 | HR:86 | RR:16 | Temp:36.7 | SpO2:nan",Red
+hiccup | Hiccup | SBP:131 | DBP:63 | HR:77 | RR:18 | Temp:36.3 | SpO2:nan,Red
+rigth side weakness | Seizure | SBP:155 | DBP:106 | HR:100 | RR:18 | Temp:36.6 | SpO2:nan,Red
+dysarthria | Cerebral infarction due to thrombosis of middle cerebral artery | SBP:130 | DBP:70 | HR:98 | RR:20 | Temp:36.4 | SpO2:98,Orange
+"hematochezia | Gastrointestinal haemorrhage, unspecified | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.4 | SpO2:94",Orange
+"Convulsion | Type 2 diabetes mellitus, without complications | SBP:120 | DBP:70 | HR:72 | RR:20 | Temp:36.4 | SpO2:97",Orange
+"distension, abd | Small cell lung cancer right | SBP:131 | DBP:72 | HR:89 | RR:16 | Temp:37 | SpO2:nan",Red
+confuse mentality | Acute pyelonephritis | SBP:165 | DBP:66 | HR:80 | RR:22 | Temp:41 | SpO2:nan,Red
+dyspnea | Chronic obstructive pulmonary disease severe | SBP:206 | DBP:96 | HR:102 | RR:24 | Temp:36.7 | SpO2:nan,Red
+palpitation | Palpitation | SBP:143 | DBP:87 | HR:131 | RR:20 | Temp:36 | SpO2:nan,Red
+cough | Heart failure | SBP:161 | DBP:81 | HR:89 | RR:23 | Temp:36.9 | SpO2:nan,Red
+"hematochezia | Cirrhosis (of liver) NOS, unspecified | SBP:130 | DBP:100 | HR:74 | RR:20 | Temp:36.3 | SpO2:99",Orange
+mental change | Cerebral infarction due to embolism of middle cerebral artery | SBP:120 | DBP:60 | HR:70 | RR:20 | Temp:36.0 | SpO2:98,Orange
+loss of consciousness | Anaphylaxis NOS | SBP:60 | DBP:?? | HR:68 | RR:20 | Temp:36.3 | SpO2:91,Orange
+"hematemesis | Gastrointestinal haemorrhage, unspecified | SBP:130 | DBP:80 | HR:90 | RR:22 | Temp:36.9 | SpO2:97",Orange
+Lt. side weakness | Cerebral infarction due to thrombosis of middle cerebral artery | SBP:120 | DBP:80 | HR:90 | RR:20 | Temp:36.2 | SpO2:98,Orange
+Motor weakness | Stroke | SBP:156 | DBP:73 | HR:82 | RR:18 | Temp:36.9 | SpO2:nan,Red
+hematemesis | Hematemesis | SBP:162 | DBP:97 | HR:81 | RR:20 | Temp:36.8 | SpO2:nan,Red
+myalgia | Liver abscess | SBP:97 | DBP:57 | HR:85 | RR:20 | Temp:37.3 | SpO2:nan,Red
+general weakness | Dizziness | SBP:101 | DBP:64 | HR:93 | RR:20 | Temp:37.6 | SpO2:nan,Red
+left diplopia | Diplopia | SBP:140 | DBP:90 | HR:84 | RR:20 | Temp:36.4 | SpO2:98,Orange
+"fever | Fever, unspecified | SBP:160 | DBP:100 | HR:87 | RR:20 | Temp:36.3 | SpO2:99",Orange
+rotatory vertigo | Cerebral atherosclerosis | SBP:191 | DBP:97 | HR:62 | RR:16 | Temp:36.9 | SpO2:nan,Red
+dysarthria | Transient ischemia attack | SBP:194 | DBP:87 | HR:70 | RR:18 | Temp:36.9 | SpO2:nan,Red
+dizziness | Benign paroxysmal positional vertigo | SBP:152 | DBP:56 | HR:61 | RR:16 | Temp:36.3 | SpO2:nan,Red
+dysarthria | Stroke | SBP:160 | DBP:82 | HR:84 | RR:20 | Temp:37.3 | SpO2:nan,Red
+vomiting | Vomiting | SBP:119 | DBP:94 | HR:112 | RR:16 | Temp:37.1 | SpO2:nan,Red
+Urticarial rash | Acute urticaria | SBP:97 | DBP:69 | HR:84 | RR:20 | Temp:36.5 | SpO2:nan,Red
+AVF malfunction | End stage renal disease | SBP:124 | DBP:81 | HR:96 | RR:16 | Temp:36.5 | SpO2:nan,Red
+general weakness | Squamous cell carcinoma of lung unspecified side | SBP:97 | DBP:71 | HR:103 | RR:24 | Temp:37.3 | SpO2:nan,Red
+dizziness | Other syncope and collapse | SBP:150 | DBP:80 | HR:110 | RR:24 | Temp:36.5 | SpO2:98,Orange
+dyspnea | Other bacterial pneumonia | SBP:110 | DBP:70 | HR:100 | RR:20 | Temp:36.5 | SpO2:96,Orange
+mental change | Cardiac arrest with successful resuscitation | SBP:?? | DBP:?? | HR:114 | RR:?? | Temp:35.8 | SpO2:95,Orange
+drowsy mentality | Hypertension | SBP:166 | DBP:71 | HR:48 | RR:16 | Temp:36.3 | SpO2:nan,Red
+post seizure | Confusion | SBP:111 | DBP:63 | HR:76 | RR:20 | Temp:36 | SpO2:nan,Red
+Motor weakness | Transient ischemia attack | SBP:163 | DBP:90 | HR:100 | RR:18 | Temp:36.6 | SpO2:nan,Red
+hematochezia | Complete blood count abnormality | SBP:101 | DBP:77 | HR:97 | RR:20 | Temp:36.7 | SpO2:nan,Red
+altered mental change | Intracerebral hemorrhage | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:37.3 | SpO2:nan,Red
+hypoglycemic | Hypoglycemia | SBP:80 | DBP:31 | HR:59 | RR:20 | Temp:36.2 | SpO2:nan,Red
+"Whole body, skin rash | drug eruption | SBP:160 | DBP:80 | HR:96 | RR:20 | Temp:36.6 | SpO2:98",Orange
+"fever | Fever, unspecified | SBP:140 | DBP:80 | HR:98 | RR:20 | Temp:36.6 | SpO2:98",Orange
+dyspnea | Dyspnoea | SBP:160 | DBP:100 | HR:76 | RR:20 | Temp:36.3 | SpO2:88,Orange
+"dyspnea | Cirrhosis (of liver) NOS, unspecified | SBP:130 | DBP:80 | HR:94 | RR:20 | Temp:36.4 | SpO2:92",Orange
+dyspnea | Pleural effusion | SBP:137 | DBP:88 | HR:115 | RR:20 | Temp:36.2 | SpO2:nan,Red
+Catheter removal | Percutaneous catheter problem | SBP:99 | DBP:78 | HR:89 | RR:16 | Temp:37.1 | SpO2:nan,Red
+hematochezia | Hematochezia | SBP:153 | DBP:84 | HR:98 | RR:18 | Temp:36.5 | SpO2:nan,Red
+dizziness | Dizziness | SBP:156 | DBP:85 | HR:72 | RR:20 | Temp:36.6 | SpO2:nan,Red
+general weakness | Dentoalveolar abscess NOS | SBP:110 | DBP:70 | HR:120 | RR:20 | Temp:36.4 | SpO2:99,Orange
+Facial Palsy | Facial palsy | SBP:110 | DBP:70 | HR:66 | RR:20 | Temp:36.2 | SpO2:98,Orange
+"dyspnea | Pleural effusion, NEC | SBP:100 | DBP:70 | HR:88 | RR:20 | Temp:36.7 | SpO2:99",Orange
+Urinary frequency | Dysuria | SBP:150 | DBP:90 | HR:78 | RR:20 | Temp:36.8 | SpO2:98,Orange
+"melena | Gastrointestinal haemorrhage, unspecified | SBP:130 | DBP:90 | HR:94 | RR:20 | Temp:36.6 | SpO2:99",Orange
+"C - Coughing | Pneumonia, unspecified | SBP:130 | DBP:80 | HR:100 | RR:22 | Temp:36.4 | SpO2:90",Orange
+dizziness | Posterior canal benign positional vertigo | SBP:150 | DBP:90 | HR:100 | RR:20 | Temp:36.0 | SpO2:97,Orange
+DZ - Dizziness | Vestibular neuronitis | SBP:180 | DBP:100 | HR:80 | RR:20 | Temp:36.0 | SpO2:98,Orange
+rotatory vertigo | Vestibular neuronitis | SBP:161 | DBP:96 | HR:79 | RR:20 | Temp:36.9 | SpO2:nan,Red
+chest palpitation | Palpitations | SBP:120 | DBP:80 | HR:84 | RR:20 | Temp:36.4 | SpO2:94,Orange
+"mental change | Other specified diabetes mellitus, with hypoglycemia | SBP:170 | DBP:100 | HR:88 | RR:20 | Temp:36.5 | SpO2:99",Orange
+hematuria | Hematuria | SBP:181 | DBP:85 | HR:117 | RR:16 | Temp:36.7 | SpO2:nan,Red
+dyspnea | Acute respiratory failure | SBP:102 | DBP:58 | HR:108 | RR:28 | Temp:36.6 | SpO2:nan,Red
+L side weakness | Stroke | SBP:220 | DBP:123 | HR:102 | RR:20 | Temp:36 | SpO2:nan,Red
+palpitation | Variant angina | SBP:165 | DBP:97 | HR:86 | RR:16 | Temp:36.9 | SpO2:nan,Red
+voiding difficulty | Benign prostatic hyperplasia with obstruction | SBP:152 | DBP:105 | HR:101 | RR:18 | Temp:36.6 | SpO2:nan,Red
+dizziness | Dizziness and giddiness | SBP:180 | DBP:90 | HR:81 | RR:20 | Temp:36.6 | SpO2:98,Orange
+"fever | Fever, unspecified | SBP:120 | DBP:80 | HR:94 | RR:20 | Temp:38.4 | SpO2:98",Orange
+LOC | Syncope | SBP:140 | DBP:100 | HR:60 | RR:22 | Temp:36.0 | SpO2:94,Orange
+Lt. hemiparesis | Cerebrovascular accident NOS | SBP:140 | DBP:90 | HR:76 | RR:20 | Temp:36.5 | SpO2:96,Orange
+rigth side weakness | Metastatic cancer to the brain | SBP:204 | DBP:98 | HR:137 | RR:18 | Temp:38 | SpO2:nan,Red
+PTBD leaukage | Klatskin tumor | SBP:159 | DBP:85 | HR:80 | RR:16 | Temp:37.5 | SpO2:nan,Red
+dyspnea | Observation for suspected malignant neoplasm | SBP:140 | DBP:87 | HR:83 | RR:22 | Temp:36.7 | SpO2:nan,Red
+BST high | Hyperosmolar hyperglycemic syndrome | SBP:123 | DBP:87 | HR:64 | RR:20 | Temp:36.8 | SpO2:nan,Red
+"melena | Gastrointestinal haemorrhage, unspecified | SBP:120 | DBP:70 | HR:60 | RR:20 | Temp:36.3 | SpO2:99",Orange
+DZ - Dizziness | Dizziness and giddiness | SBP:120 | DBP:70 | HR:90 | RR:20 | Temp:36.4 | SpO2:97,Orange
+epistaxis | Epistaxis | SBP:200 | DBP:100 | HR:96 | RR:20 | Temp:36 | SpO2:nan,Red
+numbness | Numbness | SBP:171 | DBP:80 | HR:76 | RR:16 | Temp:36.7 | SpO2:nan,Red
+dizziness | Psychogenic headache | SBP:136 | DBP:69 | HR:61 | RR:24 | Temp:36.5 | SpO2:nan,Red
+"dyspnea | Colon cancer, descending | SBP:95 | DBP:70 | HR:122 | RR:23 | Temp:36.6 | SpO2:nan",Red
+"right motor weakness | Transient cerebral ischaemic attack, unspecified | SBP:130 | DBP:90 | HR:96 | RR:20 | Temp:36.7 | SpO2:96",Orange
+"fever | Fever, unspecified | SBP:100 | DBP:60 | HR:70 | RR:20 | Temp:37.4 | SpO2:98",Orange
+itching sensation | Eczema NOS | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.4 | SpO2:98,Orange
+"Aphasia, Motor | Cerebrovascular accident NOS | SBP:160 | DBP:90 | HR:80 | RR:20 | Temp:36.2 | SpO2:98",Orange
+nasal bleeding | Epistaxis | SBP:190 | DBP:100 | HR:100 | RR:22 | Temp:36.6 | SpO2:99,Orange
+Seizure Like Activity | Vasovagal syncope | SBP:161 | DBP:97 | HR:63 | RR:14 | Temp:36.3 | SpO2:nan,Red
+dizziness | Anemia | SBP:147 | DBP:74 | HR:63 | RR:18 | Temp:36.3 | SpO2:nan,Red
+fever | Alcoholic liver cirrhosis without ascites | SBP:147 | DBP:84 | HR:109 | RR:16 | Temp:37.1 | SpO2:nan,Red
+dizziness | Hypoglycemia | SBP:86 | DBP:64 | HR:80 | RR:20 | Temp:37.4 | SpO2:nan,Red
+"confused mental status | Cirrhosis (of liver) NOS, Child-Pugh C | SBP:170 | DBP:100 | HR:74 | RR:20 | Temp:36.5 | SpO2:97",Orange
+"mental change | Shock, unspecified | SBP:100 | DBP:60 | HR:80 | RR:20 | Temp:36.0 | SpO2:98",Orange
+dyspnea | Ischaemic cardiomyopathy | SBP:130 | DBP:80 | HR:84 | RR:24 | Temp:36.3 | SpO2:100,Orange
+dysarthria | Cerebrovascular accident NOS | SBP:120 | DBP:80 | HR:68 | RR:20 | Temp:36.4 | SpO2:99,Orange
+mental change | Dyspnea | SBP:70 | DBP:40 | HR:68 | RR:20 | Temp:36.6 | SpO2:nan,Red
+mental change | Multiple trauma | SBP:99 | DBP:75 | HR:100 | RR:24 | Temp:36 | SpO2:nan,Red
+acute dyspnea | Pulmonary thromboembolism | SBP:203 | DBP:105 | HR:124 | RR:20 | Temp:37.5 | SpO2:nan,Red
+"altered mentality | Subarachnoid hemorrhage, traumatic without open wound | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:?? | SpO2:nan",Red
+dizziness | Dizziness and giddiness | SBP:180 | DBP:100 | HR:72 | RR:20 | Temp:36.4 | SpO2:99,Orange
+diffuse abdominal discomfort | Liver cell carcinoma | SBP:110 | DBP:60 | HR:74 | RR:20 | Temp:36.0 | SpO2:98,Orange
+syncope | Ischaemic chest pain | SBP:160 | DBP:100 | HR:60 | RR:20 | Temp:36.6 | SpO2:96,Orange
+Rt. side motor weakness | Cerebral infarction due to embolism of middle cerebral artery | SBP:120 | DBP:70 | HR:60 | RR:20 | Temp:36.3 | SpO2:98,Orange
+Rt. side motor weakness | Cerebrovascular accident NOS | SBP:120 | DBP:80 | HR:78 | RR:20 | Temp:36.3 | SpO2:100,Orange
+dysuria | Dysuria | SBP:220 | DBP:110 | HR:66 | RR:20 | Temp:36.5 | SpO2:99,Orange
+blurred vision | Optic neuritis | SBP:120 | DBP:80 | HR:88 | RR:20 | Temp:36.0 | SpO2:97,Orange
+fever | Unspecified abdominal pain | SBP:100 | DBP:60 | HR:65 | RR:20 | Temp:36.5 | SpO2:99,Orange
+"post-CPR state | Cardiac arrest, unspecified | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:?? | SpO2:??",Orange
+hematemesis | Hemoptysis | SBP:186 | DBP:102 | HR:100 | RR:18 | Temp:36.5 | SpO2:nan,Red
+dizziness | Dizziness and giddiness | SBP:100 | DBP:70 | HR:110 | RR:20 | Temp:36.5 | SpO2:97,Orange
+dizziness | Cerebral infarction due to thrombosis of posterior cerebral artery | SBP:140 | DBP:90 | HR:70 | RR:20 | Temp:36.1 | SpO2:98,Orange
+"dyspnea | Bacterial pneumonia, unspecified | SBP:120 | DBP:80 | HR:106 | RR:20 | Temp:36.5 | SpO2:93",Orange
+dizziness | Horizontal canal benign positional vertigo | SBP:130 | DBP:80 | HR:56 | RR:20 | Temp:36.2 | SpO2:20,Orange
+Lt. motor weakness | Cerebral infarction due to thrombosis of middle cerebral artery | SBP:130 | DBP:70 | HR:80 | RR:18 | Temp:36.4 | SpO2:99,Orange
+"dizziness | Hypertension(arterial, essential, primary, systemic) | SBP:190 | DBP:100 | HR:88 | RR:20 | Temp:36.4 | SpO2:98",Orange
+dizziness | Sudden sensory neural hearing loss unilateral | SBP:123 | DBP:77 | HR:75 | RR:20 | Temp:36.3 | SpO2:nan,Red
+dyspnea | Persistent atrial fibrillation | SBP:100 | DBP:60 | HR:108 | RR:22 | Temp:36.8 | SpO2:98,Orange
+mental confusion | Cerebral infarction due to thrombosis of middle cerebral artery | SBP:180 | DBP:100 | HR:75 | RR:20 | Temp:36.4 | SpO2:97,Orange
+"dyspnea | Heart failure, unspecified | SBP:130 | DBP:90 | HR:88 | RR:20 | Temp:36.2 | SpO2:99",Orange
+dizziness | Dizziness | SBP:132 | DBP:63 | HR:101 | RR:16 | Temp:36.8 | SpO2:nan,Red
+dizziness | Gallbladder cancer | SBP:132 | DBP:63 | HR:101 | RR:16 | Temp:36.8 | SpO2:nan,Red
+general weakness | End stage renal disease | SBP:144 | DBP:75 | HR:81 | RR:16 | Temp:36.8 | SpO2:nan,Red
+cold | Cough | SBP:197 | DBP:102 | HR:95 | RR:20 | Temp:37.3 | SpO2:nan,Red
+confusion mentality | Cerebrovascular accident NOS | SBP:140 | DBP:100 | HR:74 | RR:20 | Temp:36.5 | SpO2:95,Orange
+dyspnea | Ischaemic chest pain | SBP:100 | DBP:70 | HR:62 | RR:20 | Temp:36.0 | SpO2:97,Orange
+Lt hemiparesis | Cerebral infarction due to thrombosis of middle cerebral artery | SBP:110 | DBP:70 | HR:72 | RR:20 | Temp:36. | SpO2:99,Orange
+Difficulty in voiding | Anuria and oliguria | SBP:120 | DBP:70 | HR:86 | RR:20 | Temp:36.4 | SpO2:99,Orange
+abnormal lab. | Leukocytosis | SBP:166 | DBP:69 | HR:59 | RR:16 | Temp:36.9 | SpO2:nan,Red
+fever | Fever | SBP:140 | DBP:64 | HR:87 | RR:20 | Temp:37.5 | SpO2:nan,Red
+tachycardia | Paroxysmal supraventricular tachycardia | SBP:111 | DBP:58 | HR:90 | RR:22 | Temp:37.5 | SpO2:nan,Red
+loss of consciousness | Syncope | SBP:90 | DBP:60 | HR:60 | RR:20 | Temp:36.2 | SpO2:96,Orange
+blood tinged sputum | Haemoptysis | SBP:130 | DBP:80 | HR:60 | RR:24 | Temp:36.4 | SpO2:74,Orange
+"dysarthria | Intracerebral haemorrhage, intraventricular | SBP:140 | DBP:80 | HR:82 | RR:20 | Temp:36.7 | SpO2:90",Orange
+dyspnea | Gastroenteritis and colitis of unspecified origin | SBP:110 | DBP:70 | HR:110 | RR:26 | Temp:37.8 | SpO2:93,Orange
+"fever | Urinary tract infection, site not specified | SBP:120 | DBP:70 | HR:102 | RR:20 | Temp:37.5 | SpO2:97",Orange
+acute dyspnea | Acute exacerbation of idiopathic pulmonary fibrosis | SBP:?? | DBP:?? | HR:?? | RR:?? | Temp:?? | SpO2:nan,Red
+general weakness | Muscle weakness other | SBP:116 | DBP:77 | HR:64 | RR:20 | Temp:36 | SpO2:nan,Red
+mental change | Cerebral infarction due to unspecified occlusion or stenosis of middle cerebral artery | SBP:150 | DBP:90 | HR:64 | RR:20 | Temp:36.4 | SpO2:92,Orange
+mental change | Traumatic subdural hemorrhage without open intracranial wound | SBP:140 | DBP:100 | HR:110 | RR:24 | Temp:36.6 | SpO2:95,Orange
+"general weakness | Type 2 diabetes mellitus, with hypoglycemia | SBP:130 | DBP:80 | HR:79 | RR:20 | Temp:36.0 | SpO2:98",Orange
+Convulsion | Cerebrovascular accident NOS | SBP:130 | DBP:100 | HR:63 | RR:20 | Temp:36.0 | SpO2:98,Orange
+left motor weakness | Other intracerebral haemorrhage | SBP:180 | DBP:100 | HR:90 | RR:20 | Temp:36.0 | SpO2:99,Orange
+"Numbness, Arm | Fever | SBP:121 | DBP:68 | HR:95 | RR:20 | Temp:38.4 | SpO2:nan",Red
+syncope | Syncope | SBP:156 | DBP:76 | HR:75 | RR:16 | Temp:36.3 | SpO2:nan,Red
+hypoglycemic symptom | Hypoglycemia | SBP:205 | DBP:100 | HR:76 | RR:20 | Temp:36 | SpO2:nan,Red
+epistaxis | Epistaxis | SBP:130 | DBP:76 | HR:60 | RR:20 | Temp:36.5 | SpO2:nan,Red
+dyspnea | Dyspnoea | SBP:100 | DBP:60 | HR:100 | RR:24 | Temp:36.4 | SpO2:94,Orange
+Low abd. pain | Hyperplasia of prostate with obstruction | SBP:130 | DBP:80 | HR:96 | RR:20 | Temp:36.6 | SpO2:97,Orange
+nasal bleeding | Epistaxis | SBP:120 | DBP:80 | HR:72 | RR:20 | Temp:36.0 | SpO2:97,Orange
+"?? ??? | Atherosclerosis obliterans, limb | SBP:127 | DBP:62 | HR:79 | RR:16 | Temp:36 | SpO2:nan",Red
+perm cath. malfunction | Percutaneous catheter problem | SBP:130 | DBP:60 | HR:67 | RR:18 | Temp:36.2 | SpO2:nan,Red
+syncope | Communicationg hydrocephalus | SBP:100 | DBP:60 | HR:64 | RR:20 | Temp:36.4 | SpO2:99,Orange
+"fever | Fever, unspecified | SBP:140 | DBP:90 | HR:92 | RR:20 | Temp:37.6 | SpO2:96",Orange
+"dyspnea | Pneumonia, unspecified | SBP:120 | DBP:70 | HR:72 | RR:20 | Temp:36.4 | SpO2:96",Orange
+dyspnea | Small cell lung cancer unspecified side | SBP:124 | DBP:75 | HR:100 | RR:24 | Temp:36 | SpO2:nan,Red
+acute dyspnea | Influenza | SBP:146 | DBP:66 | HR:64 | RR:22 | Temp:37 | SpO2:nan,Red
+mental change | Hypo-osmolality and hyponatraemia | SBP:150 | DBP:100 | HR:84 | RR:20 | Temp:36.8 | SpO2:97,Orange
+dyspnea | Cough with dyspnea | SBP:180 | DBP:80 | HR:72 | RR:20 | Temp:36.0 | SpO2:99,Orange
+"hematemesis | Gastrointestinal haemorrhage, unspecified | SBP:150 | DBP:100 | HR:100 | RR:20 | Temp:36.6 | SpO2:96",Orange
+fever | fever of unknown origin | SBP:140 | DBP:80 | HR:50 | RR:20 | Temp:36.3 | SpO2:95,Orange
+dysarthria | Hypokalaemia | SBP:90 | DBP:60 | HR:78 | RR:20 | Temp:36.4 | SpO2:90,Orange
+dyspnea | Pneumonia | SBP:124 | DBP:60 | HR:77 | RR:24 | Temp:36.4 | SpO2:nan,Red
+dizziness | Dizziness | SBP:213 | DBP:91 | HR:78 | RR:16 | Temp:37.1 | SpO2:nan,Red
+dizziness | Dizziness | SBP:149 | DBP:64 | HR:50 | RR:16 | Temp:37.2 | SpO2:nan,Red
+watery diarrhea | Infectious diarrhoea NOS | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.2 | SpO2:99,Orange
+hand laceration | Laceration of hand | SBP:146 | DBP:86 | HR:71 | RR:16 | Temp:36.5 | SpO2:nan,Red
+dyspnea | Other acute renal failure | SBP:130 | DBP:80 | HR:88 | RR:24 | Temp:36.5 | SpO2:95,Orange
+Convulsion | (Seizure) Convulsive NOS | SBP:150 | DBP:90 | HR:95 | RR:20 | Temp:36.2 | SpO2:98,Orange
+dysarthria | Dysarthria | SBP:150 | DBP:66 | HR:68 | RR:16 | Temp:36.7 | SpO2:nan,Red
+"melena | Gastrointestinal haemorrhage, unspecified | SBP:70 | DBP:40 | HR:82 | RR:20 | Temp:36.3 | SpO2:97",Orange
+medication | Benign prostatic hyperplasia with obstruction | SBP:131 | DBP:76 | HR:62 | RR:18 | Temp:36.5 | SpO2:nan,Red
+dizziness | Dizziness | SBP:121 | DBP:70 | HR:76 | RR:18 | Temp:36.6 | SpO2:nan,Red
+Hyperkalemia (disorder) | Ascites | SBP:137 | DBP:71 | HR:58 | RR:18 | Temp:36.8 | SpO2:nan,Red
+general weakness | Pericardial effusion (noninflammatory) | SBP:90 | DBP:60 | HR:68 | RR:20 | Temp:36.2 | SpO2:91,Orange
+nausea | Unspecified abdominal pain | SBP:110 | DBP:60 | HR:102 | RR:22 | Temp:36.8 | SpO2:97,Orange
+"Open Wound | Superficial injury of face NOS, contusion | SBP:120 | DBP:80 | HR:74 | RR:20 | Temp:36.3 | SpO2:98",Orange
+upper abdominal pain | Unspecified abdominal pain | SBP:120 | DBP:80 | HR:84 | RR:20 | Temp:36.4 | SpO2:97,Orange
+ant. chest pain | Unstable angina | SBP:100 | DBP:60 | HR:80 | RR:20 | Temp:36.0 | SpO2:94,Orange
+ant. chest pain | Unstable angina | SBP:150 | DBP:90 | HR:108 | RR:24 | Temp:36.2 | SpO2:98,Orange
+Drug Allergy | Angioedema | SBP:122 | DBP:70 | HR:90 | RR:20 | Temp:37.6 | SpO2:nan,Red
+"dyspnea | Asthma, unspecified | SBP:110 | DBP:80 | HR:75 | RR:20 | Temp:36.3 | SpO2:98",Orange
+"Open Wound | Open wound of finger(s), NOS | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.2 | SpO2:98",Orange
+For  IV injection | Polyneuropathy in neoplastic disease (C00-D48+) | SBP:110 | DBP:70 | HR:99 | RR:20 | Temp:36.0 | SpO2:98,Orange
+ant. chest pain | Ischaemic chest pain | SBP:150 | DBP:90 | HR:92 | RR:20 | Temp:36.2 | SpO2:98,Orange
+"Open Wound | Open wound of other parts of head, face | SBP:110 | DBP:70 | HR:80 | RR:18 | Temp:36.6 | SpO2:98",Orange
+ant. chest pain | Ischaemic chest pain | SBP:140 | DBP:90 | HR:102 | RR:20 | Temp:36.3 | SpO2:96,Orange
+lip laceration | Open wound of lip | SBP:110 | DBP:70 | HR:84 | RR:20 | Temp:36.0 | SpO2:97,Orange
+"ocular pain, Rt. | Corneal abrasion | SBP:120 | DBP:70 | HR:78 | RR:20 | Temp:36.2 | SpO2:96",Orange
+right lower abdominal pain | Unspecified abdominal pain | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.1 | SpO2:98,Orange
+"abd pain | Maternal care for cervical incompetence, less than 22 weeks pregnant | SBP:110 | DBP:36. | HR:100 | RR:24 | Temp:36.5 | SpO2:100",Orange
+"Vaginal Bleeding | Ectopic pregnancy, unspecified | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.4 | SpO2:98",Orange
+"eye pain left eye | Open wound of other parts of head, face | SBP:110 | DBP:70 | HR:66 | RR:20 | Temp:36.1 | SpO2:100",Orange
+Rt. flank pain | Ureteric stone | SBP:150 | DBP:100 | HR:72 | RR:20 | Temp:36.3 | SpO2:98,Orange
+ant. chest pain | Unstable angina | SBP:140 | DBP:100 | HR:80 | RR:20 | Temp:36.4 | SpO2:98,Orange
+"headache | Cerebral infarction, unspecified | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.1 | SpO2:98",Orange
+dyspnea | Adrenocortical insufficiency NOS | SBP:140 | DBP:80 | HR:98 | RR:20 | Temp:36.7 | SpO2:96,Orange
+ant. chest pain | Unstable angina | SBP:140 | DBP:90 | HR:80 | RR:20 | Temp:36.0 | SpO2:98,Orange
+"dyspnea | Heart failure, unspecified | SBP:110 | DBP:70 | HR:65 | RR:20 | Temp:36.5 | SpO2:95",Orange
+epigastric pain | Unspecified abdominal pain | SBP:150 | DBP:90 | HR:94 | RR:20 | Temp:36.5 | SpO2:99,Orange
+"Pain, Abdomen | Upper abdominal pain, unspecified | SBP:100 | DBP:60 | HR:76 | RR:20 | Temp:36.4 | SpO2:100",Orange
+"Vaginal Bleeding | Spontaneous preterm labour, 22 weeks or more and less than 34weeks pregnagnt | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.0 | SpO2:98",Orange
+"Abdominal pain (finding) | Preterm labour without delivery, 22 weeks or more and less than 34weeks pregnant | SBP:100 | DBP:60 | HR:100 | RR:20 | Temp:36.3 | SpO2:98",Orange
+oral bleeding | Traumatic secondary and recurrent haemorrhage | SBP:120 | DBP:70 | HR:78 | RR:20 | Temp:36.6 | SpO2:98,Orange
+post neck pain | Closed fracture of second cervical vertebra | SBP:130 | DBP:80 | HR:86 | RR:20 | Temp:36.2 | SpO2:96,Orange
+Lt flank pain | Unspecified abdominal pain | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.0 | SpO2:98,Orange
+"ocular pain, both | Ocular pain | SBP:130 | DBP:80 | HR:96 | RR:20 | Temp:36.4 | SpO2:98",Orange
+"ocular pain, Lt. | Burn of cornea and conjunctival sac | SBP:130 | DBP:80 | HR:82 | RR:20 | Temp:36.3 | SpO2:96",Orange
+"lip laceration | Open wound of lip and oral cavity, part unspecified | SBP:110 | DBP:70 | HR:76 | RR:20 | Temp:36.6 | SpO2:98",Orange
+decerased visual acuity | Traumatic hyphaema | SBP:130 | DBP:80 | HR:64 | RR:20 | Temp:36.3 | SpO2:99,Orange
+ant. chest pain | Contusion of abdomen wall | SBP:?? | DBP:?? | HR:114 | RR:24 | Temp:36.2 | SpO2:96,Orange
+Foreign body in throat | Swallowed foreign body NOS | SBP:120 | DBP:80 | HR:68 | RR:20 | Temp:36.4 | SpO2:98,Orange
+swelling | Submandibular abscess | SBP:110 | DBP:80 | HR:90 | RR:20 | Temp:36.1 | SpO2:99,Orange
+Vaginal Bleeding | Threatened abortion | SBP:100 | DBP:60 | HR:110 | RR:20 | Temp:36.1 | SpO2:100,Orange
+"fever | Viral infection, unspecified | SBP:110 | DBP:60 | HR:76 | RR:20 | Temp:37.3 | SpO2:98",Orange
+"vaginal discharge | Premature rupture of membranes, onset of labor within 24 hours, Unspecified | SBP:100 | DBP:70 | HR:69 | RR:20 | Temp:36.3 | SpO2:99",Orange
+dizziness | Dizziness and giddiness | SBP:120 | DBP:80 | HR:76 | RR:20 | Temp:36.5 | SpO2:98,Orange
+"abdomen distension | Cirrhosis (of liver) NOS, unspecified | SBP:100 | DBP:60 | HR:102 | RR:20 | Temp:36.4 | SpO2:97",Orange
+dizziness | Dizziness and giddiness | SBP:120 | DBP:80 | HR:80 | RR:20 | Temp:36.0 | SpO2:98,Orange
+behavior change | Alcoholic encephalopathy | SBP:110 | DBP:70 | HR:77 | RR:20 | Temp:36.1 | SpO2:96,Orange
+LOC - Loss of consciousness | Other syncope and collapse | SBP:130 | DBP:100 | HR:63 | RR:20 | Temp:36.4 | SpO2:98,Orange
+"general weakness | Spondylopathy in other infectious and parasitic diseases classified elsewhere, lumbar region | SBP:110 | DBP:70 | HR:80 | RR:20 | Temp:36.0 | SpO2:98",Orange
+Amnesia | Transient global amnesia | SBP:130 | DBP:90 | HR:64 | RR:20 | Temp:36.0 | SpO2:96,Orange
+epistaxis | Epistaxis | SBP:140 | DBP:100 | HR:96 | RR:20 | Temp:36.1 | SpO2:96,Orange
+dizziness | Cerebrovascular accident NOS | SBP:150 | DBP:90 | HR:68 | RR:20 | Temp:36.8 | SpO2:98,Orange
+"syncope | Cerebral infarction, unspecified | SBP:130 | DBP:80 | HR:71 | RR:20 | Temp:36.3 | SpO2:100",Orange
+G/W-General weakness | Ventricular tachycardia | SBP:80 | DBP:50 | HR:74 | RR:20 | Temp:36.5 | SpO2:95,Orange
+mental change | Cerebral infarction due to unspecified occlusion or stenosis of middle cerebral artery | SBP:120 | DBP:80 | HR:86 | RR:22 | Temp:36.4 | SpO2:95,Orange
+dysuria | Dysuria | SBP:120 | DBP:80 | HR:94 | RR:20 | Temp:36.4 | SpO2:97,Orange
+dizziness | Dizziness and giddiness | SBP:130 | DBP:90 | HR:80 | RR:20 | Temp:36.2 | SpO2:99,Orange
+"Sensory, Decreased | Cord compression, unspecified | SBP:170 | DBP:100 | HR:78 | RR:20 | Temp:36.6 | SpO2:98",Orange
+orthopnea | Dyspnoea | SBP:150 | DBP:80 | HR:62 | RR:20 | Temp:36.2 | SpO2:98,Orange

@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Agent 2 — Triage Tester</title>
+<style>
+  :root { --bg:#0b1220; --card:#111a2b; --muted:#98a2b3; --text:#e5e7eb; --accent:#60a5fa; --ok:#22c55e; --warn:#f59e0b; --err:#ef4444; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.4 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu; background:var(--bg); color:var(--text); }
+  .wrap { max-width:980px; margin:24px auto; padding:0 16px; }
+  h1 { font-weight:600; margin:0 0 12px; }
+  .card { background:var(--card); border:1px solid #1f2a44; border-radius:16px; padding:16px; margin:14px 0; box-shadow:0 2px 10px rgba(0,0,0,.25); }
+  .grid { display:grid; gap:12px; grid-template-columns: repeat(3,1fr); }
+  .row { display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+  label { font-size:12px; color:var(--muted); display:block; margin-bottom:6px; }
+  input[type="number"], input[type="text"], input[type="url"], textarea, select {
+    width:100%; background:#0e1729; color:var(--text); border:1px solid #223053; border-radius:10px; padding:10px 12px;
+  }
+  textarea { resize:vertical; min-height:110px; }
+  input[type="file"] { color:var(--muted); }
+  .btn { background:var(--accent); color:#071021; border:0; border-radius:10px; padding:10px 16px; font-weight:600; cursor:pointer; }
+  .btn:disabled { opacity:.6; cursor:not-allowed; }
+  .pill { display:inline-block; padding:6px 10px; border-radius:999px; font-size:12px; margin-right:6px; }
+  .pill-green { background:#064e3b; color:#a7f3d0; }
+  .pill-yellow { background:#513c06; color:#fde68a; }
+  .pill-orange { background:#5a2e0e; color:#fdba74; }
+  .pill-red { background:#7f1d1d; color:#fecaca; }
+  pre { background:#0a1222; border:1px solid #1f2a44; border-radius:12px; padding:12px; overflow:auto; max-height:420px; }
+  img.preview { width:100%; max-height:360px; object-fit:contain; border-radius:12px; border:1px solid #223053; background:#0a1222; }
+  .hint { color:var(--muted); font-size:12px; }
+  .split { display:grid; gap:12px; grid-template-columns: 1.2fr 1fr; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>🩺 Agent 2 — Triage Tester</h1>
+  <div class="card">
+    <div class="row">
+      <div style="flex:1">
+        <label>FastAPI Base URL</label>
+        <input id="apiBase" type="url" value="http://127.0.0.1:8000" />
+        <div class="hint">Make sure your server is running: <code>python app.py</code> (and <code>CLINICALBERT_CKPT</code> is set).</div>
+      </div>
+      <div>
+        <label>&nbsp;</label>
+        <button id="btnHealth" class="btn">Check Health</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="split">
+      <div>
+        <label>Symptoms / Observations</label>
+        <textarea id="symptoms" placeholder="e.g., severe bleeding, chest pain, labored breathing"></textarea>
+
+        <label style="margin-top:10px">History (optional)</label>
+        <textarea id="history" placeholder="e.g., Hypertension, DM"></textarea>
+
+        <div class="grid" style="margin-top:10px">
+          <div><label>SpO₂ (%)</label><input id="spo2" type="number" step="0.5" min="0" max="100" value="98"/></div>
+          <div><label>SBP (mmHg)</label><input id="sbp" type="number" step="1" min="0" max="250" value="120"/></div>
+          <div><label>RR (breaths/min)</label><input id="rr" type="number" step="1" min="0" max="80" value="16"/></div>
+          <div><label>Temp (°C)</label><input id="temp" type="number" step="0.1" min="25" max="45" value="36.8"/></div>
+          <div><label>GCS</label><input id="gcs" type="number" step="1" min="3" max="15" value="15"/></div>
+          <div><label>HR (bpm, optional)</label><input id="hr" type="number" step="1" min="0" max="250" value="80"/></div>
+        </div>
+
+        <div class="row" style="margin-top:10px">
+          <div style="flex:1"><label>Age</label><input id="age" type="number" step="1" min="0" max="120"/></div>
+          <div style="flex:1"><label>Image (optional)</label><input id="image" type="file" accept=".jpg,.jpeg,.png" /></div>
+        </div>
+
+        <div class="row" style="margin-top:8px">
+          <label><input type="checkbox" id="blur" checked/> Blur faces</label>
+          <label><input type="checkbox" id="useCnn" checked/> Use CNN (if available)</label>
+        </div>
+
+        <div class="row" style="margin-top:12px">
+          <button id="btnAnalyze" class="btn">Analyze</button>
+          <button id="btnResetVitals" class="btn" type="button" style="background:#374151;color:#e5e7eb">Reset vitals</button>
+          <div id="status" class="hint"></div>
+        </div>
+      </div>
+
+      <div>
+        <div id="triageBox"></div>
+        <div id="careBox" style="margin-top:10px"></div>
+        <div id="imgBox" style="margin-top:10px"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <label>Payload Preview</label>
+    <pre id="payloadPreview">// hit Analyze to see the JSON or multipart fields here</pre>
+    <label style="margin-top:10px">Raw Response</label>
+    <pre id="rawOut">// response will appear here</pre>
+  </div>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+
+// Default vitals used on load and by the reset button
+const DEFAULT_VITALS = { spo2: 98, sbp: 120, rr: 16, temp: 36.8, gcs: 15, hr: 80 };
+
+function applyDefaultVitals() {
+  $("spo2").value = DEFAULT_VITALS.spo2;
+  $("sbp").value  = DEFAULT_VITALS.sbp;
+  $("rr").value   = DEFAULT_VITALS.rr;
+  $("temp").value = DEFAULT_VITALS.temp;
+  $("gcs").value  = DEFAULT_VITALS.gcs;
+  $("hr").value   = DEFAULT_VITALS.hr;
+}
+
+function readNum(id) {
+  const v = $(id).value.trim();
+  if (v === "") return null;
+  const n = Number(v);
+  return Number.isFinite(n) ? n : null;
+}
+
+function buildVitals() {
+  const vitals = {
+    spo2: readNum("spo2"),
+    sbp:  readNum("sbp"),
+    rr:   readNum("rr"),
+    temp: readNum("temp"),
+    gcs:  readNum("gcs"),
+    hr:   readNum("hr"),
+  };
+  // remove nulls
+  Object.keys(vitals).forEach(k => vitals[k] == null && delete vitals[k]);
+  return vitals;
+}
+
+function showPayloadPreview(obj) {
+  $("payloadPreview").textContent = JSON.stringify(obj, null, 2);
+}
+
+function showRaw(out) {
+  $("rawOut").textContent = typeof out === "string" ? out : JSON.stringify(out, null, 2);
+}
+
+function pill(tag) {
+  const map = { Green:"pill-green", Yellow:"pill-yellow", Orange:"pill-orange", Red:"pill-red" };
+  return `<span class="pill ${map[tag]||"pill-green"}">${tag||"N/A"}</span>`;
+}
+
+function renderResult(out) {
+  const tri = out?.triage_tag || "N/A";
+  $("triageBox").innerHTML = `<div><strong>Triage:</strong> ${pill(tri)}</div>`;
+
+  // care suggestions
+  const care = out?.care_suggestions || [];
+  $("careBox").innerHTML = care.length
+    ? `<strong>Care Suggestions</strong><ul>${care.map(s=>`<li>${s}</li>`).join("")}</ul>`
+    : `<span class="hint">No care suggestions.</span>`;
+
+  // preview image
+  const b64 = out?.image_preview_base64;
+  $("imgBox").innerHTML = b64
+    ? `<img class="preview" src="data:image/jpeg;base64,${b64}" alt="preview" />`
+    : `<span class="hint">No preview image.</span>`;
+
+  // raw
+  showRaw(out);
+}
+
+async function checkHealth() {
+  try {
+    $("status").textContent = "Checking...";
+    const r = await fetch($("apiBase").value.replace(/\/$/,"") + "/health");
+    const j = await r.json();
+    showRaw(j);
+    $("status").textContent = r.ok ? "Health OK" : "Health error";
+  } catch (e) {
+    showRaw(String(e));
+    $("status").textContent = "Health failed";
+  }
+}
+
+async function analyze() {
+  const base = $("apiBase").value.replace(/\/$/,"");
+  const url = base + "/analyze";
+  const vitals = buildVitals();
+  const symptoms_text = $("symptoms").value || "";
+  const history_text  = $("history").value  || "";
+  const age = readNum("age");
+  const file = $("image").files[0];
+  const blur_faces = $("blur").checked;
+  const use_cnn = $("useCnn").checked;
+
+  try {
+    $("status").textContent = "Sending...";
+    let resp;
+
+    if (file) {
+      // multipart branch
+      const fd = new FormData();
+      fd.set("file", file, file.name);
+      fd.set("vitals_json", JSON.stringify(vitals || {}));
+      fd.set("symptoms_text", symptoms_text);
+      fd.set("history_text", history_text);
+      if (age != null) fd.set("age", String(age));
+      fd.set("blur_faces", String(blur_faces));
+      fd.set("use_cnn", String(use_cnn));
+
+      showPayloadPreview({
+        multipart: true,
+        fields: {
+          vitals_json: vitals, symptoms_text, history_text, age, blur_faces, use_cnn,
+          file: file.name
+        }
+      });
+
+      resp = await fetch(url, { method: "POST", body: fd });
+    } else {
+      // JSON branch
+      const body = {
+        vitals: Object.keys(vitals).length ? vitals : null,
+        symptoms_text, history_text,
+        age: age != null ? age : null
+      };
+      showPayloadPreview(body);
+      resp = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(body)
+      });
+    }
+
+    const text = await resp.text();
+    try {
+      const json = JSON.parse(text);
+      renderResult(json);
+      $("status").textContent = resp.ok ? "Done" : "Server error";
+    } catch(_) {
+      showRaw(text);
+      $("status").textContent = "Non-JSON response";
+    }
+  } catch (e) {
+    showRaw(String(e));
+    $("status").textContent = "Request failed";
+  }
+}
+
+// wire up
+document.addEventListener("DOMContentLoaded", applyDefaultVitals);
+$("btnResetVitals").addEventListener("click", applyDefaultVitals);
+$("btnHealth").addEventListener("click", checkHealth);
+$("btnAnalyze").addEventListener("click", analyze);
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+flask
+python-dotenv
+pymupdf
+pillow
+opencv-python
+numpy
+pytesseract
+torch
+transformers
+huggingface-hub
